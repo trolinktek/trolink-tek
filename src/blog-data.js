@@ -1,5 +1,72 @@
 export const blogPosts=[
 {
+  "slug": "carplay-shared-ev-fleets-charging-handover",
+  "title": "CarPlay for Shared EV Fleets: Separate Navigation from Charging Handover",
+  "category": "Vehicle applications",
+  "categoryLabel": "Vehicle applications",
+  "date": "November 29, 2026",
+  "automationRun": "2026-11-29-09",
+  "author": "TrolinkTek Editorial Team",
+  "metaTitle": "CarPlay for Shared EV Fleets: Charging Handover | TrolinkTek",
+  "excerpt": "Plan CarPlay for shared EV fleets by separating navigation, vehicle energy data and charging access. Use a vehicle-to-charger handover worksheet before buying.",
+  "image": "/assets/blog/carplay-shared-ev-fleets-charging-handover.png",
+  "imageAlt": "Miniature electric fleet car connected to a charging pedestal beside a blank portable display and two key fobs on separate trays",
+  "contentPath": "/content/blog-articles/carplay-shared-ev-fleets-charging-handover.md",
+  "readTime": "10 min read",
+  "primaryKeyword": "CarPlay for shared EV fleets",
+  "secondaryKeywords": [
+    "EV charging handover",
+    "vehicle energy information",
+    "charging authorization",
+    "portable CarPlay screen",
+    "shared vehicle identity"
+  ],
+  "funnel": "TOFU/MOFU",
+  "targetBuyer": "Corporate EV pool-fleet managers and commercial accessory installers qualifying navigation and charging changeover",
+  "intro": "Qualify the navigation display, vehicle energy source and charging entitlement separately before a shared EV changes drivers.",
+  "relatedLinks": [
+    [
+      "EV Adapter Compatibility",
+      "https://trolink-tek.com/blog/wireless-carplay-adapter-electric-vehicle-compatibility/"
+    ],
+    [
+      "Shared-Fleet Screen Deployment",
+      "https://trolink-tek.com/blog/portable-carplay-screen-rental-fleet-deployment/"
+    ]
+  ],
+  "cta": {
+    "eyebrow": "Match the screen to the fleet workflow",
+    "title": "Define the right interface for your shared EV fleet",
+    "body": "Share the vehicle configurations, phone platforms and driver-changeover tasks to discuss a product shortlist. Vehicle-data integration and charging-account access require separate confirmation.",
+    "label": "Request a Product Shortlist",
+    "href": "https://trolink-tek.com/#quote"
+  },
+  "publishAt": "2026-11-29T09:01:54+08:00",
+  "updatedAt": "2026-11-29T09:01:54+08:00",
+  "faq": [
+    [
+      "Does a portable CarPlay screen automatically show the EV's battery state?",
+      "No. Identify the specific supported integration and its information source. A separate projection display does not by itself establish access to vehicle energy data."
+    ],
+    [
+      "Does finding a charging station in navigation mean the employee can charge there?",
+      "No. The fleet must confirm the charging method, account permission and suitability through its approved provider process. A map location alone does not establish access or availability."
+    ],
+    [
+      "Should a fleet replace working factory EV navigation with a screen upgrade?",
+      "Only when there is a defined unmet requirement and a qualified alternative. Keep an accepted factory energy-guidance function in its role while evaluating supported phone functions separately."
+    ],
+    [
+      "What changes when an employee swaps between shared EVs?",
+      "Reconfirm vehicle identity, the approved energy-information source, charging entitlement and return requirements. Successful phone reconnection is only one part of the changeover."
+    ],
+    [
+      "What should an installer send for a product shortlist?",
+      "Send the target vehicle configurations, phone platforms, existing display and audio arrangement, intended navigation source and driver-changeover scenario. Describe charging and vehicle-data responsibilities separately and identify the exact task the accessory should improve."
+    ]
+  ]
+},
+{
   "slug": "automotive-electronics-supplier-customer-references",
   "title": "Automotive Electronics Supplier Customer References: What Should Buyers Verify?",
   "category": "Buyer guide",
