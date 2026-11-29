@@ -1,5 +1,72 @@
 export const blogPosts=[
 {
+  "slug": "carplay-ai-box-blank-app-page-webview-diagnosis",
+  "title": "CarPlay AI Box Blank App Pages: Isolate the WebView Before Replacing Hardware",
+  "category": "Technical insight",
+  "categoryLabel": "Technical insight",
+  "date": "November 29, 2026",
+  "automationRun": "2026-11-29-14",
+  "author": "TrolinkTek Editorial Team",
+  "metaTitle": "CarPlay AI Box Blank App Pages: WebView Diagnosis | TrolinkTek",
+  "excerpt": "Diagnose blank app pages on a CarPlay AI Box by separating WebView, application and service failures. Use a support worksheet before replacing hardware.",
+  "image": "/assets/blog/carplay-ai-box-blank-app-page-webview-diagnosis.png",
+  "imageAlt": "Layered transparent display panes with a blank page shape connected to an unbranded automotive AI module on a navy engineering bench",
+  "contentPath": "/content/blog-articles/carplay-ai-box-blank-app-page-webview-diagnosis.md",
+  "readTime": "10 min read",
+  "primaryKeyword": "CarPlay AI Box blank app page",
+  "secondaryKeywords": [
+    "Android WebView diagnosis",
+    "embedded web content",
+    "WebView provider version",
+    "AI Box app support",
+    "browser comparison"
+  ],
+  "funnel": "MOFU",
+  "targetBuyer": "Importer engineering and after-sales teams diagnosing blank embedded app pages on Android AI Boxes",
+  "intro": "Identify the rendering context and reproduce the original task before attributing a blank application panel to hardware.",
+  "relatedLinks": [
+    [
+      "AI Box Internet Diagnosis",
+      "https://trolink-tek.com/blog/carplay-ai-box-connected-no-internet-diagnosis/"
+    ],
+    [
+      "App Update Signature Conflicts",
+      "https://trolink-tek.com/blog/carplay-ai-box-app-update-signature-conflicts/"
+    ]
+  ],
+  "cta": {
+    "eyebrow": "Define the failing application boundary",
+    "title": "Build an evidence-based application validation scope",
+    "body": "Share the variant, firmware build, supported application and exact failing entry path. Diagnostic access and engineering support must be confirmed for the selected project.",
+    "label": "Request a Test Matrix",
+    "href": "https://trolink-tek.com/#quote"
+  },
+  "publishAt": "2026-11-29T14:10:28+08:00",
+  "updatedAt": "2026-11-29T14:10:28+08:00",
+  "faq": [
+    [
+      "Does a white app page prove the AI Box display is defective?",
+      "No. Confirm which interface remains visible and whether the failure is limited to one application surface. A blank embedded panel and complete display loss need different investigations."
+    ],
+    [
+      "If the same page works in a browser, is WebView broken?",
+      "No. The comparison shows context-dependent behavior. App integration, authentication, navigation and service responses can differ, so engineering must identify the failing layer."
+    ],
+    [
+      "Should support uninstall WebView or clear all app data first?",
+      "Preserve the baseline and use only supplier-approved changes. Uninstalling components or clearing data can remove useful evidence and affect retained sessions or configuration."
+    ],
+    [
+      "Can every AI Box be inspected with Chrome DevTools?",
+      "No. WebView inspection depends on the application build and authorized debugging setup. Ask the supplier or app owner for a supported capture method on a controlled unit."
+    ],
+    [
+      "What should a buyer request before accepting a fix?",
+      "Request the affected configuration, identified owner, approved change and a repeat of the original failing task. Include restart and navigation results where relevant, plus remaining limits."
+    ]
+  ]
+},
+{
   "slug": "carplay-shared-ev-fleets-charging-handover",
   "title": "CarPlay for Shared EV Fleets: Separate Navigation from Charging Handover",
   "category": "Vehicle applications",
