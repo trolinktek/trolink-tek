@@ -1,5 +1,72 @@
 export const blogPosts=[
 {
+  "slug": "single-vs-split-award-automotive-electronics",
+  "title": "Single vs Split Awards for Automotive Electronics: Allocate Orders After Qualification",
+  "category": "OEM / ODM",
+  "categoryLabel": "OEM / ODM",
+  "date": "November 29, 2026",
+  "automationRun": "2026-11-29-19",
+  "author": "TrolinkTek Editorial Team",
+  "metaTitle": "Single vs Split Awards: Automotive Electronics | TrolinkTek",
+  "excerpt": "Compare single and split awards for automotive electronics. Align qualified sources, viable order allocations and support ownership before committing demand.",
+  "image": "/assets/blog/single-vs-split-award-automotive-electronics.png",
+  "imageAlt": "A curved conveyor divides into two lanes carrying unbranded automotive modules toward separate cartons beside a blank portable display",
+  "contentPath": "/content/blog-articles/single-vs-split-award-automotive-electronics.md",
+  "readTime": "11 min read",
+  "primaryKeyword": "single vs split award automotive electronics",
+  "secondaryKeywords": [
+    "supplier award allocation",
+    "active dual sourcing",
+    "qualified standby supplier",
+    "configuration-specific demand",
+    "procurement committee"
+  ],
+  "funnel": "BOFU",
+  "targetBuyer": "Importer sourcing directors and private-label procurement committees allocating demand between approved automotive electronics suppliers",
+  "intro": "Allocate approved demand only where each supply route is commercially viable and its remaining dependencies are understood.",
+  "relatedLinks": [
+    [
+      "Second-Source Qualification",
+      "https://trolink-tek.com/blog/automotive-electronics-second-source-qualification-framework/"
+    ],
+    [
+      "Supplier Selection Matrix",
+      "https://trolink-tek.com/blog/supplier-selection-matrix-automotive-electronics/"
+    ]
+  ],
+  "cta": {
+    "eyebrow": "Turn approved sources into an executable award",
+    "title": "Define the supply scope before allocating demand",
+    "body": "Share the target configuration, market, release assumptions and dependency you want to address. Product scope, supply commitments and project terms require confirmation.",
+    "label": "Submit an RFQ",
+    "href": "https://trolink-tek.com/#quote"
+  },
+  "publishAt": "2026-11-29T19:06:23+08:00",
+  "updatedAt": "2026-11-29T19:06:23+08:00",
+  "faq": [
+    [
+      "Does a split award mean both suppliers are interchangeable?",
+      "No. Each supplier is approved only for a defined scope. Map configuration, installation, software and service differences before allowing either source to fulfill the same customer order."
+    ],
+    [
+      "Is an equal split the safest starting point?",
+      "There is no universal safest percentage. Start with eligible demand, supplier-confirmed release conditions and the exposure being addressed. Compare workable allocations before choosing a ratio."
+    ],
+    [
+      "Can a qualified standby supplier count as active capacity?",
+      "Only to the extent supported by current commitments and readiness evidence. Document activation work, approval currency and capacity confirmation before relying on a standby route for a delivery promise."
+    ],
+    [
+      "Should orders automatically move after a quality problem?",
+      "No. First bound the issue, confirm the receiving route is approved for the affected requirement and obtain an accepted supply commitment. A review trigger is not a production release."
+    ],
+    [
+      "What should the procurement committee approve?",
+      "Approve the defined configuration assignments, realistic releases, unresolved dependencies, operating responsibilities and review triggers. Record who owns each condition and when the allocation decision must be revisited."
+    ]
+  ]
+},
+{
   "slug": "carplay-ai-box-blank-app-page-webview-diagnosis",
   "title": "CarPlay AI Box Blank App Pages: Isolate the WebView Before Replacing Hardware",
   "category": "Technical insight",
