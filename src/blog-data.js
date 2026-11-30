@@ -1,5 +1,72 @@
 export const blogPosts=[
 {
+  "slug": "dashboard-vs-rearview-mirror-carplay-display",
+  "title": "Dashboard vs Rearview Mirror CarPlay Displays: Choose the Installation Boundary",
+  "category": "Product comparison",
+  "categoryLabel": "Product comparison",
+  "date": "November 30, 2026",
+  "automationRun": "2026-11-30-09",
+  "author": "TrolinkTek Editorial Team",
+  "metaTitle": "Dashboard vs Mirror CarPlay Displays | TrolinkTek",
+  "excerpt": "Compare dashboard and rearview mirror CarPlay displays by retained mirror functions, viewing states, mounting and service scope before shortlisting a kit.",
+  "image": "/assets/blog/dashboard-vs-rearview-mirror-carplay-display.png",
+  "imageAlt": "A blank dashboard display below a wide rearview mirror display in an unbranded navy-lit cockpit design study",
+  "contentPath": "/content/blog-articles/dashboard-vs-rearview-mirror-carplay-display.md",
+  "readTime": "11 min read",
+  "primaryKeyword": "dashboard vs rearview mirror CarPlay display",
+  "secondaryKeywords": [
+    "mirror CarPlay screen",
+    "dashboard CarPlay display",
+    "retained mirror functions",
+    "display mounting",
+    "rearview display states"
+  ],
+  "funnel": "TOFU/MOFU",
+  "targetBuyer": "Automotive accessory distributors and installers comparing separate dashboard screens with mirror-mounted phone projection",
+  "intro": "Choose the installation boundary and retained vehicle functions before selecting display shape or optional features.",
+  "relatedLinks": [
+    [
+      "Screen Size and Viewing Position",
+      "https://trolink-tek.com/blog/portable-carplay-screen-size-viewing-position/"
+    ],
+    [
+      "Factory Backup-Camera Compatibility",
+      "https://trolink-tek.com/blog/portable-carplay-screen-factory-backup-camera-compatibility/"
+    ]
+  ],
+  "cta": {
+    "eyebrow": "Start with the vehicle installation boundary",
+    "title": "Match the screen shortlist to retained functions",
+    "body": "Share the vehicle survey, intended display location and required audio and rearview functions. Product form factors, mounting kits and integrations require confirmation.",
+    "label": "Request a Product Shortlist",
+    "href": "https://trolink-tek.com/#quote"
+  },
+  "publishAt": "2026-11-30T09:03:02+08:00",
+  "updatedAt": "2026-11-30T09:03:02+08:00",
+  "faq": [
+    [
+      "Is a rearview mirror CarPlay display always a mirror replacement?",
+      "No. Establish whether the selected product overlays an existing mirror or replaces its assembly. Attachment, retained functions and service work differ between those configurations."
+    ],
+    [
+      "Is a mirror display automatically safer because it clears the dashboard?",
+      "No universal safety conclusion follows from mounting shape. Review the actual installation, required views, controls and display states with a qualified installer and the relevant instructions."
+    ],
+    [
+      "Can both types use the original vehicle camera?",
+      "Only where the exact camera interface and required behavior are supported and verified. A camera input or similar connector does not establish factory-camera compatibility."
+    ],
+    [
+      "Will a mirror screen still provide a rear view without power?",
+      "That depends on its design and installation. Verify the documented optical or camera path and observe the required power-loss state before approving the configuration."
+    ],
+    [
+      "What should a distributor request before ordering samples?",
+      "Request the mount type, retained-function scope, viewing-state description, connection diagram and service-removal instructions. Define the target vehicle and buyer requirement so the sample review answers a specific installation question."
+    ]
+  ]
+},
+{
   "slug": "single-vs-split-award-automotive-electronics",
   "title": "Single vs Split Awards for Automotive Electronics: Allocate Orders After Qualification",
   "category": "OEM / ODM",
