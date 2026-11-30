@@ -1,5 +1,72 @@
 export const blogPosts=[
 {
+  "slug": "cost-of-poor-quality-automotive-electronics",
+  "title": "Cost of Poor Quality in Automotive Electronics: Build a Decision-Ready Ledger",
+  "category": "Quality control",
+  "categoryLabel": "Quality control",
+  "date": "November 30, 2026",
+  "automationRun": "2026-11-30-14",
+  "author": "TrolinkTek Editorial Team",
+  "metaTitle": "Cost of Poor Quality in Automotive Electronics | TrolinkTek",
+  "excerpt": "Build an incident-linked cost-of-poor-quality ledger for automotive electronics. Separate failure loss, quality investment, estimates and supplier recoveries.",
+  "image": "/assets/blog/cost-of-poor-quality-automotive-electronics.png",
+  "imageAlt": "An exploded black automotive module above a service cradle beside a connector, replacement housing, diagnostic cable and plain return box in navy lighting",
+  "contentPath": "/content/blog-articles/cost-of-poor-quality-automotive-electronics.md",
+  "readTime": "11 min read",
+  "primaryKeyword": "cost of poor quality automotive electronics",
+  "secondaryKeywords": [
+    "cost of quality",
+    "internal and external failure costs",
+    "incident cost ledger",
+    "supplier recoveries",
+    "quality improvement budget"
+  ],
+  "funnel": "MOFU",
+  "targetBuyer": "Importer quality leads, procurement managers and finance partners evaluating quality-improvement evidence for automotive electronics",
+  "intro": "Link attributable failure costs to incidents before funding a quality improvement or comparing supplier service burdens.",
+  "relatedLinks": [
+    [
+      "Defect Pareto Analysis",
+      "https://trolink-tek.com/blog/defect-pareto-analysis-automotive-electronics/"
+    ],
+    [
+      "Corrective-Action Effectiveness",
+      "https://trolink-tek.com/blog/corrective-action-effectiveness-verification-automotive-electronics/"
+    ]
+  ],
+  "cta": {
+    "eyebrow": "Define the evaluation boundary",
+    "title": "Connect product evaluation to quality evidence",
+    "body": "Share the intended configuration, installation context and acceptance questions. Confirm available models, documentation and sample scope with the team.",
+    "label": "Request a Sample",
+    "href": "https://trolink-tek.com/#quote"
+  },
+  "publishAt": "2026-11-30T14:05:14+08:00",
+  "updatedAt": "2026-11-30T14:05:14+08:00",
+  "faq": [
+    [
+      "Is inspection spending part of the cost of poor quality?",
+      "In the framework used here, planned inspection is appraisal within the broader cost of quality. Internal and external failure costs form the cost-of-poor-quality view. Identify incident-specific sorting or reinspection separately and document the classification rule with finance."
+    ],
+    [
+      "Should every returned product be counted as a supplier defect?",
+      "No. Record the observation, agreed requirement and investigation status. A return can involve installation mismatch, commercial preference, unclear instructions or a confirmed product failure. Keep unresolved attribution visible instead of assigning a cause before evidence exists."
+    ],
+    [
+      "Can we compare suppliers using cost per shipped unit?",
+      "Only with clearly aligned scope, costing rules, observation periods, product mix and support responsibilities. Report those limitations alongside the number. Differences in reporting completeness or shipment maturity can change the result without demonstrating a supplier-quality difference."
+    ],
+    [
+      "Should supplier credits reduce the original incident cost?",
+      "Preserve the original gross cost and record recoveries separately with their status and timing. A net view can help management, but deleting the gross history hides the operating burden and makes later reconciliation harder."
+    ],
+    [
+      "What should a product team bring to a review?",
+      "Bring the product and configuration scope, incident-linked cost lines, confirmed and estimated totals, allocation rules, open attribution questions and a proposed improvement mechanism. Include the follow-up evidence needed to determine whether the change reduced the intended burden."
+    ]
+  ]
+},
+{
   "slug": "dashboard-vs-rearview-mirror-carplay-display",
   "title": "Dashboard vs Rearview Mirror CarPlay Displays: Choose the Installation Boundary",
   "category": "Product comparison",
