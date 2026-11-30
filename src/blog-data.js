@@ -1,5 +1,72 @@
 export const blogPosts=[
 {
+  "slug": "shared-vs-dedicated-installer-support-automotive-electronics",
+  "title": "Shared vs Dedicated Installer Support for Automotive Electronics",
+  "category": "Market strategy",
+  "categoryLabel": "Market strategy",
+  "date": "November 30, 2026",
+  "automationRun": "2026-11-30-19",
+  "author": "TrolinkTek Editorial Team",
+  "metaTitle": "Shared vs Dedicated Installer Support | TrolinkTek",
+  "excerpt": "Compare shared, dedicated and hybrid installer support for automotive electronics. Define case ownership, backup and supplier escalation before a channel launch.",
+  "image": "/assets/blog/shared-vs-dedicated-installer-support-automotive-electronics.png",
+  "imageAlt": "Three installer workstations with unbranded automotive displays and modules linked by cyan cables to a central coordination hub",
+  "contentPath": "/content/blog-articles/shared-vs-dedicated-installer-support-automotive-electronics.md",
+  "readTime": "11 min read",
+  "primaryKeyword": "shared vs dedicated installer support",
+  "secondaryKeywords": [
+    "installer support model",
+    "automotive electronics distributor support",
+    "case ownership",
+    "supplier escalation",
+    "support handoff"
+  ],
+  "funnel": "BOFU",
+  "targetBuyer": "Automotive electronics importer directors, private-label program managers and installer-network operations leads",
+  "intro": "Choose the support model by demonstrated case ownership, backup continuity and supplier handoff before promising a private channel.",
+  "relatedLinks": [
+    [
+      "Distributor Service Language Coverage",
+      "https://trolink-tek.com/blog/automotive-electronics-distributor-service-language-coverage/"
+    ],
+    [
+      "Installation Capacity Planning",
+      "https://trolink-tek.com/blog/automotive-electronics-installation-capacity-planning/"
+    ]
+  ],
+  "cta": {
+    "eyebrow": "Define the installer program",
+    "title": "Connect your installer network to the product scope",
+    "body": "Share product categories, supported configurations, representative support cases and the intended escalation boundary. Confirm available documentation and project responsibilities with the team.",
+    "label": "Discuss an OEM/ODM Project",
+    "href": "https://trolink-tek.com/#quote"
+  },
+  "publishAt": "2026-11-30T19:02:27+08:00",
+  "updatedAt": "2026-11-30T19:02:27+08:00",
+  "faq": [
+    [
+      "Does dedicated support mean a dedicated engineer?",
+      "No. Dedicated support may refer to intake, coordination or reserved technical capacity. Ask the supplier to define the people, scope, backup and commercial commitment rather than inferring exclusivity from a private contact channel."
+    ],
+    [
+      "Can installers use messaging apps with a shared queue?",
+      "Yes, if the approved workflow captures relevant decisions and evidence in the authoritative case record. Define who performs that capture and how the installer can follow status without depending on one person's message history."
+    ],
+    [
+      "Who should update the installer after supplier escalation?",
+      "Assign that duty explicitly, usually to the installer liaison or visible case owner. Supplier engineering can own technical investigation while the distributor continues to coordinate the installer conversation and permitted next actions."
+    ],
+    [
+      "When should a distributor change support models?",
+      "Review the model when product scope, configuration complexity, case dependencies, coverage requirements or staffing changes. Use pilot evidence and handoff failures to define the needed change; a larger installer count alone does not determine the answer."
+    ],
+    [
+      "Can this worksheet establish a service-level agreement?",
+      "It can prepare the operating scope for negotiation, but it does not create an agreement or legal entitlement. Responsible parties must confirm coverage, targets, exclusions, charges and authorization boundaries in the applicable commercial documents."
+    ]
+  ]
+},
+{
   "slug": "cost-of-poor-quality-automotive-electronics",
   "title": "Cost of Poor Quality in Automotive Electronics: Build a Decision-Ready Ledger",
   "category": "Quality control",
