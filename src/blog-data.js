@@ -1,5 +1,72 @@
 export const blogPosts=[
 {
+  "slug": "carplay-ai-box-app-crash-vs-anr-diagnosis",
+  "title": "CarPlay AI Box App Crashes vs ANRs: Diagnose the Failure Before Replacing Hardware",
+  "category": "Technical insight",
+  "categoryLabel": "Technical insight",
+  "date": "December 1, 2026",
+  "automationRun": "2026-12-01-14",
+  "author": "TrolinkTek Editorial Team",
+  "metaTitle": "CarPlay AI Box App Crashes vs ANRs | TrolinkTek",
+  "excerpt": "Distinguish AI Box app crashes, ANRs and device restarts. Preserve evidence and assign the next investigation before replacing hardware.",
+  "image": "/assets/blog/carplay-ai-box-app-crash-vs-anr-diagnosis.png",
+  "imageAlt": "An unbranded navy AI box below three glass tiles showing a continuous cyan ribbon, a separated ribbon and a stationary loop",
+  "contentPath": "/content/blog-articles/carplay-ai-box-app-crash-vs-anr-diagnosis.md",
+  "readTime": "11 min read",
+  "primaryKeyword": "CarPlay AI Box app crash vs ANR",
+  "secondaryKeywords": [
+    "AI Box app not responding",
+    "Android application exit",
+    "AI Box crash diagnosis",
+    "ANR evidence",
+    "after-sales incident record"
+  ],
+  "funnel": "MOFU",
+  "targetBuyer": "Automotive electronics distributor support leads, importer quality teams and private-label product managers",
+  "intro": "Classify application exit, responsiveness failure and device restart before choosing a recovery action or replacement.",
+  "relatedLinks": [
+    [
+      "AI Box Blank App Pages and WebView",
+      "https://trolink-tek.com/blog/carplay-ai-box-blank-app-page-webview-diagnosis/"
+    ],
+    [
+      "AI Box Thermal Support Triage",
+      "https://trolink-tek.com/blog/carplay-ai-box-thermal-support-triage/"
+    ]
+  ],
+  "cta": {
+    "eyebrow": "Scope the failure investigation",
+    "title": "Turn an app complaint into a bounded evaluation",
+    "body": "Share the supported app, box build, host and failing action. Confirm diagnostic access and engineering scope for your sample investigation.",
+    "label": "Request a Test Matrix",
+    "href": "https://trolink-tek.com/#quote"
+  },
+  "publishAt": "2026-12-01T14:09:45+08:00",
+  "updatedAt": "2026-12-01T14:09:45+08:00",
+  "faq": [
+    [
+      "Does an app returning to the launcher prove a hardware defect?",
+      "No. It is an observed application transition. Preserve the configuration and seek the available exit evidence before assigning a cause or deciding whether the unit needs replacement."
+    ],
+    [
+      "Is every frozen-looking page an ANR?",
+      "No. A stalled content request, display problem or input-path failure can look similar. Record which controls still respond and ask engineering to confirm the event classification with available evidence."
+    ],
+    [
+      "Should support clear app data before collecting a report?",
+      "Preserve the baseline first. Data clearing can change retained state and remove useful context. Use the supplier-approved recovery sequence after confirming evidence availability and account consequences."
+    ],
+    [
+      "Can a distributor always retrieve Android crash and ANR reports?",
+      "No. Access depends on the build, software ownership and authorized tooling. Ask the supplier for a supported capture route and document unavailable evidence rather than bypassing access controls."
+    ],
+    [
+      "What should a buyer request before accepting a fix?",
+      "Request the affected configuration, observed failure boundary, evidence-based owner, approved change and repeated original task. Keep unresolved causes and host or app limits visible in the acceptance record."
+    ]
+  ]
+},
+{
   "slug": "managed-iphone-carplay-compatibility",
   "title": "Managed iPhone CarPlay Compatibility: Confirm Policy Before Buying Hardware",
   "category": "Compatibility",
