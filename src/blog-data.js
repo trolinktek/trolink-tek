@@ -1,5 +1,72 @@
 export const blogPosts=[
 {
+  "slug": "managed-iphone-carplay-compatibility",
+  "title": "Managed iPhone CarPlay Compatibility: Confirm Policy Before Buying Hardware",
+  "category": "Compatibility",
+  "categoryLabel": "Compatibility",
+  "date": "December 1, 2026",
+  "automationRun": "2026-12-01-09",
+  "author": "TrolinkTek Editorial Team",
+  "metaTitle": "Managed iPhone CarPlay Compatibility | TrolinkTek",
+  "excerpt": "Qualify CarPlay with company-managed iPhones. Separate authorized use, vehicle connection, app support and notifications before buying fleet hardware.",
+  "image": "/assets/blog/managed-iphone-carplay-compatibility.png",
+  "imageAlt": "An unbranded smartphone and portable automotive display separated by a translucent glass shield on a navy evaluation bench",
+  "contentPath": "/content/blog-articles/managed-iphone-carplay-compatibility.md",
+  "readTime": "11 min read",
+  "primaryKeyword": "managed iPhone CarPlay compatibility",
+  "secondaryKeywords": [
+    "company iPhone CarPlay",
+    "device management restrictions",
+    "CarPlay notification policy",
+    "fleet phone qualification",
+    "Smart Car Screen compatibility"
+  ],
+  "funnel": "TOFU/MOFU",
+  "targetBuyer": "Fleet procurement managers, automotive electronics distributors and installers qualifying company-managed iPhones",
+  "intro": "Confirm the organization-authorized phone workflow before qualifying CarPlay hardware, applications and notification behavior.",
+  "relatedLinks": [
+    [
+      "Dual SIM iPhone Compatibility",
+      "https://trolink-tek.com/blog/dual-sim-iphone-carplay-compatibility/"
+    ],
+    [
+      "Portable Screens for Rental and Shared Fleets",
+      "https://trolink-tek.com/blog/portable-carplay-screen-rental-fleet-deployment/"
+    ]
+  ],
+  "cta": {
+    "eyebrow": "Qualify the authorized workflow",
+    "title": "Match your fleet configuration to a product shortlist",
+    "body": "Share the permitted tasks, representative phone and OS, vehicle connection and required applications. Request a review without disclosing employee data or management credentials.",
+    "label": "Request a Compatibility Review",
+    "href": "https://trolink-tek.com/#quote"
+  },
+  "publishAt": "2026-12-01T09:08:56+08:00",
+  "updatedAt": "2026-12-01T09:08:56+08:00",
+  "faq": [
+    [
+      "Can a managed iPhone use CarPlay?",
+      "It may, when the organization permits the intended use and the actual phone, vehicle and application configuration supports it. Management enrollment alone does not establish either compatibility or a prohibition."
+    ],
+    [
+      "Does a working personal iPhone prove fleet compatibility?",
+      "No. It demonstrates that one phone configuration works on the equipment. A representative managed phone still needs evaluation with the applicable policy, OS, applications and approved account."
+    ],
+    [
+      "Can a portable screen bypass an employer's restriction?",
+      "Do not purchase or offer it on that basis. Treat phone restrictions as an authorization boundary and ask the organization's administrator to confirm the permitted workflow before evaluating an alternative display."
+    ],
+    [
+      "Is a missing notification the same as a failed CarPlay connection?",
+      "No. Record connection, app availability and notification presentation separately. The administrator and app owner should review the missing behavior before the installer attributes it to hardware."
+    ],
+    [
+      "What should a supplier receive for a compatibility review?",
+      "Provide the authorized task, representative phone and OS, host identity, connection path, proposed accessory and a redacted reproduction. Use administrator confirmation or a policy reference rather than disclosing credentials or the full management configuration."
+    ]
+  ]
+},
+{
   "slug": "shared-vs-dedicated-installer-support-automotive-electronics",
   "title": "Shared vs Dedicated Installer Support for Automotive Electronics",
   "category": "Market strategy",
