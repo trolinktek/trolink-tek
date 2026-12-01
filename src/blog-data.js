@@ -1,5 +1,72 @@
 export const blogPosts=[
 {
+  "slug": "oem-odm-open-book-costing-disclosure-depth",
+  "title": "OEM/ODM Open-Book Costing: How Much Supplier Transparency Do You Need?",
+  "category": "OEM / ODM",
+  "categoryLabel": "OEM / ODM",
+  "date": "December 1, 2026",
+  "automationRun": "2026-12-01-19",
+  "author": "TrolinkTek Editorial Team",
+  "metaTitle": "OEM/ODM Open-Book Costing: Disclosure Depth | TrolinkTek",
+  "excerpt": "Choose the right supplier cost disclosure for an OEM/ODM project. Compare quotes, cost breakdowns and open-book review with a buyer decision worksheet.",
+  "image": "/assets/blog/oem-odm-open-book-costing-disclosure-depth.png",
+  "imageAlt": "An unbranded automotive smart display behind a navy drawer cabinet showing closed, partly open and transparent covered component drawers",
+  "contentPath": "/content/blog-articles/oem-odm-open-book-costing-disclosure-depth.md",
+  "readTime": "11 min read",
+  "primaryKeyword": "OEM ODM open book costing",
+  "secondaryKeywords": [
+    "supplier cost transparency",
+    "cost breakdown",
+    "cost disclosure depth",
+    "fixed-price quotation",
+    "procurement cost reconciliation"
+  ],
+  "funnel": "BOFU",
+  "targetBuyer": "Private-label automotive electronics sourcing leads, finance reviewers and procurement committees",
+  "intro": "Match supplier cost visibility to a concrete buying decision and the evidence your team can review.",
+  "relatedLinks": [
+    [
+      "NRE: Upfront or Unit-Price Recovery",
+      "https://trolink-tek.com/blog/oem-odm-nre-upfront-vs-unit-price-amortization/"
+    ],
+    [
+      "Supplier Price Adjustment Planning",
+      "https://trolink-tek.com/blog/wireless-carplay-adapter-price-adjustment-clause-checklist/"
+    ]
+  ],
+  "cta": {
+    "eyebrow": "Define a reviewable sourcing scope",
+    "title": "Put the cost question into your project brief",
+    "body": "Share the product revision, customization scope, quantity assumptions and the buying decision that needs evidence. Discuss an appropriate disclosure route for the project.",
+    "label": "Submit an RFQ",
+    "href": "https://trolink-tek.com/#quote"
+  },
+  "publishAt": "2026-12-01T19:12:47+08:00",
+  "updatedAt": "2026-12-01T19:12:47+08:00",
+  "faq": [
+    [
+      "Is open-book costing the same as cost-plus pricing?",
+      "No. Open-book describes agreed cost visibility. Cost-plus describes a payment approach. A fixed-price project can include selected cost disclosure if the parties agree the scope and purpose."
+    ],
+    [
+      "Must every OEM/ODM supplier disclose component invoices?",
+      "No universal entitlement is assumed here. Request evidence relevant to the buying decision and confirm what the supplier can share, under which access conditions and with what limitations."
+    ],
+    [
+      "Does a cost breakdown prove the underlying costs?",
+      "No. A breakdown may contain estimates or allocated amounts. Ask how the figures connect to source records, the quoted configuration and the relevant quantity basis before treating them as verified."
+    ],
+    [
+      "Should buyers reject a supplier that declines open-book review?",
+      "Evaluate why the evidence is needed, the proposed alternatives and the remaining uncertainty. A refusal alone does not establish poor quality, while an unresolved material cost question may still prevent approval."
+    ],
+    [
+      "What should the procurement committee approve first?",
+      "Approve the decision purpose, scope, disclosure depth, reviewer and handling boundary before requesting records. Then approve or defer the commercial choice using a reconciliation that states its unresolved assumptions."
+    ]
+  ]
+},
+{
   "slug": "carplay-ai-box-app-crash-vs-anr-diagnosis",
   "title": "CarPlay AI Box App Crashes vs ANRs: Diagnose the Failure Before Replacing Hardware",
   "category": "Technical insight",
