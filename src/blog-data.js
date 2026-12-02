@@ -1,5 +1,72 @@
 export const blogPosts=[
 {
+  "slug": "oem-odm-module-repair-vs-whole-unit-replacement",
+  "title": "OEM/ODM Service Architecture: Repairable Modules or Whole-Unit Replacement?",
+  "category": "OEM / ODM",
+  "categoryLabel": "OEM / ODM",
+  "date": "December 2, 2026",
+  "automationRun": "2026-12-02-19",
+  "author": "TrolinkTek Editorial Team",
+  "metaTitle": "OEM/ODM Module Repair vs Unit Replacement | TrolinkTek",
+  "excerpt": "Choose module repair, depot service or whole-unit exchange before design freeze. Compare fault isolation, complete cost, parts control and release evidence.",
+  "image": "/assets/blog/oem-odm-module-repair-vs-whole-unit-replacement.png",
+  "imageAlt": "The navy rear housing of an unbranded portable car display beside a connector module in a cyan-lined service tray and a precision screwdriver",
+  "contentPath": "/content/blog-articles/oem-odm-module-repair-vs-whole-unit-replacement.md",
+  "readTime": "12 min read",
+  "primaryKeyword": "OEM ODM module repair vs whole unit replacement",
+  "secondaryKeywords": [
+    "automotive electronics service architecture",
+    "field replaceable module",
+    "Smart Car Screen repairability",
+    "depot repair capability",
+    "post-repair verification"
+  ],
+  "funnel": "BOFU",
+  "targetBuyer": "Private-label automotive electronics procurement committees, product managers and after-sales leads",
+  "intro": "Choose an executable service boundary before design freeze by aligning diagnosis, parts, skills, costs and finished-unit release evidence.",
+  "relatedLinks": [
+    [
+      "After-Sales Service Stock Planning",
+      "https://trolink-tek.com/blog/wireless-carplay-adapter-after-sales-service-stock-planning/"
+    ],
+    [
+      "Warranty and RMA Planning",
+      "https://trolink-tek.com/blog/wireless-carplay-adapter-warranty-rma-planning/"
+    ]
+  ],
+  "cta": {
+    "eyebrow": "Define the service boundary before design freeze",
+    "title": "Build the service route into your product brief",
+    "body": "Share the product family, markets, installer or depot capability and support horizon to discuss configuration-specific service options.",
+    "label": "Discuss an OEM/ODM Project",
+    "href": "https://trolink-tek.com/#quote"
+  },
+  "publishAt": "2026-12-02T19:04:27+08:00",
+  "updatedAt": "2026-12-02T19:04:27+08:00",
+  "faq": [
+    [
+      "Does a removable housing mean an accessory is repairable?",
+      "No. Establish the permitted intervention, fault-isolation method, compatible parts, instructions, operator capability and finished-unit verification. Physical access alone does not establish an executable service route."
+    ],
+    [
+      "Is whole-unit exchange always cheaper than module repair?",
+      "No. Compare complete costs and restoration time for the same case population, including unsuccessful repairs, logistics, stock commitments and supported recovery value. Use project evidence rather than a universal percentage."
+    ],
+    [
+      "Can installers perform internal module replacement?",
+      "Only where the product's approved service scope and the installer's demonstrated capability support it. Installation authorization should not be treated as automatic authorization to open, repair or release the device."
+    ],
+    [
+      "Should a repaired device receive functional verification?",
+      "Yes. Engineering and quality should define the checks needed after the authorized intervention. The method should address affected functions and assembly characteristics before the unit returns to service."
+    ],
+    [
+      "When should the procurement committee choose the service model?",
+      "Before design freeze wherever access, part identities, fixtures or release methods affect the design. Refine the model using controlled pilot evidence before making broader service promises."
+    ]
+  ]
+},
+{
   "slug": "firmware-checksum-vs-digital-signature-carplay-accessories",
   "title": "Firmware Checksum vs Digital Signature: What Each Proves for CarPlay Accessories",
   "category": "Technical insight",
