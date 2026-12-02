@@ -1,5 +1,72 @@
 export const blogPosts=[
 {
+  "slug": "portable-carplay-screen-night-brightness-auto-dimming",
+  "title": "Portable CarPlay Screen Night Brightness: What Buyers Should Verify",
+  "category": "Buyer guide",
+  "categoryLabel": "Buyer guide",
+  "date": "December 2, 2026",
+  "automationRun": "2026-12-02-09",
+  "author": "TrolinkTek Editorial Team",
+  "metaTitle": "Portable CarPlay Screen Night Brightness Guide | TrolinkTek",
+  "excerpt": "Choose portable CarPlay screens for night use. Compare dimming controls, dark themes, startup behavior and reflections with a buyer sample worksheet.",
+  "image": "/assets/blog/portable-carplay-screen-night-brightness-auto-dimming.png",
+  "imageAlt": "An unbranded portable dashboard display with a faint cyan route line and a soft windshield reflection inside a parked car at blue hour",
+  "contentPath": "/content/blog-articles/portable-carplay-screen-night-brightness-auto-dimming.md",
+  "readTime": "11 min read",
+  "primaryKeyword": "portable CarPlay screen night brightness",
+  "secondaryKeywords": [
+    "portable CarPlay screen auto dimming",
+    "CarPlay dark appearance",
+    "ambient light sensor",
+    "night screen reflections",
+    "brightness setting retention"
+  ],
+  "funnel": "TOFU/MOFU",
+  "targetBuyer": "Automotive electronics importers, installer networks and private-label product managers selecting Smart Car Screens",
+  "intro": "Separate dark appearance, light output and automatic control before choosing a portable screen for low-light use.",
+  "relatedLinks": [
+    [
+      "Screen Size and Viewing Position",
+      "https://trolink-tek.com/blog/portable-carplay-screen-size-viewing-position/"
+    ],
+    [
+      "Portable CarPlay Screen Buying Guide",
+      "https://trolink-tek.com/blog/portable-carplay-screen-buying-guide/"
+    ]
+  ],
+  "cta": {
+    "eyebrow": "Define the low-light use case",
+    "title": "Shortlist screens around the intended cabin",
+    "body": "Share the target cabins, mounting position, operating hours and required dimming behavior. Ask which configurations can enter a controlled sample review.",
+    "label": "Request a Product Shortlist",
+    "href": "https://trolink-tek.com/#quote"
+  },
+  "publishAt": "2026-12-02T09:05:29+08:00",
+  "updatedAt": "2026-12-02T09:05:29+08:00",
+  "faq": [
+    [
+      "Does a dark CarPlay theme prove that a screen dims enough at night?",
+      "No. A dark theme changes interface colors. Check the portable screen's brightness controls and lowest usable setting separately in the intended mounted position while safely parked."
+    ],
+    [
+      "Do all portable CarPlay screens follow the vehicle's headlights?",
+      "Do not assume that integration. Ask which documented connection or input controls the feature and request a demonstration on the quoted configuration."
+    ],
+    [
+      "Is automatic dimming always better than manual control?",
+      "No universal ranking applies. Compare the usable brightness range, trigger behavior, mounting constraints and preparation effort for the intended customer workflow."
+    ],
+    [
+      "What should a distributor request before approving a night-mode claim?",
+      "Request a definition of the feature, the applicable hardware and firmware, its control trigger, a representative sample demonstration and the operating limitations to include in instructions."
+    ],
+    [
+      "Can a phone photograph establish a numerical brightness specification?",
+      "No. Keep cabin photographs as contextual records. A numerical brightness claim needs an agreed measurement method and evidence applicable to the assembled product and reviewed configuration."
+    ]
+  ]
+},
+{
   "slug": "oem-odm-open-book-costing-disclosure-depth",
   "title": "OEM/ODM Open-Book Costing: How Much Supplier Transparency Do You Need?",
   "category": "OEM / ODM",
