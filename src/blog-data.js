@@ -1,5 +1,72 @@
 export const blogPosts=[
 {
+  "slug": "firmware-checksum-vs-digital-signature-carplay-accessories",
+  "title": "Firmware Checksum vs Digital Signature: What Each Proves for CarPlay Accessories",
+  "category": "Technical insight",
+  "categoryLabel": "Technical insight",
+  "date": "December 2, 2026",
+  "automationRun": "2026-12-02-14",
+  "author": "TrolinkTek Editorial Team",
+  "metaTitle": "Firmware Checksum vs Digital Signature | TrolinkTek",
+  "excerpt": "Compare firmware hashes and digital signatures for CarPlay accessories. Separate file identity, trusted origin and release suitability before distributing updates.",
+  "image": "/assets/blog/firmware-checksum-vs-digital-signature-carplay-accessories.png",
+  "imageAlt": "An unbranded navy automotive adapter beside a closed laptop, two matching clear hexagonal tokens and a metal key on a deep-blue desk",
+  "contentPath": "/content/blog-articles/firmware-checksum-vs-digital-signature-carplay-accessories.md",
+  "readTime": "12 min read",
+  "primaryKeyword": "firmware checksum vs digital signature",
+  "secondaryKeywords": [
+    "firmware SHA-256 verification",
+    "firmware package integrity",
+    "signed firmware",
+    "firmware origin authentication",
+    "CarPlay accessory update evidence"
+  ],
+  "funnel": "MOFU",
+  "targetBuyer": "Automotive electronics importer engineering leads, private-label product managers and quality reviewers",
+  "intro": "Interpret file identity, signing-source trust and release suitability as separate evidence before approving an accessory update.",
+  "relatedLinks": [
+    [
+      "Firmware Release Evidence",
+      "https://trolink-tek.com/blog/carplay-accessory-firmware-release-evidence/"
+    ],
+    [
+      "CarPlay AI Box SBOM Guide",
+      "https://trolink-tek.com/blog/carplay-ai-box-software-bill-of-materials-sbom/"
+    ]
+  ],
+  "cta": {
+    "eyebrow": "Define the firmware evidence boundary",
+    "title": "Separate package verification from functional acceptance",
+    "body": "Share the product revision, update route, target configurations and open evidence questions to discuss a controlled sample review.",
+    "label": "Request a Test Matrix",
+    "href": "https://trolink-tek.com/#quote"
+  },
+  "publishAt": "2026-12-02T14:08:00+08:00",
+  "updatedAt": "2026-12-02T14:08:00+08:00",
+  "faq": [
+    [
+      "Does a matching firmware checksum prove that the supplier sent the file?",
+      "Not by itself. A cryptographic hash comparison supports file identity against a reference. Establish the authority of that reference separately through the approved release channel."
+    ],
+    [
+      "Can SHA-256 replace a digital signature?",
+      "A standalone SHA-256 digest does not provide the same trusted signing relationship. Use the integrity and origin controls required by the product's documented update architecture."
+    ],
+    [
+      "Does signed firmware guarantee compatibility with my hardware?",
+      "No. Confirm the hardware revision, starting release, installation route and validation scope independently. Authentic origin does not establish applicability to every unit."
+    ],
+    [
+      "Does a valid signature mean the device prevents rollback?",
+      "No. Verification of a signature and enforcement of a release-age or version policy are separate controls. Ask what the approved update and recovery routes allow."
+    ],
+    [
+      "What should a buyer request if verification fails?",
+      "Send the package identity, comparison method, expected reference source, observed result and affected configuration to the release owner. Hold distribution until the specific discrepancy receives an approved disposition."
+    ]
+  ]
+},
+{
   "slug": "portable-carplay-screen-night-brightness-auto-dimming",
   "title": "Portable CarPlay Screen Night Brightness: What Buyers Should Verify",
   "category": "Buyer guide",
