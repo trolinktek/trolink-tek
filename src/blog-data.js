@@ -1,5 +1,72 @@
 export const blogPosts=[
 {
+  "slug": "carplay-multilingual-rental-fleets-language-voice-units",
+  "title": "CarPlay for Multilingual Rental Fleets: Language, Voice and Units",
+  "category": "Vehicle applications",
+  "categoryLabel": "Vehicle applications",
+  "date": "December 3, 2026",
+  "automationRun": "2026-12-03-09",
+  "author": "TrolinkTek Editorial Team",
+  "metaTitle": "CarPlay for Multilingual Rental Fleets | TrolinkTek",
+  "excerpt": "Qualify menu language, map labels, spoken guidance and units separately for international rental guests. Use a booking-to-handover configuration worksheet.",
+  "image": "/assets/blog/carplay-multilingual-rental-fleets-language-voice-units.png",
+  "imageAlt": "An unbranded portable car display on a navy rental counter beside a dark travel suitcase and plain car key, with parked cars behind glass",
+  "contentPath": "/content/blog-articles/carplay-multilingual-rental-fleets-language-voice-units.md",
+  "readTime": "12 min read",
+  "primaryKeyword": "CarPlay for multilingual rental fleets",
+  "secondaryKeywords": [
+    "CarPlay navigation language",
+    "portable screen menu language",
+    "spoken navigation guidance",
+    "navigation measurement units",
+    "rental car guest handover"
+  ],
+  "funnel": "TOFU/MOFU",
+  "targetBuyer": "Automotive electronics importers and rental fleet product managers serving international guests",
+  "intro": "Qualify menu language, projected content, spoken guidance and units as separate configuration responsibilities before offering a localized rental journey.",
+  "relatedLinks": [
+    [
+      "Portable Screen Rental Fleet Deployment",
+      "https://trolink-tek.com/blog/portable-carplay-screen-rental-fleet-deployment/"
+    ],
+    [
+      "Managed iPhone Compatibility",
+      "https://trolink-tek.com/blog/managed-iphone-carplay-compatibility/"
+    ]
+  ],
+  "cta": {
+    "eyebrow": "Match the accessory to the guest journey",
+    "title": "Specify the supported language configuration",
+    "body": "Share vehicle groups, phone and app scope, language combinations and your branch handover process to discuss candidate product routes.",
+    "label": "Request a Product Shortlist",
+    "href": "https://trolink-tek.com/#quote"
+  },
+  "publishAt": "2026-12-03T09:02:51+08:00",
+  "updatedAt": "2026-12-03T09:02:51+08:00",
+  "faq": [
+    [
+      "Does a multilingual screen translate every CarPlay application?",
+      "No. The accessory's native menu language and projected application content have different control boundaries. Confirm the selected app, phone settings and observed connected output for the supported configuration."
+    ],
+    [
+      "Will changing the screen language change the navigation voice?",
+      "Do not assume it will. Identify the navigation app's documented voice and language controls on the phone, then demonstrate audible guidance through the intended vehicle audio path while parked."
+    ],
+    [
+      "Should a rental agent change a guest's iPhone language?",
+      "The guest should control personal phone changes after understanding their scope. Use current documented instructions and explain that phone-wide settings can affect other applications. Do not request account credentials."
+    ],
+    [
+      "Can the fleet promise that map labels and spoken units always match?",
+      "No universal promise is justified. Record the requested combination and verify the relevant displayed and spoken outputs in the chosen app and software configuration. Describe unresolved differences before departure."
+    ],
+    [
+      "What should an importer send when requesting samples?",
+      "Send vehicle groups, proposed accessory route, supported phone and app scope, requested interface and voice combinations, units and branch support requirements. Ask for evidence tied to the offered configuration rather than a language count alone."
+    ]
+  ]
+},
+{
   "slug": "oem-odm-module-repair-vs-whole-unit-replacement",
   "title": "OEM/ODM Service Architecture: Repairable Modules or Whole-Unit Replacement?",
   "category": "OEM / ODM",
