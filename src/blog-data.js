@@ -1,5 +1,72 @@
 export const blogPosts=[
 {
+  "slug": "stocked-vs-special-order-automotive-electronics",
+  "title": "Stocked vs Special-Order SKUs for Automotive Electronics Distributors",
+  "category": "Market strategy",
+  "categoryLabel": "Market strategy",
+  "date": "December 3, 2026",
+  "automationRun": "2026-12-03-19",
+  "author": "TrolinkTek Editorial Team",
+  "metaTitle": "Stocked vs Special-Order Electronics SKUs | TrolinkTek",
+  "excerpt": "Choose which automotive electronics configurations deserve forward stock and which need special-order confirmation, with a distributor decision worksheet.",
+  "image": "/assets/blog/stocked-vs-special-order-automotive-electronics.png",
+  "imageAlt": "An unbranded smooth automotive USB accessory on plain navy cartons beside an empty fitted foam tray and a closed order folder",
+  "contentPath": "/content/blog-articles/stocked-vs-special-order-automotive-electronics.md",
+  "readTime": "12 min read",
+  "primaryKeyword": "stocked vs special order automotive electronics",
+  "secondaryKeywords": [
+    "distributor stocking policy",
+    "special-order SKU",
+    "forward stock eligibility",
+    "automotive electronics assortment",
+    "configuration availability promise"
+  ],
+  "funnel": "BOFU",
+  "targetBuyer": "Automotive electronics distributor category managers, importer purchasing committees and operations leaders",
+  "intro": "Decide which approved configurations warrant forward inventory and which need a controlled customer-specific sourcing process.",
+  "relatedLinks": [
+    [
+      "Connected-Car Product Mix Planning",
+      "https://trolink-tek.com/blog/connected-car-product-mix-distributors/"
+    ],
+    [
+      "Central vs Regional Inventory",
+      "https://trolink-tek.com/blog/central-vs-regional-inventory-automotive-electronics/"
+    ]
+  ],
+  "cta": {
+    "eyebrow": "Build an executable distributor range",
+    "title": "Define the stocked core and the configurations that need confirmation",
+    "body": "Share target applications, candidate configurations, demand evidence and packaging requirements to discuss product and OEM/ODM options.",
+    "label": "Discuss an OEM/ODM Project",
+    "href": "https://trolink-tek.com/#quote"
+  },
+  "publishAt": "2026-12-03T19:03:56+08:00",
+  "updatedAt": "2026-12-03T19:03:56+08:00",
+  "faq": [
+    [
+      "Should every high-selling product family have all variants stocked?",
+      "No. Evaluate each sellable configuration. Family sales can hide weak demand for a specific cable kit, language pack or mounting option."
+    ],
+    [
+      "Is special order the same as a backorder?",
+      "No. A backorder normally concerns an unavailable item within an established stocking offer. Special order uses a defined confirmation and sourcing process for that opportunity."
+    ],
+    [
+      "Does a supplier catalog prove current availability?",
+      "No. Confirm the actual configuration, stock or production status, preparation work and fulfillment conditions before communicating a delivery commitment."
+    ],
+    [
+      "Can a low-volume item still justify inventory?",
+      "Yes, where an agreed service obligation or availability need supports a separately approved reserve or stocking policy. Record that purpose rather than forcing it into a sales-volume ranking."
+    ],
+    [
+      "What should a distributor send when discussing a private-label range?",
+      "Send the target market, buyer applications, proposed configurations, stocking statuses, demand evidence and packaging requirements. Identify uncertain variants and the commitment limits requiring review."
+    ]
+  ]
+},
+{
   "slug": "process-capability-cpk-automotive-electronics",
   "title": "Process Capability for Automotive Electronics: When Is Cpk Meaningful?",
   "category": "Quality control",
