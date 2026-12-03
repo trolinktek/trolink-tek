@@ -1,5 +1,72 @@
 export const blogPosts=[
 {
+  "slug": "process-capability-cpk-automotive-electronics",
+  "title": "Process Capability for Automotive Electronics: When Is Cpk Meaningful?",
+  "category": "Quality control",
+  "categoryLabel": "Quality control",
+  "date": "December 3, 2026",
+  "automationRun": "2026-12-03-14",
+  "author": "TrolinkTek Editorial Team",
+  "metaTitle": "Process Capability and Cpk for Electronics | TrolinkTek",
+  "excerpt": "Review supplier Cpk reports by checking characteristic scope, original data, measurement methods and production coverage before making a sourcing decision.",
+  "image": "/assets/blog/process-capability-cpk-automotive-electronics.png",
+  "imageAlt": "An unbranded automotive display housing secured in a navy measuring fixture with a metal probe touching its edge and similar housings behind it",
+  "contentPath": "/content/blog-articles/process-capability-cpk-automotive-electronics.md",
+  "readTime": "12 min read",
+  "primaryKeyword": "process capability Cpk automotive electronics",
+  "secondaryKeywords": [
+    "supplier capability report",
+    "Cp vs Cpk vs Ppk",
+    "within-subgroup variation",
+    "Smart Car Screen housing dimensions",
+    "capability study scope"
+  ],
+  "funnel": "MOFU",
+  "targetBuyer": "Importer supplier-quality engineers, private-label product managers and automotive electronics purchasing committees",
+  "intro": "Assess the scope and validity of a supplier capability report before using Cpk in a sourcing decision.",
+  "relatedLinks": [
+    [
+      "CTQ and Control-Plan Guide",
+      "https://trolink-tek.com/blog/wireless-carplay-adapter-control-plan-ctq-matrix/"
+    ],
+    [
+      "First-Pass Yield vs Final Yield",
+      "https://trolink-tek.com/blog/first-pass-yield-vs-final-yield-automotive-electronics/"
+    ]
+  ],
+  "cta": {
+    "eyebrow": "Qualification evidence for your product",
+    "title": "Define the characteristic and decision before requesting the index",
+    "body": "Share your drawing revision, intended production routes and acceptance responsibilities to discuss available evidence and qualification work.",
+    "label": "Request a Test Matrix",
+    "href": "https://trolink-tek.com/#quote"
+  },
+  "publishAt": "2026-12-03T14:51:20+08:00",
+  "updatedAt": "2026-12-03T14:51:20+08:00",
+  "faq": [
+    [
+      "Does a high Cpk prove a CarPlay accessory is reliable?",
+      "No. It concerns a specified measured characteristic under the study's conditions. Firmware behavior, compatibility, reliability validation and shipment acceptance require their own evidence."
+    ],
+    [
+      "Can a final inspection pass rate replace Cpk?",
+      "No. A pass rate reports observed outcomes in a defined denominator. Capability analysis asks a different question about a measured process relative to specified limits."
+    ],
+    [
+      "Should buyers demand the same Cpk target from every supplier?",
+      "Agree the criterion for the characteristic and decision before reviewing results. Customer requirements, risk, process maturity, study design and uncertainty can change what evidence is appropriate."
+    ],
+    [
+      "Can one cavity's report cover an entire housing tool?",
+      "Only if the report's scope and justified study design support that conclusion. Identify represented cavities and require an explicit plan for any unrepresented production routes."
+    ],
+    [
+      "What should accompany a capability report request?",
+      "Send the product and drawing revisions, characteristic, intended production scope, measurement expectations, proposed decision gate and relevant customer requirements. Request original data and analysis settings with the summary."
+    ]
+  ]
+},
+{
   "slug": "carplay-multilingual-rental-fleets-language-voice-units",
   "title": "CarPlay for Multilingual Rental Fleets: Language, Voice and Units",
   "category": "Vehicle applications",
