@@ -1,5 +1,72 @@
 export const blogPosts=[
 {
+  "slug": "carplay-ai-box-android-version-vs-security-patch-level",
+  "title": "CarPlay AI Box Android Version vs Security Patch Level: What Buyers Should Verify",
+  "category": "Technical insight",
+  "categoryLabel": "Technical insight",
+  "date": "December 4, 2026",
+  "automationRun": "2026-12-04-14",
+  "author": "TrolinkTek Editorial Team",
+  "metaTitle": "AI Box Android Version vs Security Patch Level | TrolinkTek",
+  "excerpt": "Separate Android version, security patch level and firmware identity for CarPlay AI Boxes, with a supplier maintenance evidence worksheet for buyers.",
+  "image": "/assets/blog/carplay-ai-box-android-version-vs-security-patch-level.png",
+  "imageAlt": "An unbranded automotive AI box on a navy pedestal beside a translucent slab with cyan layers and a closed metal case",
+  "contentPath": "/content/blog-articles/carplay-ai-box-android-version-vs-security-patch-level.md",
+  "readTime": "12 min read",
+  "primaryKeyword": "CarPlay AI Box Android version vs security patch level",
+  "secondaryKeywords": [
+    "AI Box software maintenance",
+    "Android security patch baseline",
+    "firmware build identity",
+    "supplier update responsibility",
+    "software evidence worksheet"
+  ],
+  "funnel": "MOFU",
+  "targetBuyer": "Automotive electronics importer engineering teams, private-label product managers and purchasing committees",
+  "intro": "Read platform and maintenance fields separately, then connect each claim to the identified release.",
+  "relatedLinks": [
+    [
+      "AI Box Software Bill of Materials",
+      "https://trolink-tek.com/blog/carplay-ai-box-software-bill-of-materials-sbom/"
+    ],
+    [
+      "Firmware Checksum vs Digital Signature",
+      "https://trolink-tek.com/blog/firmware-checksum-vs-digital-signature-carplay-accessories/"
+    ]
+  ],
+  "cta": {
+    "eyebrow": "Define software evidence before approval",
+    "title": "Review a configuration with a maintenance evidence plan",
+    "body": "Share intended applications, host environment and software support requirements to confirm the available evidence and sample scope.",
+    "label": "Request a Test Matrix",
+    "href": "https://trolink-tek.com/#quote"
+  },
+  "publishAt": "2026-12-04T14:03:48+08:00",
+  "updatedAt": "2026-12-04T14:03:48+08:00",
+  "faq": [
+    [
+      "Does a higher Android version mean an AI Box is more secure?",
+      "The version alone cannot establish that conclusion. Compare the identified build, declared patch baseline, relevant component scope and demonstrated maintenance route, alongside the application's functional requirements."
+    ],
+    [
+      "Is the security patch level the firmware build date?",
+      "No. Treat the declared patch baseline, firmware build identity and manufacturing date as separate records. Ask the supplier to explain their relationship for the configuration offered."
+    ],
+    [
+      "Can an app-store update replace a system update?",
+      "Not as a general rule. Application updates and integrated platform changes address different components. Confirm which supported route maintains each relevant part of the selected device."
+    ],
+    [
+      "What if the supplier cannot explain the patch field?",
+      "Record the uncertainty and hold the affected claim for clarification. A named engineering owner should explain the build and available evidence before a purchasing team treats the label as approval."
+    ],
+    [
+      "Should buyers demand a specific update frequency?",
+      "Set a requirement based on the project and confirm what the supplier can support. A menu or sample does not establish cadence, duration or guaranteed availability of future updates."
+    ]
+  ]
+},
+{
   "slug": "ips-vs-tn-portable-carplay-screens",
   "title": "IPS vs TN Portable CarPlay Screens: What Buyers Should Compare",
   "category": "Product comparison",
