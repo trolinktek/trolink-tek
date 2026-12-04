@@ -1,5 +1,72 @@
 export const blogPosts=[
 {
+  "slug": "ips-vs-tn-portable-carplay-screens",
+  "title": "IPS vs TN Portable CarPlay Screens: What Buyers Should Compare",
+  "category": "Product comparison",
+  "categoryLabel": "Product comparison",
+  "date": "December 4, 2026",
+  "automationRun": "2026-12-04-09",
+  "author": "TrolinkTek Editorial Team",
+  "metaTitle": "IPS vs TN Portable CarPlay Screens | TrolinkTek",
+  "excerpt": "Compare IPS and TN portable CarPlay screens by installed viewing positions, finished-device evidence and revision control, with a buyer shortlist worksheet.",
+  "image": "/assets/blog/ips-vs-tn-portable-carplay-screens.png",
+  "imageAlt": "An unbranded portable automotive display showing an abstract cyan road on a curved navy dashboard evaluation buck, viewed from the side",
+  "contentPath": "/content/blog-articles/ips-vs-tn-portable-carplay-screens.md",
+  "readTime": "12 min read",
+  "primaryKeyword": "IPS vs TN portable CarPlay screens",
+  "secondaryKeywords": [
+    "CarPlay display panel technology",
+    "LCD viewing-angle consistency",
+    "portable screen display assembly",
+    "Smart Car Screen panel selection",
+    "display shortlist worksheet"
+  ],
+  "funnel": "TOFU/MOFU",
+  "targetBuyer": "Automotive electronics importers, installer networks and private-label product managers",
+  "intro": "Choose a display panel by its identified configuration and demonstrated installed viewing scope.",
+  "relatedLinks": [
+    [
+      "Screen Size and Viewing Position",
+      "https://trolink-tek.com/blog/portable-carplay-screen-size-viewing-position/"
+    ],
+    [
+      "Night Brightness and Auto Dimming",
+      "https://trolink-tek.com/blog/portable-carplay-screen-night-brightness-auto-dimming/"
+    ]
+  ],
+  "cta": {
+    "eyebrow": "Define the installed viewing scope",
+    "title": "Shortlist a display configuration with evidence behind it",
+    "body": "Share target cabins, mounting positions and display requirements to confirm available configurations and sample scope.",
+    "label": "Request a Product Shortlist",
+    "href": "https://trolink-tek.com/#quote"
+  },
+  "publishAt": "2026-12-04T09:09:50+08:00",
+  "updatedAt": "2026-12-04T09:09:50+08:00",
+  "faq": [
+    [
+      "Is IPS always the better portable CarPlay screen?",
+      "IPS is generally a stronger starting point for viewing-angle consistency. The complete device still needs application-specific evidence for readability, mounting, controls and supported functions before selection."
+    ],
+    [
+      "Does TN mean a screen cannot be used in a vehicle?",
+      "No. A defined installation may support an acceptable result, but the usable viewing positions and limitations must be demonstrated on the finished configuration rather than inferred from a front-on photograph."
+    ],
+    [
+      "Does an IPS panel prove sunlight readability?",
+      "No. Assess the complete assembly, ambient conditions, surface reflections and installed position. Request the scope and method behind relevant measurements instead of treating the panel label as a visibility guarantee."
+    ],
+    [
+      "Can a panel datasheet approve a repeat order?",
+      "A datasheet supports component identification but cannot establish that the shipped assembly matches the approved configuration. Link the panel or controlled module identity to revision records and substitution approval."
+    ],
+    [
+      "What should an importer send for a product shortlist?",
+      "Send target cabin types, mounting positions, intended eye positions, supported phone requirements and the conditions in which readability matters. Include unresolved evidence and commercial constraints so candidates can be scoped appropriately."
+    ]
+  ]
+},
+{
   "slug": "stocked-vs-special-order-automotive-electronics",
   "title": "Stocked vs Special-Order SKUs for Automotive Electronics Distributors",
   "category": "Market strategy",
