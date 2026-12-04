@@ -1,5 +1,72 @@
 export const blogPosts=[
 {
+  "slug": "oem-odm-mold-transfer-vs-replacement",
+  "title": "OEM/ODM Mold Transfer: Move the Existing Tool or Build a Replacement?",
+  "category": "OEM / ODM",
+  "categoryLabel": "OEM / ODM",
+  "date": "December 4, 2026",
+  "automationRun": "2026-12-04-19",
+  "author": "TrolinkTek Editorial Team",
+  "metaTitle": "OEM/ODM Mold Transfer vs Replacement | TrolinkTek",
+  "excerpt": "Decide whether to transfer an existing injection mold or build replacement tooling, using receiving-factory fit, release evidence and a buyer decision worksheet.",
+  "image": "/assets/blog/oem-odm-mold-transfer-vs-replacement.png",
+  "imageAlt": "Machined steel injection mold secured inside an open navy transport crate beside an unbranded automotive display rear housing",
+  "contentPath": "/content/blog-articles/oem-odm-mold-transfer-vs-replacement.md",
+  "readTime": "12 min read",
+  "primaryKeyword": "OEM ODM mold transfer vs replacement",
+  "secondaryKeywords": [
+    "injection mold transfer",
+    "receiving factory fit review",
+    "tooling adaptation",
+    "tool transfer decision worksheet",
+    "production release"
+  ],
+  "funnel": "BOFU",
+  "targetBuyer": "Private-label automotive electronics sourcing leads, engineering managers and purchasing committees",
+  "intro": "Decide whether an identified mold can support approved parts at the receiving location before authorizing transfer.",
+  "relatedLinks": [
+    [
+      "Tooling Ownership and Asset Boundaries",
+      "https://trolink-tek.com/blog/oem-wireless-carplay-adapter-nre-tooling-asset-ownership/"
+    ],
+    [
+      "Second-Source Qualification",
+      "https://trolink-tek.com/blog/automotive-electronics-second-source-qualification-framework/"
+    ]
+  ],
+  "cta": {
+    "eyebrow": "Define the receiving assessment",
+    "title": "Discuss an OEM/ODM tooling and sourcing decision",
+    "body": "Share the intended product, available asset records and continuity requirements to clarify the project assessment scope.",
+    "label": "Discuss an OEM/ODM Project",
+    "href": "https://trolink-tek.com/#quote"
+  },
+  "publishAt": "2026-12-04T19:03:42+08:00",
+  "updatedAt": "2026-12-04T19:03:42+08:00",
+  "faq": [
+    [
+      "Does owning a mold mean another factory can use it immediately?",
+      "No. Ownership and release arrangements do not establish equipment compatibility, completeness, condition or approved production capability at a new location. Obtain a receiving review and agreed release evidence."
+    ],
+    [
+      "Can a removable insert be transferred without the mold base?",
+      "Possibly, if the receiving factory confirms a suitable base and the necessary interfaces. Identify exactly what is included and which additional resources or adaptations would be required before shipment."
+    ],
+    [
+      "Is transferring tooling always cheaper than making a new mold?",
+      "No universal cost advantage can be assumed. Compare equivalent product revisions and include review, logistics, adaptation, trials, transition supply and unresolved work using actual quotations and documented assumptions."
+    ],
+    [
+      "Do approved parts from the old factory approve the new location?",
+      "They can provide reference evidence, but do not by themselves release the receiving process. Agree on the new location's part, assembly and change-impact evidence before production approval."
+    ],
+    [
+      "What should buyers send with a tooling-transfer inquiry?",
+      "Start with the identified asset boundary, product revision, available technical records, current location, receiving questions and continuity requirement. Confirm authorization before sharing confidential documents and distinguish assessment from production release."
+    ]
+  ]
+},
+{
   "slug": "carplay-ai-box-android-version-vs-security-patch-level",
   "title": "CarPlay AI Box Android Version vs Security Patch Level: What Buyers Should Verify",
   "category": "Technical insight",
