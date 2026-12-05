@@ -1,5 +1,72 @@
 export const blogPosts=[
 {
+  "slug": "oem-odm-firmware-escrow-build-recovery",
+  "title": "OEM/ODM Firmware Escrow: Can You Rebuild and Recover the Product?",
+  "category": "OEM / ODM",
+  "categoryLabel": "OEM / ODM",
+  "date": "December 5, 2026",
+  "automationRun": "2026-12-05-19",
+  "author": "TrolinkTek Editorial Team",
+  "metaTitle": "OEM/ODM Firmware Escrow: Build and Recovery | TrolinkTek",
+  "excerpt": "Evaluate firmware escrow through deposit completeness, independent builds, device recovery and maintenance authority before approving an OEM/ODM continuity plan.",
+  "image": "/assets/blog/oem-odm-firmware-escrow-build-recovery.png",
+  "imageAlt": "Open navy protective case holding a silver storage cartridge and an unbranded electronics module beside another module and a disconnected cable",
+  "contentPath": "/content/blog-articles/oem-odm-firmware-escrow-build-recovery.md",
+  "readTime": "13 min read",
+  "primaryKeyword": "OEM ODM firmware escrow",
+  "secondaryKeywords": [
+    "source code escrow",
+    "independent build verification",
+    "firmware recovery",
+    "software continuity",
+    "signing authority"
+  ],
+  "funnel": "BOFU",
+  "targetBuyer": "Private-label automotive electronics product directors, procurement leaders and engineering managers",
+  "intro": "Approve a demonstrated continuity outcome for an identified product baseline.",
+  "relatedLinks": [
+    [
+      "Software Support Terms in an RFQ",
+      "https://trolink-tek.com/blog/automotive-electronics-rfq-software-support-commitments/"
+    ],
+    [
+      "Shared Platform or Dedicated Firmware Branch",
+      "https://trolink-tek.com/blog/oem-odm-firmware-shared-platform-vs-dedicated-branch/"
+    ]
+  ],
+  "cta": {
+    "eyebrow": "Plan product continuity",
+    "title": "Define a recoverable OEM/ODM baseline",
+    "body": "Share the product, customization scope and required recovery outcome to discuss ownership, dependencies and evidence. Feasibility requires project-specific confirmation.",
+    "label": "Discuss an OEM/ODM Project",
+    "href": "https://trolink-tek.com/#quote"
+  },
+  "publishAt": "2026-12-05T19:10:30+08:00",
+  "updatedAt": "2026-12-05T19:10:30+08:00",
+  "faq": [
+    [
+      "Is a source-code archive enough for firmware continuity?",
+      "No. It demonstrates only that materials were collected unless further evidence establishes completeness, a usable build environment, installation authority and the recovery outcome required for the identified hardware."
+    ],
+    [
+      "Does escrow transfer firmware ownership to the buyer?",
+      "Ownership and permitted use depend on the negotiated rights and underlying licenses. Have qualified legal reviewers assess them; a technical verification report does not establish a transfer of ownership."
+    ],
+    [
+      "Must the supplier deposit private signing keys?",
+      "Do not assume that requirement. Security and platform owners should design an authorized continuity route appropriate to the device trust model, with controlled access and approved handling of sensitive material."
+    ],
+    [
+      "How often should an escrow package be refreshed?",
+      "Agree review events around relevant software, hardware, tooling and dependency changes. The cadence and verification depth should follow the covered configurations and continuity risks rather than a universal interval."
+    ],
+    [
+      "Does verified escrow guarantee future CarPlay compatibility?",
+      "No. Verification covers an identified task and baseline. It cannot guarantee compatibility after phone, vehicle, application or third-party platform changes, or provide rights to components outside the arrangement."
+    ]
+  ]
+},
+{
   "slug": "automotive-electronics-supplier-control-charts",
   "title": "Reading Supplier Control Charts for Automotive Electronics: From Signal to Action",
   "category": "Quality control",
