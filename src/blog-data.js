@@ -1,5 +1,72 @@
 export const blogPosts=[
 {
+  "slug": "automotive-electronics-supplier-control-charts",
+  "title": "Reading Supplier Control Charts for Automotive Electronics: From Signal to Action",
+  "category": "Quality control",
+  "categoryLabel": "Quality control",
+  "date": "December 5, 2026",
+  "automationRun": "2026-12-05-14",
+  "author": "TrolinkTek Editorial Team",
+  "metaTitle": "Supplier Control Charts for Automotive Electronics | TrolinkTek",
+  "excerpt": "Read supplier control charts by checking time order, baseline integrity and reaction records, while separating process signals from product and shipment decisions.",
+  "image": "/assets/blog/automotive-electronics-supplier-control-charts.png",
+  "imageAlt": "Unbranded automotive electronics modules in navy conveyor trays with one module on an inspection spur beneath a lamp",
+  "contentPath": "/content/blog-articles/automotive-electronics-supplier-control-charts.md",
+  "readTime": "13 min read",
+  "primaryKeyword": "automotive electronics supplier control charts",
+  "secondaryKeywords": [
+    "statistical process control",
+    "control limits vs specification limits",
+    "rational subgroup",
+    "process monitoring baseline",
+    "control chart reaction plan"
+  ],
+  "funnel": "MOFU",
+  "targetBuyer": "Automotive electronics importer supplier-quality engineers and private-label engineering managers",
+  "intro": "Connect process signals to a documented investigation and separate product disposition.",
+  "relatedLinks": [
+    [
+      "Process Capability and Cpk",
+      "https://trolink-tek.com/blog/process-capability-cpk-automotive-electronics/"
+    ],
+    [
+      "Production Test Limits and Guard Banding",
+      "https://trolink-tek.com/blog/production-test-limits-vs-specification-limits-guard-banding/"
+    ]
+  ],
+  "cta": {
+    "eyebrow": "Connect monitoring with evidence",
+    "title": "Define the evidence behind production decisions",
+    "body": "Share the accessory configuration, measurable characteristics and production risks to discuss validation scope and monitoring responsibilities.",
+    "label": "Request a Test Matrix",
+    "href": "https://trolink-tek.com/#quote"
+  },
+  "publishAt": "2026-12-05T14:05:36+08:00",
+  "updatedAt": "2026-12-05T14:05:36+08:00",
+  "faq": [
+    [
+      "Does a point outside a control limit mean the product must be rejected?",
+      "No. It triggers investigation under the agreed reaction plan. Product disposition requires the applicable requirements, measurement decision rule and evidence for the affected output. Temporary containment may still be appropriate while risk is assessed."
+    ],
+    [
+      "Can a process inside its control limits make unacceptable products?",
+      "Yes. Monitoring limits describe the chosen process statistic, while specification and acceptance boundaries address product requirements and decisions. Consistent behavior can still be unsuitable for the requirement."
+    ],
+    [
+      "Should a buyer request the same chart for every accessory?",
+      "No. The characteristic, data type, production stream, sampling design and statistical assumptions determine suitability. Ask a qualified reviewer to justify the method for the actual observations."
+    ],
+    [
+      "Can suppliers recalculate limits after a process change?",
+      "They may establish a revised baseline when the change and supporting evidence justify it. Preserve the previous chart, original data, approval and effective sequence so earlier monitoring decisions remain traceable."
+    ],
+    [
+      "What evidence should accompany a chart screenshot?",
+      "Request the characteristic definition, original time-ordered data, process identifiers, chart settings, baseline revision, signal rules and completed reaction records. These make the chart interpretable without treating it as shipment approval."
+    ]
+  ]
+},
+{
   "slug": "motorcycle-carplay-tpms-bundle-buying-guide",
   "title": "Motorcycle CarPlay with TPMS: What Buyers Should Confirm Before Bundling",
   "category": "Buyer guide",
