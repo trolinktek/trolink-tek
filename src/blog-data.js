@@ -1,5 +1,72 @@
 export const blogPosts=[
 {
+  "slug": "motorcycle-carplay-tpms-bundle-buying-guide",
+  "title": "Motorcycle CarPlay with TPMS: What Buyers Should Confirm Before Bundling",
+  "category": "Buyer guide",
+  "categoryLabel": "Buyer guide",
+  "date": "December 5, 2026",
+  "automationRun": "2026-12-05-09",
+  "author": "TrolinkTek Editorial Team",
+  "metaTitle": "Motorcycle CarPlay with TPMS: Buyer Guide | TrolinkTek",
+  "excerpt": "Choose a motorcycle CarPlay TPMS bundle by sensor identity, installation scope, warning behavior and replacement support before approving the offer.",
+  "image": "/assets/blog/motorcycle-carplay-tpms-bundle-buying-guide.png",
+  "imageAlt": "Two unbranded tire pressure sensor caps beside a dark motorcycle display and a detached motorcycle wheel in a navy studio",
+  "contentPath": "/content/blog-articles/motorcycle-carplay-tpms-bundle-buying-guide.md",
+  "readTime": "12 min read",
+  "primaryKeyword": "motorcycle CarPlay with TPMS",
+  "secondaryKeywords": [
+    "motorcycle tire pressure sensors",
+    "TPMS display warning path",
+    "sensor replacement support",
+    "motorcycle display bundle",
+    "TPMS receiver compatibility"
+  ],
+  "funnel": "MOFU",
+  "targetBuyer": "Motorcycle accessory importers, installer networks and private-label product managers",
+  "intro": "Choose an identified display-and-sensor system with a supportable installation and warning path.",
+  "relatedLinks": [
+    [
+      "Motorcycle Display Compatibility",
+      "https://trolink-tek.com/blog/motorcycle-carplay-display-compatibility-fitment/"
+    ],
+    [
+      "Helmet Intercom Audio Compatibility",
+      "https://trolink-tek.com/blog/motorcycle-carplay-helmet-intercom-audio-compatibility/"
+    ]
+  ],
+  "cta": {
+    "eyebrow": "Define the complete accessory system",
+    "title": "Shortlist a motorcycle display and its supported options",
+    "body": "Share the target motorcycles, installation responsibilities and warning requirements to clarify available configurations and evidence.",
+    "label": "Request a Product Shortlist",
+    "href": "https://trolink-tek.com/#quote"
+  },
+  "publishAt": "2026-12-05T09:02:46+08:00",
+  "updatedAt": "2026-12-05T09:02:46+08:00",
+  "faq": [
+    [
+      "Does CarPlay support mean a motorcycle display supports TPMS?",
+      "No. Phone projection and tire-pressure monitoring are separate capabilities. Confirm the exact display configuration, receiver, sensor identities and included package before advertising TPMS."
+    ],
+    [
+      "Can an aftermarket display read the motorcycle's factory sensors?",
+      "Only claim that capability when the supplier documents the supported vehicle system and interface and provides configuration-specific evidence. A TPMS menu or matching frequency description is insufficient."
+    ],
+    [
+      "Are external sensor caps suitable for every motorcycle valve?",
+      "Do not assume universal suitability. Follow the exact sensor and vehicle instructions and obtain qualified installation review, including the specified valve and clearance requirements."
+    ],
+    [
+      "Will a TPMS warning appear or sound during CarPlay navigation?",
+      "That depends on the display's implementation and audio path. Request a demonstration of the identified configuration, including unavailable-sensor states, rather than inferring behavior from the feature list."
+    ],
+    [
+      "What should buyers confirm about replacement sensors?",
+      "Confirm the orderable part, receiver compatibility, wheel assignment, service requirements and supported re-pairing instructions. Keep those records with the approved bundle so dealers can support the installed system."
+    ]
+  ]
+},
+{
   "slug": "oem-odm-mold-transfer-vs-replacement",
   "title": "OEM/ODM Mold Transfer: Move the Existing Tool or Build a Replacement?",
   "category": "OEM / ODM",
