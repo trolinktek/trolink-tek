@@ -1,5 +1,72 @@
 export const blogPosts=[
 {
+  "slug": "carplay-airport-transfer-fleets-passenger-rendezvous",
+  "title": "CarPlay for Airport Transfer Fleets: Buy for the Passenger Rendezvous",
+  "category": "Vehicle applications",
+  "categoryLabel": "Vehicle applications",
+  "date": "December 6, 2026",
+  "automationRun": "2026-12-06-19",
+  "author": "TrolinkTek Editorial Team",
+  "metaTitle": "CarPlay for Airport Transfer Fleets | TrolinkTek",
+  "excerpt": "Qualify airport transfer fleet CarPlay around terminal approach, waiting, vehicle collection and passenger meeting points. Includes a procurement approval worksheet.",
+  "image": "/assets/blog/carplay-airport-transfer-fleets-passenger-rendezvous.png",
+  "imageAlt": "Blank portable automotive display inside an unbranded parked vehicle overlooking a glass airport terminal and luggage trolley at dusk",
+  "contentPath": "/content/blog-articles/carplay-airport-transfer-fleets-passenger-rendezvous.md",
+  "readTime": "12 min read",
+  "primaryKeyword": "CarPlay for airport transfer fleets",
+  "secondaryKeywords": [
+    "airport passenger rendezvous",
+    "terminal collection point",
+    "airport fleet display procurement",
+    "meet-and-greet navigation",
+    "fleet RFQ worksheet"
+  ],
+  "funnel": "BOFU",
+  "targetBuyer": "Airport transfer fleet procurement managers, automotive accessory importers and commercial installers",
+  "intro": "Approve the passenger rendezvous and its operational owners before releasing fleet display quantities.",
+  "relatedLinks": [
+    [
+      "Shuttle Fleet Navigation and Passenger Audio",
+      "https://trolink-tek.com/blog/carplay-shuttle-fleets-navigation-passenger-audio/"
+    ],
+    [
+      "Delivery Fleet Route and Dispatch Alignment",
+      "https://trolink-tek.com/blog/carplay-delivery-fleets-multi-stop-route-sequence/"
+    ]
+  ],
+  "cta": {
+    "eyebrow": "Define the collection journey",
+    "title": "Scope your airport transfer fleet configuration",
+    "body": "Share vehicle cohorts, the rendezvous approval worksheet and installation constraints. Request configuration-specific options and evidence; product and project availability require confirmation.",
+    "label": "Submit an RFQ",
+    "href": "https://trolink-tek.com/#quote"
+  },
+  "publishAt": "2026-12-06T19:02:43+08:00",
+  "updatedAt": "2026-12-06T19:02:43+08:00",
+  "faq": [
+    [
+      "Does CarPlay confirm that a passenger is ready for collection?",
+      "No. Navigation and supported phone functions do not establish passenger readiness. Define the operator's information source, acknowledgement and contact process separately from the display connection."
+    ],
+    [
+      "Can we save one airport pin for every transfer?",
+      "Do not approve a single pin without checking the service scope. Terminal approach, holding location, vehicle collection and passenger meeting point can differ. Keep current operator-approved instructions for each relevant arrangement."
+    ],
+    [
+      "Will a portable screen display the complete booking application?",
+      "Not automatically. Confirm which functions the exact app supports through CarPlay and which remain on the phone or another operational system. Screen size alone does not establish app availability or integration."
+    ],
+    [
+      "Should every vehicle receive the same product?",
+      "Only if the relevant host requirements and installed workflow have been demonstrated for the defined cohorts. A consistent service instruction can coexist with different approved hardware and installation configurations."
+    ],
+    [
+      "What should the fleet include in its RFQ?",
+      "Include vehicle and phone identities, connection and installation requirements, the rendezvous worksheet, expected supplier evidence, operational ownership and known exclusions. Ask for a configuration-specific proposal rather than a universal airport-fleet compatibility promise."
+    ]
+  ]
+},
+{
   "slug": "carplay-ai-box-background-app-task-continuity",
   "title": "CarPlay AI Box Apps Stop in the Background: Diagnose Task Continuity",
   "category": "Technical insight",
