@@ -1,5 +1,72 @@
 export const blogPosts=[
 {
+  "slug": "carplay-usb-hub-splitter-compatibility",
+  "title": "CarPlay USB Hubs and Splitters: Can Buyers Share the Data Port?",
+  "category": "Compatibility",
+  "categoryLabel": "Compatibility",
+  "date": "December 6, 2026",
+  "automationRun": "2026-12-06-09",
+  "author": "TrolinkTek Editorial Team",
+  "metaTitle": "CarPlay USB Hub and Splitter Compatibility | TrolinkTek",
+  "excerpt": "Can a USB hub share the CarPlay data port? Separate hub, splitter and charging roles, then qualify the exact vehicle and accessory configuration.",
+  "image": "/assets/blog/carplay-usb-hub-splitter-compatibility.png",
+  "imageAlt": "Unbranded two-port metal USB hub beside a black connectivity module and a loose USB plug on a navy car console",
+  "contentPath": "/content/blog-articles/carplay-usb-hub-splitter-compatibility.md",
+  "readTime": "13 min read",
+  "primaryKeyword": "CarPlay USB hub compatibility",
+  "secondaryKeywords": [
+    "CarPlay USB splitter",
+    "shared vehicle USB port",
+    "USB hub data topology",
+    "passenger phone charging",
+    "AI Box peripheral port"
+  ],
+  "funnel": "TOFU/MOFU",
+  "targetBuyer": "Automotive electronics distributors, installer networks and private-label product managers",
+  "intro": "Qualify the shared data path before approving a port-sharing accessory bundle.",
+  "relatedLinks": [
+    [
+      "AI Box Factory USB Port Compatibility",
+      "https://trolink-tek.com/blog/carplay-ai-box-factory-usb-port-compatibility/"
+    ],
+    [
+      "Dashboard USB Extension Compatibility",
+      "https://trolink-tek.com/blog/carplay-adapter-dashboard-usb-extension-cable-compatibility/"
+    ]
+  ],
+  "cta": {
+    "eyebrow": "Define the connection path",
+    "title": "Review the complete port-sharing configuration",
+    "body": "Share your vehicle data port, target product, proposed accessory and simultaneous functions to define a bounded compatibility review. Availability requires project confirmation.",
+    "label": "Request a Compatibility Review",
+    "href": "https://trolink-tek.com/#quote"
+  },
+  "publishAt": "2026-12-06T09:06:45+08:00",
+  "updatedAt": "2026-12-06T09:06:45+08:00",
+  "faq": [
+    [
+      "Will any USB hub work with CarPlay?",
+      "Do not assume universal support. Approve the exact vehicle system, hub, cable and attached-device combination for the required functions and operating sequence."
+    ],
+    [
+      "Does a powered hub guarantee a stable CarPlay connection?",
+      "No. An external supply changes the power arrangement but does not prove vehicle support for the data topology. Review both boundaries separately."
+    ],
+    [
+      "Can a splitter provide CarPlay to two phones simultaneously?",
+      "A splitter label does not establish that capability. Require documentation of each branch and the vehicle system's supported sessions; do not advertise simultaneous projection without configuration-specific evidence."
+    ],
+    [
+      "Is an AI Box expansion port the same as a hub at the vehicle socket?",
+      "No. A documented peripheral port on the box and a hub inserted into its vehicle-facing path create different arrangements. Each requires evidence for its intended use."
+    ],
+    [
+      "What should an installer do when a shared connection fails?",
+      "Restore the known direct connection, preserve the component identities and topology, and record the changed behavior. Escalate the bounded configuration instead of treating the observation as a universal hub failure."
+    ]
+  ]
+},
+{
   "slug": "oem-odm-firmware-escrow-build-recovery",
   "title": "OEM/ODM Firmware Escrow: Can You Rebuild and Recover the Product?",
   "category": "OEM / ODM",
