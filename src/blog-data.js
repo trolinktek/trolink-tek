@@ -1,5 +1,72 @@
 export const blogPosts=[
 {
+  "slug": "carplay-ai-box-background-app-task-continuity",
+  "title": "CarPlay AI Box Apps Stop in the Background: Diagnose Task Continuity",
+  "category": "Technical insight",
+  "categoryLabel": "Technical insight",
+  "date": "December 6, 2026",
+  "automationRun": "2026-12-06-14",
+  "author": "TrolinkTek Editorial Team",
+  "metaTitle": "CarPlay AI Box Background App Diagnosis | TrolinkTek",
+  "excerpt": "AI Box tasks stop after switching apps? Separate lifecycle behavior, background restrictions and device interruptions before changing hardware or settings.",
+  "image": "/assets/blog/carplay-ai-box-background-app-task-continuity.png",
+  "imageAlt": "Unbranded black AI box beside overlapping smoked glass panels with a cyan thread passing behind them on a navy work surface",
+  "contentPath": "/content/blog-articles/carplay-ai-box-background-app-task-continuity.md",
+  "readTime": "12 min read",
+  "primaryKeyword": "CarPlay AI Box background apps stop",
+  "secondaryKeywords": [
+    "Android app lifecycle",
+    "AI Box multitasking",
+    "background task continuity",
+    "Doze diagnosis",
+    "app switching recovery"
+  ],
+  "funnel": "MOFU",
+  "targetBuyer": "Automotive electronics distributor support leads, importer quality teams and private-label product managers",
+  "intro": "Approve a supported app transition and restoration workflow before promising unrestricted multitasking.",
+  "relatedLinks": [
+    [
+      "AI Box Crash vs ANR Diagnosis",
+      "https://trolink-tek.com/blog/carplay-ai-box-app-crash-vs-anr-diagnosis/"
+    ],
+    [
+      "AI Box Audio Focus and Recovery",
+      "https://trolink-tek.com/blog/carplay-ai-box-audio-focus-navigation-music-recovery/"
+    ]
+  ],
+  "cta": {
+    "eyebrow": "Define the supported transition",
+    "title": "Validate background task continuity on the offered build",
+    "body": "Share your app bundle, exact leave-and-return sequence and required continuation or restoration behavior. Request configuration-specific evidence; project availability requires confirmation.",
+    "label": "Request a Test Matrix",
+    "href": "https://trolink-tek.com/#quote"
+  },
+  "publishAt": "2026-12-06T14:04:39+08:00",
+  "updatedAt": "2026-12-06T14:04:39+08:00",
+  "faq": [
+    [
+      "Does switching apps mean Android has killed the first app?",
+      "No. The visible activity can change without proving process termination. Record the task and return behavior, then request authorized process evidence if that distinction affects the decision."
+    ],
+    [
+      "Does a dark vehicle screen prove the AI Box is in Doze?",
+      "No. Host display state, box power and Android power-management state are separate observations. Confirm the actual installation and supplier-supported diagnostic evidence before assigning Doze as the cause."
+    ],
+    [
+      "Will more RAM guarantee background task continuity?",
+      "No. Capacity alone does not establish an app's lifecycle behavior, policy support or recovery design. Validate the named task on the offered configuration before choosing a hardware change."
+    ],
+    [
+      "Should support disable every battery optimization setting?",
+      "No. Preserve the baseline and use documented, authorized comparisons with a reversal route. A broad settings change can obscure the trigger and leave the unit outside its agreed support configuration."
+    ],
+    [
+      "What should buyers ask the supplier to demonstrate?",
+      "Ask for the exact app transition, expected continuation or restoration, configuration identities, repeated outcomes and remaining exclusions. Agree who owns app-level investigation and who handles device or connection interruptions."
+    ]
+  ]
+},
+{
   "slug": "carplay-usb-hub-splitter-compatibility",
   "title": "CarPlay USB Hubs and Splitters: Can Buyers Share the Data Port?",
   "category": "Compatibility",
