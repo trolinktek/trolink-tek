@@ -1,5 +1,76 @@
 export const blogPosts=[
 {
+  "slug": "portable-carplay-screen-usb-music-playback",
+  "title": "Can a Portable CarPlay Screen Play USB Music? A Buyer's Guide",
+  "category": "Buyer guide",
+  "categoryLabel": "Buyer guide",
+  "date": "December 7, 2026",
+  "automationRun": "2026-12-07-09",
+  "author": "TrolinkTek Editorial Team",
+  "metaTitle": "Portable CarPlay Screen USB Music Playback | TrolinkTek",
+  "excerpt": "Can a portable CarPlay screen play USB music? Verify the local player, media port, file support and vehicle audio route before choosing a configuration.",
+  "image": "/assets/blog/portable-carplay-screen-usb-music-playback.png",
+  "imageAlt": "Unbranded portable automotive screen with a blank display beside a separate metal USB drive, coiled cable and blurred speaker on a navy counter",
+  "contentPath": "/content/blog-articles/portable-carplay-screen-usb-music-playback.md",
+  "readTime": "12 min read",
+  "primaryKeyword": "portable CarPlay screen USB music playback",
+  "secondaryKeywords": [
+    "local USB media player",
+    "USB flash drive music",
+    "screen media port",
+    "supported audio formats",
+    "vehicle audio route"
+  ],
+  "funnel": "TOFU/MOFU",
+  "targetBuyer": "Automotive electronics importers, private-label product managers and retrofit installers",
+  "intro": "Specify which device stores and plays the music before treating a USB connector as a playback feature.",
+  "relatedLinks": [
+    [
+      "Portable Screen Audio Routing",
+      "https://trolink-tek.com/blog/portable-carplay-screen-audio-routing-guide/"
+    ],
+    [
+      "CarPlay USB Hubs and Splitters",
+      "https://trolink-tek.com/blog/carplay-usb-hub-splitter-compatibility/"
+    ],
+    [
+      "Portable Screen Offline Navigation",
+      "https://trolink-tek.com/blog/portable-carplay-screen-offline-navigation/"
+    ]
+  ],
+  "cta": {
+    "eyebrow": "Define the listening path",
+    "title": "Find a screen for the listening workflow",
+    "body": "Share the intended music library, phone requirements, vehicle audio input and source-switching expectations. Ask which current configurations can be evaluated; features and availability require confirmation.",
+    "label": "Request a Product Shortlist",
+    "href": "https://trolink-tek.com/#quote"
+  },
+  "publishAt": "2026-12-07T09:06:02+08:00",
+  "updatedAt": "2026-12-07T09:06:02+08:00",
+  "faq": [
+    [
+      "Does every portable CarPlay screen play USB music?",
+      "No. Confirm a local media player, an assigned media port and supported storage and file requirements for the exact model. A USB connector or working phone projection session does not establish flash-drive playback."
+    ],
+    [
+      "Is music through CarPlay the same as local USB playback?",
+      "No. CarPlay music uses supported phone applications. Local USB playback requires the screen's own player to read and decode files from supported storage. Specify and evaluate those paths separately."
+    ],
+    [
+      "Can I plug a music drive into the screen's power connector?",
+      "Do not assume that it accepts media. Follow the model's port diagram and approved accessories. Physical connection through an adapter does not create a media-host function."
+    ],
+    [
+      "Does an MP3 filename guarantee playback?",
+      "No. Request the supported encoding and storage requirements, then demonstrate representative files on the approved configuration. Keep a reproducible evaluation library and avoid promising compatibility with every file carrying the same extension."
+    ],
+    [
+      "What should an importer send with a sample request?",
+      "Send the required phone-independent or phone-based workflow, representative media specifications, vehicle audio input, target controls and restart expectations. Include the worksheet and ask for a model-specific demonstration with clear limitations."
+    ]
+  ]
+},
+{
   "slug": "carplay-airport-transfer-fleets-passenger-rendezvous",
   "title": "CarPlay for Airport Transfer Fleets: Buy for the Passenger Rendezvous",
   "category": "Vehicle applications",
