@@ -1,5 +1,76 @@
 export const blogPosts=[
 {
+  "slug": "consignment-vs-wholesale-automotive-electronics",
+  "title": "Consignment vs Wholesale Inventory for Automotive Electronics Distributors",
+  "category": "Market strategy",
+  "categoryLabel": "Market strategy",
+  "date": "December 7, 2026",
+  "automationRun": "2026-12-07-19",
+  "author": "TrolinkTek Editorial Team",
+  "metaTitle": "Consignment vs Wholesale Inventory | TrolinkTek",
+  "excerpt": "Compare consignment and wholesale inventory for automotive electronics distribution. Evaluate stock ownership, settlement, cash exposure and pilot exit decisions.",
+  "image": "/assets/blog/consignment-vs-wholesale-automotive-electronics.png",
+  "imageAlt": "Unbranded portable automotive display and two plain navy cartons on a receiving counter in front of separate blue and warm-lit warehouse shelving bays",
+  "contentPath": "/content/blog-articles/consignment-vs-wholesale-automotive-electronics.md",
+  "readTime": "12 min read",
+  "primaryKeyword": "consignment vs wholesale inventory automotive electronics",
+  "secondaryKeywords": [
+    "finished-goods consignment",
+    "distributor inventory ownership",
+    "channel stock settlement",
+    "wholesale purchasing",
+    "consignment pilot exit"
+  ],
+  "funnel": "BOFU",
+  "targetBuyer": "Automotive electronics importer procurement leads, distributor channel managers and purchasing committees",
+  "intro": "Choose the stock ownership and settlement model your channel can operate and close.",
+  "relatedLinks": [
+    [
+      "Buyer-Consigned Components vs Turnkey Sourcing",
+      "https://trolink-tek.com/blog/buyer-consigned-components-vs-turnkey-oem-odm/"
+    ],
+    [
+      "Stocked vs Special-Order SKUs",
+      "https://trolink-tek.com/blog/stocked-vs-special-order-automotive-electronics/"
+    ],
+    [
+      "Distributor Sell-Through Reporting",
+      "https://trolink-tek.com/blog/automotive-electronics-distributor-sell-through-reporting/"
+    ]
+  ],
+  "cta": {
+    "eyebrow": "Define your channel supply proposal",
+    "title": "Discuss the product scope and purchase model",
+    "body": "Share your product family, territory, expected stock locations and reporting capability. Ask which supply terms are available for your project; consignment availability requires specific written confirmation.",
+    "label": "Submit an RFQ",
+    "href": "https://trolink-tek.com/#quote"
+  },
+  "publishAt": "2026-12-07T19:09:41+08:00",
+  "updatedAt": "2026-12-07T19:09:41+08:00",
+  "faq": [
+    [
+      "Is consignment the same as buying on credit?",
+      "No. A credit purchase can have a payment due date independent of resale. Consignment connects ownership and settlement to the agreed downstream sale arrangement. Review the actual events and obligations rather than relying on the label."
+    ],
+    [
+      "Does consignment remove the distributor's inventory costs?",
+      "No. Storage, receiving, reporting, demonstrations and local service can still require funding. Allocate those costs explicitly and include retrieval and exception handling in the commercial comparison."
+    ],
+    [
+      "Can consigned screens be opened or repackaged for installers?",
+      "Only under the authority and process agreed for that stock. Record the condition change, configuration and any accessories removed. Confirm how demonstration use affects settlement and return eligibility before opening goods."
+    ],
+    [
+      "Should a new distributor always request consignment?",
+      "No. First identify the demand uncertainty and demonstrate reliable custody, reporting and support. A small wholesale order, special-order approach or deferred launch may fit better when consignment operations are not practical."
+    ],
+    [
+      "Does TrolinkTek guarantee consignment supply?",
+      "No consignment service or commercial term is promised by this guide. Submit the product scope and channel proposal for discussion, and obtain written confirmation of the terms available for the specific relationship."
+    ]
+  ]
+},
+{
   "slug": "gage-rr-automotive-electronics-measurement",
   "title": "Gage R&R for Automotive Electronics: Can You Trust the Measurements?",
   "category": "Quality control",
