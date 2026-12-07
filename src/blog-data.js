@@ -1,5 +1,76 @@
 export const blogPosts=[
 {
+  "slug": "gage-rr-automotive-electronics-measurement",
+  "title": "Gage R&R for Automotive Electronics: Can You Trust the Measurements?",
+  "category": "Quality control",
+  "categoryLabel": "Quality control",
+  "date": "December 7, 2026",
+  "automationRun": "2026-12-07-14",
+  "author": "TrolinkTek Editorial Team",
+  "metaTitle": "Gage R&R for Automotive Electronics | TrolinkTek",
+  "excerpt": "Evaluate Gage R&R evidence before trusting automotive electronics measurements. Separate calibration, measurement variation and capability with a supplier review worksheet.",
+  "image": "/assets/blog/gage-rr-automotive-electronics-measurement.png",
+  "imageAlt": "Unbranded black automotive display mounting bracket in a precision fixture beside caliper jaws on a navy metrology bench",
+  "contentPath": "/content/blog-articles/gage-rr-automotive-electronics-measurement.md",
+  "readTime": "12 min read",
+  "primaryKeyword": "Gage R&R automotive electronics",
+  "secondaryKeywords": [
+    "measurement system analysis",
+    "measurement repeatability",
+    "operator reproducibility",
+    "continuous measurement",
+    "supplier quality evidence"
+  ],
+  "funnel": "MOFU",
+  "targetBuyer": "Supplier quality engineers, importer quality managers and private-label sourcing teams",
+  "intro": "Qualify the measurement method before using its numbers to approve a supplier or release a product.",
+  "relatedLinks": [
+    [
+      "Attribute Agreement for Visual Inspection",
+      "https://trolink-tek.com/blog/attribute-agreement-analysis-visual-inspection/"
+    ],
+    [
+      "Process Capability and Cpk",
+      "https://trolink-tek.com/blog/process-capability-cpk-automotive-electronics/"
+    ],
+    [
+      "Test Station Correlation",
+      "https://trolink-tek.com/blog/wireless-carplay-adapter-test-station-correlation-golden-unit-control/"
+    ]
+  ],
+  "cta": {
+    "eyebrow": "Define the measurement decision",
+    "title": "Scope the evidence your quality team needs",
+    "body": "Share the product revision, characteristic, intended decision and existing measurement records. Discuss a project-specific test matrix and confirm responsibilities, available evidence and acceptance criteria.",
+    "label": "Request a Test Matrix",
+    "href": "https://trolink-tek.com/#quote"
+  },
+  "publishAt": "2026-12-07T14:09:45+08:00",
+  "updatedAt": "2026-12-07T14:09:45+08:00",
+  "faq": [
+    [
+      "Is a calibrated instrument enough for production approval?",
+      "No. Calibration provides reference-related evidence for the instrument under its stated conditions. Production suitability also depends on the complete method, fixture, handling, range and decision. Review those factors with the applicable measurement study and ongoing controls."
+    ],
+    [
+      "Can Gage R&R prove that a shipment is acceptable?",
+      "No. It characterizes measurement variation within the evaluated scope. Shipment acceptance still requires the approved requirements, inspection plan, actual results and authorized disposition."
+    ],
+    [
+      "Should visual inspection use this continuous-data study?",
+      "Use an appropriate attribute agreement study for categorical judgments such as accept or reject. Use a continuous measurement analysis when the recorded characteristic is numerical and the study assumptions fit the method."
+    ],
+    [
+      "Is one Gage R&R percentage enough to compare suppliers?",
+      "No. Compare the characteristic, sample selection, method, study design and percentage denominator first. A smaller percentage can reflect a different study range rather than a better production measurement method."
+    ],
+    [
+      "What should a buyer send with a measurement review request?",
+      "Send the product and drawing revisions, characteristic, intended decision, measurement method, representative operating conditions and available raw data. Identify missing evidence and ask for a scoped test matrix with acceptance responsibilities."
+    ]
+  ]
+},
+{
   "slug": "portable-carplay-screen-usb-music-playback",
   "title": "Can a Portable CarPlay Screen Play USB Music? A Buyer's Guide",
   "category": "Buyer guide",
