@@ -1,5 +1,72 @@
 export const blogPosts=[
 {
+  "slug": "carplay-ai-box-32-bit-vs-64-bit-app-compatibility",
+  "title": "CarPlay AI Box 32-Bit vs 64-Bit Apps: Verify the Whole Software Stack",
+  "category": "Technical insight",
+  "categoryLabel": "Technical insight",
+  "date": "December 8, 2026",
+  "automationRun": "2026-12-08-14",
+  "author": "TrolinkTek Editorial Team",
+  "metaTitle": "CarPlay AI Box 32-Bit vs 64-Bit Apps | TrolinkTek",
+  "excerpt": "Verify CarPlay AI box app architecture through firmware ABIs, native libraries and sample evidence. A 64-bit processor alone does not prove app compatibility.",
+  "image": "/assets/blog/carplay-ai-box-32-bit-vs-64-bit-app-compatibility.png",
+  "imageAlt": "Unbranded black automotive AI box beside staggered translucent navy acrylic plates with cyan edge lighting",
+  "contentPath": "/content/blog-articles/carplay-ai-box-32-bit-vs-64-bit-app-compatibility.md",
+  "readTime": "12 min read",
+  "primaryKeyword": "CarPlay AI box 32-bit vs 64-bit app compatibility",
+  "secondaryKeywords": [
+    "Android supported ABIs",
+    "arm64-v8a",
+    "armeabi-v7a",
+    "APK native libraries",
+    "AI box app architecture"
+  ],
+  "funnel": "MOFU",
+  "targetBuyer": "Automotive electronics importer technical product managers, engineering and after-sales teams",
+  "intro": "Match delivered firmware ABIs to the authorized app package before approving an app-dependent bundle.",
+  "relatedLinks": [
+    [
+      "Android Version vs Security Patch Level",
+      "https://trolink-tek.com/blog/carplay-ai-box-android-version-vs-security-patch-level/"
+    ],
+    [
+      "App Update Signature Conflicts",
+      "https://trolink-tek.com/blog/carplay-ai-box-app-update-signature-conflicts/"
+    ]
+  ],
+  "cta": {
+    "eyebrow": "Qualify the complete combination",
+    "title": "Evaluate an AI box against your required application",
+    "body": "Share the authorized app identity, intended task and architecture worksheet. Request an identified sample configuration and confirm supported features, evidence availability and restrictions with the team.",
+    "label": "Request a Sample",
+    "href": "https://trolink-tek.com/#quote"
+  },
+  "publishAt": "2026-12-08T14:05:55+08:00",
+  "updatedAt": "2026-12-08T14:05:55+08:00",
+  "faq": [
+    [
+      "Does a 64-bit processor guarantee 64-bit Android app support?",
+      "No. Verify the application ABIs exposed by the delivered firmware and the app's native-library requirements, then demonstrate the required task on the identified sample."
+    ],
+    [
+      "Is Android version the same as app architecture?",
+      "No. Operating-system version and supported ABIs answer different compatibility questions. Record both and assess the required app against the offered configuration."
+    ],
+    [
+      "Can a 64-bit environment always run a 32-bit app?",
+      "Do not assume it. Ask whether the delivered build supports the required 32-bit ABI and verify the authorized app package and customer task on the sample."
+    ],
+    [
+      "Does an installation error prove an ABI mismatch?",
+      "No. Preserve the exact error and configuration evidence. Review architecture, package identity and other app requirements before assigning a cause or changing firmware."
+    ],
+    [
+      "What should accompany an AI box sample request?",
+      "Provide the required app, authorized distribution route, intended task and completed evidence worksheet. Ask the supplier to identify firmware, supported ABIs, restrictions and responsibility for future changes."
+    ]
+  ]
+},
+{
   "slug": "capacitive-vs-resistive-touchscreen-carplay-displays",
   "title": "Capacitive vs Resistive Touchscreens for CarPlay Displays: A Buyer Comparison",
   "category": "Product comparison",
