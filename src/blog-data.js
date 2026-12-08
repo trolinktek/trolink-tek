@@ -1,5 +1,76 @@
 export const blogPosts=[
 {
+  "slug": "oem-odm-project-staffing-dedicated-vs-shared-engineers",
+  "title": "OEM/ODM Project Staffing: Dedicated Team or Shared Engineers?",
+  "category": "OEM / ODM",
+  "categoryLabel": "OEM / ODM",
+  "date": "December 8, 2026",
+  "automationRun": "2026-12-08-19",
+  "author": "TrolinkTek Editorial Team",
+  "metaTitle": "OEM/ODM Project Staffing: Dedicated vs Shared | TrolinkTek",
+  "excerpt": "Compare dedicated and shared OEM/ODM engineering resources. Use a work-package worksheet to confirm availability, ownership and development deliverables.",
+  "image": "/assets/blog/oem-odm-project-staffing-dedicated-vs-shared-engineers.png",
+  "imageAlt": "Unbranded automotive screen and black AI box on a navy engineering worktable with blue project folders and two empty chairs",
+  "contentPath": "/content/blog-articles/oem-odm-project-staffing-dedicated-vs-shared-engineers.md",
+  "readTime": "13 min read",
+  "primaryKeyword": "OEM ODM project engineering staffing",
+  "secondaryKeywords": [
+    "dedicated engineering team",
+    "shared engineering resources",
+    "work-package resource plan",
+    "engineering allocation",
+    "technical decision ownership"
+  ],
+  "funnel": "BOFU",
+  "targetBuyer": "Automotive electronics importer procurement leads, private-label product managers and purchasing committees",
+  "intro": "Reserve engineering resources against identified work packages, dependencies and accepted outputs.",
+  "relatedLinks": [
+    [
+      "OEM/ODM Stage-Gate Decisions",
+      "https://trolink-tek.com/blog/oem-odm-automotive-electronics-project-stage-gates/"
+    ],
+    [
+      "Upfront or Amortized NRE",
+      "https://trolink-tek.com/blog/oem-odm-nre-upfront-vs-unit-price-amortization/"
+    ],
+    [
+      "Shared Platform or Dedicated Firmware Branch",
+      "https://trolink-tek.com/blog/oem-odm-firmware-shared-platform-vs-dedicated-branch/"
+    ]
+  ],
+  "cta": {
+    "eyebrow": "Define the engineering work",
+    "title": "Plan the resource boundary for your OEM/ODM project",
+    "body": "Share the product configuration, required changes, decision owners and resource worksheet. Confirm available development scope, allocation commitments and commercial boundaries with the team.",
+    "label": "Discuss an OEM/ODM Project",
+    "href": "https://trolink-tek.com/#quote"
+  },
+  "publishAt": "2026-12-08T19:09:06+08:00",
+  "updatedAt": "2026-12-08T19:09:06+08:00",
+  "faq": [
+    [
+      "Does a dedicated team guarantee a faster launch?",
+      "No. Dedicated capacity may improve continuity, but the schedule still depends on scope, expertise, required inputs, equipment, validation and timely decisions. Evaluate an executable work-package plan rather than assuming a speed benefit from the staffing label."
+    ],
+    [
+      "Can shared engineers support a custom product?",
+      "They may, if the necessary expertise, allocation windows, ownership and handoffs are agreed for the actual scope. Customization alone does not prove that exclusive staffing is required; interacting changes and recurring integration work deserve closer review."
+    ],
+    [
+      "Should buyers request individual engineer names?",
+      "Request identifiable project contacts and technical decision owners appropriate to the agreed work. Role coverage, relevant competence, availability and backup arrangements matter more than a long personnel list. Respect confidentiality and avoid collecting unrelated personal information."
+    ],
+    [
+      "Is engineering capacity the same as factory capacity?",
+      "No. Engineering capacity concerns the people and resources needed to develop, integrate and validate the configuration. Factory capacity concerns production work. Both can constrain a project, so connect their plans while keeping their evidence and commitments distinct."
+    ],
+    [
+      "What should an OEM/ODM RFQ include about staffing?",
+      "Include the product configuration, proposed changes, expected deliverables, buyer decision owners, known dependencies and required review windows. Ask the supplier to propose responsible disciplines, allocation commitments, backup routes and commercial boundaries rather than prescribing an unsupported headcount."
+    ]
+  ]
+},
+{
   "slug": "carplay-ai-box-32-bit-vs-64-bit-app-compatibility",
   "title": "CarPlay AI Box 32-Bit vs 64-Bit Apps: Verify the Whole Software Stack",
   "category": "Technical insight",
