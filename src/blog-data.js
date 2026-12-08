@@ -1,5 +1,72 @@
 export const blogPosts=[
 {
+  "slug": "capacitive-vs-resistive-touchscreen-carplay-displays",
+  "title": "Capacitive vs Resistive Touchscreens for CarPlay Displays: A Buyer Comparison",
+  "category": "Product comparison",
+  "categoryLabel": "Product comparison",
+  "date": "December 8, 2026",
+  "automationRun": "2026-12-08-09",
+  "author": "TrolinkTek Editorial Team",
+  "metaTitle": "Capacitive vs Resistive CarPlay Touchscreens | TrolinkTek",
+  "excerpt": "Compare capacitive and resistive touchscreens for CarPlay displays. Define glove, gesture and installation requirements before requesting a product shortlist.",
+  "image": "/assets/blog/capacitive-vs-resistive-touchscreen-carplay-displays.png",
+  "imageAlt": "Unbranded automotive display with blank glass beside a black riding glove and rubber-tipped stylus on a navy showroom plinth",
+  "contentPath": "/content/blog-articles/capacitive-vs-resistive-touchscreen-carplay-displays.md",
+  "readTime": "12 min read",
+  "primaryKeyword": "capacitive vs resistive touchscreen CarPlay display",
+  "secondaryKeywords": [
+    "projected capacitive touch",
+    "resistive touch sensor",
+    "motorcycle display glove support",
+    "CarPlay display gestures",
+    "touch-selection worksheet"
+  ],
+  "funnel": "TOFU/MOFU",
+  "targetBuyer": "Automotive electronics importers, private-label product managers and motorcycle accessory dealers",
+  "intro": "Compare touch sensing through supported customer tasks and finished-unit evidence.",
+  "relatedLinks": [
+    [
+      "Motorcycle Touchscreen vs Handlebar Controller",
+      "https://trolink-tek.com/blog/motorcycle-carplay-touchscreen-vs-handlebar-controller/"
+    ],
+    [
+      "IPS vs TN Portable Screens",
+      "https://trolink-tek.com/blog/ips-vs-tn-portable-carplay-screens/"
+    ]
+  ],
+  "cta": {
+    "eyebrow": "Define the input tasks",
+    "title": "Find a display for your customer interaction requirements",
+    "body": "Share the intended installation, glove or accessory details and required interface actions. Ask which configurations can be evaluated; technology options, customization and availability require confirmation.",
+    "label": "Request a Product Shortlist",
+    "href": "https://trolink-tek.com/#quote"
+  },
+  "publishAt": "2026-12-08T09:07:06+08:00",
+  "updatedAt": "2026-12-08T09:07:06+08:00",
+  "faq": [
+    [
+      "Is capacitive always better than resistive for a CarPlay display?",
+      "No. Select against the customer's required actions and verify the complete offered configuration. A sensing label alone cannot establish the best fit for a particular glove, application or installation."
+    ],
+    [
+      "Does a resistive specification guarantee support for every riding glove?",
+      "No. Require a demonstration with the identified glove and required interface actions. Record restrictions and unresolved tasks rather than extending one observation to every glove."
+    ],
+    [
+      "Does multi-touch hardware guarantee pinch gestures in CarPlay?",
+      "No. Verify the action in the delivered interface and intended application. Sensor capability and the application's supported interaction are separate requirements."
+    ],
+    [
+      "Is IPS the same thing as capacitive touch?",
+      "No. IPS concerns the display panel; capacitive describes touch sensing. Ask for both specifications and evaluate visual performance and input tasks separately."
+    ],
+    [
+      "What should an importer send with a sample request?",
+      "Send the target product category, customer group, intended installation, input object and required actions. Include the worksheet and ask for model-specific evidence, limitations and configuration identity."
+    ]
+  ]
+},
+{
   "slug": "consignment-vs-wholesale-automotive-electronics",
   "title": "Consignment vs Wholesale Inventory for Automotive Electronics Distributors",
   "category": "Market strategy",
