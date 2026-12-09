@@ -1,5 +1,72 @@
 export const blogPosts=[
 {
+  "slug": "carplay-agricultural-fleets-field-entrance-navigation",
+  "title": "CarPlay for Agricultural Fleets: Navigate to the Field Entrance, Not the Parcel Center",
+  "category": "Vehicle applications",
+  "categoryLabel": "Vehicle applications",
+  "date": "December 9, 2026",
+  "automationRun": "2026-12-09-09",
+  "author": "TrolinkTek Editorial Team",
+  "metaTitle": "CarPlay for Agricultural Fleets: Field Access | TrolinkTek",
+  "excerpt": "Plan CarPlay for agricultural service vehicles with verified field entrances, offline preparation and a road-to-gate worksheet before choosing fleet hardware.",
+  "image": "/assets/blog/carplay-agricultural-fleets-field-entrance-navigation.png",
+  "imageAlt": "Blank portable display in a parked farm support vehicle facing an open gate and crop fields in blue morning light",
+  "contentPath": "/content/blog-articles/carplay-agricultural-fleets-field-entrance-navigation.md",
+  "readTime": "12 min read",
+  "primaryKeyword": "CarPlay for agricultural fleets",
+  "secondaryKeywords": [
+    "field entrance navigation",
+    "farm support vehicle display",
+    "verified gate location",
+    "offline map preparation",
+    "agricultural service pickups"
+  ],
+  "funnel": "TOFU/MOFU",
+  "targetBuyer": "Agricultural contractor fleet managers, farm support vehicle buyers and automotive electronics distributors",
+  "intro": "Choose the display after verifying the road-to-gate destination and its access-information owner.",
+  "relatedLinks": [
+    [
+      "Portable Screen Offline Navigation",
+      "https://trolink-tek.com/blog/portable-carplay-screen-offline-navigation/"
+    ],
+    [
+      "Work-Van Installation Fit",
+      "https://trolink-tek.com/blog/portable-carplay-screen-work-van-guide/"
+    ]
+  ],
+  "cta": {
+    "eyebrow": "Match hardware to the road-going fleet",
+    "title": "Build a shortlist for your farm support vehicles",
+    "body": "Share vehicle configurations, existing CarPlay results, installation conditions and an anonymized entrance-handoff example. Ask for suitable options and confirm their scope through sample evaluation.",
+    "label": "Request a Product Shortlist",
+    "href": "https://trolink-tek.com/#quote"
+  },
+  "publishAt": "2026-12-09T09:11:50+08:00",
+  "updatedAt": "2026-12-09T09:11:50+08:00",
+  "faq": [
+    [
+      "Can CarPlay navigate a tractor inside a field?",
+      "This guide does not qualify CarPlay for precision field guidance or tractor control. Use an appropriate specialist system for tasks requiring agricultural positioning, coverage lines or implement integration. A supported road-navigation display does not establish those capabilities."
+    ],
+    [
+      "Should dispatch send the farm address or a field pin?",
+      "Retain both for different purposes. The customer address identifies the business, while a separately verified entrance pin identifies the intended road arrival point. Confirm access permission and current approach instructions with the responsible site contact."
+    ],
+    [
+      "Does a portable screen provide offline maps by itself?",
+      "Do not assume that it does. For phone-projected CarPlay navigation, qualify the phone application, downloaded coverage and actual display connection. Any standalone navigation feature needs separate confirmation for the specific product and software configuration."
+    ],
+    [
+      "Is a farm gate shown on a map always usable?",
+      "No. A map location does not prove permission, clearance, ground condition or current availability. Keep a responsible access-information owner and an exception contact. Drivers should follow the fleet's approved arrival procedure if the entrance differs from the instruction."
+    ],
+    [
+      "What should an agricultural fleet ask a screen supplier first?",
+      "Describe the road-going vehicle, installed head unit, phone, power arrangement, mounting location and environment. Ask which product configurations can be evaluated for that scope. Provide a verified entrance-handoff example so the sample review checks the actual job rather than only a showroom connection."
+    ]
+  ]
+},
+{
   "slug": "oem-odm-project-staffing-dedicated-vs-shared-engineers",
   "title": "OEM/ODM Project Staffing: Dedicated Team or Shared Engineers?",
   "category": "OEM / ODM",
