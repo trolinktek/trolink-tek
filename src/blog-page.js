@@ -14,7 +14,7 @@ document.querySelector('#blog-app').innerHTML=`
 const grid=document.querySelector('#blog-grid');
 const render=category=>{
   const posts=category==='All posts'?blogPosts:blogPosts.filter(post=>post.category===category);
-  grid.innerHTML=posts.map((post,index)=>`<article class="blog-card ${index===0&&category==='All posts'?'featured':''}"><div class="blog-card-image"><img src="${post.image}" alt="${post.title}"><span>${post.category}</span></div><div class="blog-card-copy"><div class="blog-meta"><time>${post.date}</time><span>${post.readTime}</span></div><h2>${post.title}</h2><p>${post.excerpt}</p><a href="/blog/${post.slug}/">Read article &rarr;</a></div></article>`).join('');
+  grid.innerHTML=posts.map((post,index)=>`<article class="blog-card ${index===0&&category==='All posts'?'featured':''}"><div class="blog-card-image"><img src="${post.image}" alt="${post.imageAlt||post.title}" loading="${index<2?'eager':'lazy'}" decoding="async"><span>${post.category}</span></div><div class="blog-card-copy"><div class="blog-meta"><time>${post.date}</time><span>${post.readTime}</span></div><h2>${post.title}</h2><p>${post.excerpt}</p><a href="/blog/${post.slug}/">Read article &rarr;</a></div></article>`).join('');
 };
 document.querySelectorAll('[data-blog-category]').forEach(button=>button.onclick=()=>{document.querySelectorAll('[data-blog-category]').forEach(item=>item.classList.toggle('selected',item===button));render(button.dataset.blogCategory)});
 document.querySelectorAll('[data-footer-category]').forEach(link=>link.onclick=event=>{event.preventDefault();const button=document.querySelector(`[data-blog-category="${link.dataset.footerCategory}"]`);button.click();scrollTo({top:document.querySelector('.blog-categories').offsetTop-80,behavior:'smooth'})});

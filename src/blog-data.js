@@ -11406,6 +11406,64 @@ export const blogPosts=[
     relatedLinks:[['Motorcycle CarPlay Display Vibration Testing: What Buyers Should Ask For','/blog/motorcycle-carplay-display-vibration-validation/'],['Motorcycle CarPlay Display Compatibility and Fitment','/blog/motorcycle-carplay-display-compatibility-fitment/']],
     cta:{eyebrow:'Motorcycle display validation',title:'Match supplier evidence to the intended installation.',body:'Share the use case, assembly, cable and mounting scope to identify which validation evidence supports your claims and where gaps remain.',label:'Request a Test Matrix',href:'https://trolink-tek.com/downloads/'},categoryLabel:'Quality control',funnel:'MOFU'
   }
+,
+{
+  "slug": "wireless-carplay-adapter-supplier-corrective-action",
+  "title": "Wireless CarPlay Adapter Supplier Corrective Action Guide",
+  "metaTitle": "CarPlay Adapter Supplier Corrective Action Guide | TrolinkTek",
+  "excerpt": "Manage a wireless CarPlay adapter supplier corrective action with clear containment, root-cause evidence, validation, lot traceability and closure criteria.",
+  "category": "Quality control",
+  "date": "September 18, 2026",
+  "publishAt": "2026-09-18T19:02:47+08:00",
+  "updatedAt": "2026-09-18T19:02:47+08:00",
+  "author": "TrolinkTek Editorial Team",
+  "image": "/assets/blog/wireless-carplay-adapter-supplier-corrective-action.png",
+  "imageAlt": "Unbranded wireless CarPlay adapters under supplier-quality review with one isolated unit, magnifier, barcode scanner, defect evidence and a corrective-action workflow",
+  "contentPath": "/content/blog-articles/wireless-carplay-adapter-supplier-corrective-action.md",
+  "primaryKeyword": "wireless CarPlay adapter supplier corrective action",
+  "readTime": "13 min read",
+  "intro": "Connect supplier containment, causal evidence, controlled changes and effectiveness checks to a traceable corrective-action record.",
+  "sections": [],
+  "faq": [
+    [
+      "Is a refund or replacement a corrective action?",
+      "It is usually a correction or commercial disposition for a specific case. Corrective action addresses the supported cause and prevents recurrence over the agreed scope."
+    ],
+    [
+      "How quickly should a supplier respond to a SCAR?",
+      "Use the timing agreed in the quality or commercial terms and adjust escalation to risk. Immediate containment may be needed before the full investigation is complete."
+    ],
+    [
+      "What if the supplier cannot reproduce the reported issue?",
+      "Keep the case evidence-based. Confirm configuration and steps, preserve the failed sample, compare direct wired behavior and agree on the next diagnostic action. “No fault found” should not erase unexplained evidence."
+    ],
+    [
+      "Can a firmware update close the corrective action?",
+      "Only after the relevant build is identified, the change is controlled, the original failure is retested, critical regressions are checked and effectiveness evidence meets the closure criteria."
+    ],
+    [
+      "Should every customer complaint create a SCAR?",
+      "No. Use support triage and evidence to distinguish setup, compatibility, isolated damage and confirmed supplier-controlled nonconformity. Severity, recurrence, affected scope and contractual rules should guide escalation."
+    ]
+  ],
+  "relatedLinks": [
+    [
+      "Quality agreement",
+      "/blog/wireless-carplay-adapter-quality-agreement-checklist/"
+    ],
+    [
+      "Corrective action effectiveness",
+      "/blog/corrective-action-effectiveness-verification-automotive-electronics/"
+    ]
+  ],
+  "cta": {
+    "eyebrow": "Supplier quality",
+    "title": "Define the quality evidence for your program",
+    "body": "Share the product configuration and supplier-quality questions for review.",
+    "label": "Discuss an OEM/ODM Project",
+    "href": "https://trolink-tek.com/#quote"
+  }
+}
 ];
 
 export const blogCategories=['All posts','Product comparison','Quality control','Compatibility','Vehicle applications','Buyer guide','Market strategy','OEM / ODM','Technical insight'];

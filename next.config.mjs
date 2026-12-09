@@ -28,6 +28,17 @@ const nextConfig = {
   reactStrictMode: true,
   trailingSlash: true,
   skipTrailingSlashRedirect: true,
+  async redirects() {
+    return [
+      {source: '/products/detail', missing: [{type:'query',key:'id'}], destination:'/products/', permanent:true},
+      {source: '/products/detail/', missing: [{type:'query',key:'id'}], destination:'/products/', permanent:true},
+      {source: '/downloads/cabin-care-car-adapter-instruction-manual/', destination:'/downloads/', permanent:true},
+      {source: '/_legacy/index.html', destination:'/', permanent:true},
+      {source: '/_legacy/:path+/index.html', destination:'/:path+/', permanent:true},
+      {source: '/index.html', destination:'/', permanent:true},
+      {source: '/:path+/index.html', destination:'/:path+/', permanent:true},
+    ];
+  },
   async rewrites() {
     return { beforeFiles: legacyRewrites, afterFiles: [], fallback: [] };
   }

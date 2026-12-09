@@ -2,7 +2,8 @@ import {existsSync, mkdirSync, readFileSync, readdirSync, writeFileSync} from 'n
 import {join, relative, resolve, sep} from 'node:path';
 import {blogPosts} from '../src/blog-data.js';
 import {products as catalogProducts} from '../src/products-full-data.js';
-import {manuals} from '../src/downloads-data.js';
+import {manuals, imageUrl} from '../src/downloads-data.js';
+import {renderPageTemplate} from './render-page-template.mjs';
 
 const root = resolve(import.meta.dirname, '..');
 const output = join(root, 'public', '_legacy');
@@ -127,7 +128,17 @@ function renderPage(sourceFile) {
   const manualMatch = route.match(/^\/downloads\/([^/]+)\/$/);
   const productMatch = route.match(/^\/products\/catalog\/([^/]+)\/$/);
 
-  if (route === '/blog/') {
+  const template = {'/':'main.js','/about/':'about-page.js','/oem-odm/':'oem-odm-page.js','/solutions/':'solutions-page.js','/downloads/':'downloads-page.js'}[route];
+  if (template) {
+    const rendered = renderPageTemplate(root, template, {blogPosts, manuals, imageUrl});
+    sourceHtml = sourceHtml.replace(/(<div\s+id=["'][\w-]+["']\s*>)\s*<\/div>/i, (_, start) => start + rendered + '</div>');
+    // These are the actual page templates, using their own styles and mount.
+    preserveExistingArticle = true;
+  }
+
+  if (template) {
+    // Initial HTML and the browser now contain the same substantive content.
+  } else if (route === '/blog/') {
     const cards = blogPosts.map(post => `<article><img src="${escapeHtml(post.image)}" alt="${escapeHtml(post.imageAlt || post.title)}" loading="lazy"><p>${escapeHtml(post.category)} · ${escapeHtml(post.date)}</p><h2><a href="/blog/${escapeHtml(post.slug)}/">${escapeHtml(post.title)}</a></h2><p>${escapeHtml(post.excerpt)}</p><a href="/blog/${escapeHtml(post.slug)}/">Read article</a></article>`).join('');
     title = originalTitle;
     body = `<main><header><h1>Insights for connected-car buyers.</h1><p>${escapeHtml(description)}</p></header><section><h2>Latest articles</h2><div>${cards}</div></section><section><h2>Need a product recommendation?</h2><p>Share your market, target vehicle segment and customization requirements.</p><a href="/products/">Explore products</a> · <a href="/oem-odm/">Discuss an OEM/ODM project</a></section></main>`;

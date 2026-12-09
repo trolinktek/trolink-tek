@@ -30,7 +30,9 @@ const excludedTopLevelDirectories = new Set([
 ]);
 
 const excludedRoutes = new Set([
-  '/downloads/aroma-carplay-manual/'
+  '/downloads/aroma-carplay-manual/',
+  '/downloads/cabin-care-car-adapter-instruction-manual/',
+  '/products/detail/'
 ]);
 
 const pages = [];
