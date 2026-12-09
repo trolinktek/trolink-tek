@@ -12,7 +12,12 @@ export function renderPageTemplate(root, filename, data) {
   if (end < 0) throw new Error(`Unterminated initial page template: ${filename}`);
   let html = '';
   const mount = {set innerHTML(value) {html = value;}};
-  runInNewContext(source.slice(0, end + 2), {...data, document: {querySelector: () => mount}}, {timeout: 1000});
+  const document = {
+    querySelector: () => mount,
+    createElement: () => ({}),
+    head: {querySelector: () => ({}), append() {}, appendChild() {}}
+  };
+  runInNewContext(source.slice(0, end + 2), {...data, document}, {timeout: 1000});
   if (filename === 'downloads-page.js' && !html.includes('<h1')) {
     html = html.replace('<main>', '<main><h1 class="visually-hidden">TrolinkTek CarPlay Adapter Manuals and Downloads</h1>');
   }

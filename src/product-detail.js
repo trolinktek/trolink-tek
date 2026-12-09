@@ -116,13 +116,13 @@ document.querySelector('#product-app').innerHTML = `
           </div>
           <div class="detail-gallery overview-gallery">${overviewImages.map((image, index) => `
             <button data-image="${image}" aria-label="View product image ${index + 1}">
-              <img src="${image}" alt="${product.title} official image ${index + 1}" onerror="this.closest('button').remove()">
+              <img loading="lazy" decoding="async" src="${image}" alt="${product.title} official image ${index + 1}" onerror="this.closest('button').remove()">
             </button>`).join('')}
           </div>
           ${detailImages.length ? `<div class="product-detail-images">
             <div class="detail-images-heading"><p class="section-label">Product details</p><h3>Official product details.</h3></div>
             ${detailImages.map((image, index) => `<figure>
-              <img src="${image}" alt="${product.title} product detail ${index + 1}" onerror="this.closest('figure').remove()">
+              <img loading="lazy" decoding="async" src="${image}" alt="${product.title} product detail ${index + 1}" onerror="this.closest('figure').remove()">
             </figure>`).join('')}
           </div>` : ''}
         </section>
@@ -130,7 +130,7 @@ document.querySelector('#product-app').innerHTML = `
     </section>
     <section class="related-products">
       <div class="section-head"><div><p class="section-label light">Same category</p><h2>Related ${product.category}.</h2></div><a href="/products/">View all products &rarr;</a></div>
-      <div>${related.map((item) => `<article><a href="${item.local_url}"><img src="${item.image}" alt="${item.title}"></a><h3>${item.title}</h3><a href="${item.local_url}">View details &rarr;</a></article>`).join('')}</div>
+      <div>${related.map((item) => `<article><a href="${item.local_url}"><img loading="lazy" decoding="async" src="${item.image}" alt="${item.title}"></a><h3>${item.title}</h3><a href="${item.local_url}">View details &rarr;</a></article>`).join('')}</div>
     </section>
     <section class="quote detail-quote" id="product-quote">
       <div><p class="section-label light">Product inquiry</p><h2>Confirm this product for your market.</h2><p>Ask for the latest specification sheet, price, MOQ, customization and compatibility information.</p></div>

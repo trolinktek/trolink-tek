@@ -65,7 +65,7 @@ function pageFrame(sourceHtml, title, description, canonical, body, jsonLd = '',
   if (/<link\s+rel=["']canonical["'][^>]*>/i.test(html)) html = html.replace(/<link\s+rel=["']canonical["'][^>]*>/i, `<link rel="canonical" href="${escapeHtml(canonical)}">`);
   else html = html.replace('</head>', `<link rel="canonical" href="${escapeHtml(canonical)}"></head>`);
   if (!/<style[^>]+id=["']ssr-fallback-style["']/i.test(html)) html = html.replace('</head>', `<style id="ssr-fallback-style">.ssr-seo-content{min-height:100vh;background:#fff;color:#0a1830;font-family:Manrope,Arial,sans-serif}.ssr-seo-content .header{height:76px;display:flex;align-items:center;gap:32px;padding:0 max(24px,calc((100vw - 1240px)/2));background:#06172d;color:#fff}.ssr-seo-content .brand{margin-right:auto}.ssr-seo-content .brand img{width:190px;max-height:44px;object-fit:contain;filter:brightness(0) invert(1)}.ssr-seo-content nav{display:flex;gap:24px;font-size:14px}.ssr-seo-content nav a{color:#fff}.ssr-seo-content .btn{display:inline-flex;align-items:center;justify-content:center;min-height:44px;padding:0 20px;border-radius:6px;background:#0869ff;color:#fff;font-weight:700}.ssr-seo-content .ssr-content{max-width:1240px;margin:0 auto;padding:90px 28px 120px}.ssr-seo-content .ssr-content .section-label{color:#0869ff;font-size:11px;font-weight:800;letter-spacing:.16em;text-transform:uppercase}.ssr-seo-content .ssr-content h1{max-width:900px;margin:14px 0 20px;font-size:clamp(38px,5vw,64px);line-height:1.05;letter-spacing:-.045em}.ssr-seo-content .ssr-content>p{max-width:760px;color:#627086;font-size:17px;line-height:1.75}.ssr-seo-content .ssr-links{display:flex;flex-wrap:wrap;gap:14px;margin-top:34px}.ssr-seo-content .ssr-links a{color:#0869ff;font-weight:700}.ssr-seo-content footer{padding:44px max(24px,calc((100vw - 1240px)/2));background:#030e1c;color:#8fa0b7;font-size:12px}@media(max-width:760px){.ssr-seo-content .header{height:auto;min-height:68px;padding:14px 20px;flex-wrap:wrap;gap:16px}.ssr-seo-content nav{order:3;width:100%;justify-content:space-between;gap:12px;font-size:12px}.ssr-seo-content .header>.btn{margin-left:auto}.ssr-seo-content .ssr-content{padding:58px 22px 84px}}</style></head>`);
-  if (jsonLd && !preserveExistingArticle) html = html.replace('</head>', `<script type="application/ld+json">${JSON.stringify(jsonLd).replace(/</g, '\\u003c')}</script></head>`);
+  if (jsonLd) html = html.replace('</head>', `<script type="application/ld+json">${JSON.stringify(jsonLd).replace(/</g, '\\u003c')}</script></head>`);
   if (!preserveExistingArticle) {
     const mount = html.match(/<div\s+id=["']([^"']+)["']\s*>\s*<\/div>/i)?.[1];
     if (mount) html = html.replace(new RegExp(`<div\\s+id=["']${mount}["']\\s*>\\s*<\\/div>`, 'i'), `<div id="${mount}"><div class="ssr-seo-content">${body}</div></div>`);
@@ -158,8 +158,27 @@ function renderPage(sourceFile) {
     const product = catalogProducts.find(item => item.slug === productMatch[1]);
     if (product) {
       title = `${product.title} | TrolinkTek`;
-      body = productBody(product);
       canonical = `${site}${product.local_url || route}`;
+      description = `${product.title} from TrolinkTek. Review published parameters, official images and related ${product.category.toLowerCase()}, then request current specifications.`;
+      const rendered = renderPageTemplate(root, 'product-detail.js', {
+        products: catalogProducts, carplayAdapters: [], carplayAiBoxes: [], smartCarScreens: [],
+        location: {pathname: route, search: ''}, URLSearchParams
+      });
+      sourceHtml = sourceHtml.replace(/(<div\s+id=["']product-app["']\s*>)\s*<\/div>/i, (_, start) => start + rendered + '</div>');
+      preserveExistingArticle = true;
+      schema = {'@context':'https://schema.org','@graph':[
+        {'@type':'Product','@id':`${canonical}#product`,name:product.title,url:canonical,
+          description,category:product.category,productID:String(product.id),
+          model:product.specs?.find(spec => spec.label.toLowerCase() === 'model')?.value,
+          brand:{'@type':'Brand',name:'TrolinkTek'},
+          image:[...new Set([product.image,...(product.gallery || [])])].map(image => new URL(image,site).href),
+          additionalProperty:(product.specs || []).map(spec => ({'@type':'PropertyValue',name:spec.label,value:spec.value}))},
+        {'@type':'BreadcrumbList',itemListElement:[
+          {'@type':'ListItem',position:1,name:'Home',item:`${site}/`},
+          {'@type':'ListItem',position:2,name:'Products',item:`${site}/products/`},
+          {'@type':'ListItem',position:3,name:product.title,item:canonical}
+        ]}
+      ]};
     }
   } else if (manualMatch) {
     const manual = manuals.find(item => item.slug === manualMatch[1]);
