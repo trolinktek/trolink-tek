@@ -1,5 +1,72 @@
 export const blogPosts=[
 {
+  "slug": "pfmea-automotive-electronics-supplier-risk-review",
+  "title": "PFMEA for Automotive Electronics: Turn Supplier Risks Into Prevention",
+  "category": "Quality control",
+  "categoryLabel": "Quality control",
+  "date": "December 14, 2026",
+  "automationRun": "2026-12-09-14",
+  "author": "TrolinkTek Editorial Team",
+  "metaTitle": "PFMEA for Automotive Electronics Suppliers | TrolinkTek",
+  "excerpt": "Review automotive electronics PFMEA by tracing failure mechanisms to prevention, detection and verified actions. Includes a practical supplier-review worksheet.",
+  "image": "/assets/blog/pfmea-automotive-electronics-supplier-risk-review.png",
+  "imageAlt": "Gloved hand adjusting an assembly fixture beside an unbranded automotive electronics module, connector nest and separated component trays",
+  "contentPath": "/content/blog-articles/pfmea-automotive-electronics-supplier-risk-review.md",
+  "readTime": "12 min read",
+  "primaryKeyword": "PFMEA automotive electronics supplier review",
+  "secondaryKeywords": [
+    "process failure mode and effects analysis",
+    "manufacturing risk prevention",
+    "failure mode cause and effect",
+    "supplier risk review worksheet",
+    "prevention versus detection controls"
+  ],
+  "funnel": "MOFU",
+  "targetBuyer": "Automotive electronics importer quality managers, private-label product managers and supplier engineering teams",
+  "intro": "Trace potential process failures to implemented controls and verified actions before accepting a supplier risk-review spreadsheet.",
+  "relatedLinks": [
+    [
+      "Control Plan vs Inspection Plan",
+      "https://trolink-tek.com/blog/automotive-electronics-control-plan-vs-inspection-plan/"
+    ],
+    [
+      "Production Line Clearance and Changeover",
+      "https://trolink-tek.com/blog/automotive-electronics-production-line-clearance-changeover/"
+    ]
+  ],
+  "cta": {
+    "eyebrow": "Connect process risks to verification",
+    "title": "Define the evidence your supplier review needs",
+    "body": "Share your product configuration, process concern and intended approval decision. Request a verification matrix and confirm scope, evidence ownership and disclosure limits with the supplier.",
+    "label": "Request a Test Matrix",
+    "href": "https://trolink-tek.com/#quote"
+  },
+  "publishAt": "2026-12-14T09:04:38+08:00",
+  "updatedAt": "2026-12-14T09:04:38+08:00",
+  "faq": [
+    [
+      "Is PFMEA the same as a control plan?",
+      "No. PFMEA examines potential process failures and the actions needed to address their risks. A control plan defines operational controls. Trace the important risk decisions into the relevant production documents and records."
+    ],
+    [
+      "Does an approved PFMEA prove the shipment is acceptable?",
+      "No. Shipment acceptance still requires the agreed configuration, inspection and release evidence. A risk-analysis document does not replace product-specific verification or unit and lot records."
+    ],
+    [
+      "Should buyers compare suppliers using one risk score?",
+      "Only after understanding the adopted method, criteria, scope and evidence. Scores created under different assumptions are not automatically comparable. Review unresolved consequences and action evidence with the responsible quality team."
+    ],
+    [
+      "Can final inspection replace prevention actions?",
+      "Do not assume it can. Inspection may detect a failure without changing the cause that creates it. Ask what each action addresses and verify the proposed control under the approved process."
+    ],
+    [
+      "What should accompany a PFMEA-related sample request?",
+      "Provide the product configuration, process concern and intended approval decision. Request the relevant risk-review scope, control references and a verification matrix, with owners for evidence gaps and any agreed disclosure limits."
+    ]
+  ]
+},
+{
   "slug": "carplay-agricultural-fleets-field-entrance-navigation",
   "title": "CarPlay for Agricultural Fleets: Navigate to the Field Entrance, Not the Parcel Center",
   "category": "Vehicle applications",
