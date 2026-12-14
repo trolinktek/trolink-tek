@@ -1,5 +1,73 @@
 export const blogPosts=[
 {
+  "slug": "automotive-electronics-sku-rationalization",
+  "title": "Automotive Electronics SKU Rationalization: Retire Duplicates Without Losing Buyer Coverage",
+  "category": "Market strategy",
+  "categoryLabel": "Market strategy",
+  "date": "December 14, 2026",
+  "automationRun": "2026-12-09-19",
+  "backfillFor": "2026-12-09-19",
+  "author": "TrolinkTek Editorial Team",
+  "metaTitle": "Automotive Electronics SKU Rationalization | TrolinkTek",
+  "excerpt": "Decide which automotive electronics SKUs to retain, consolidate or retire. Preserve buyer coverage with substitution evidence and a management exit worksheet.",
+  "image": "/assets/blog/automotive-electronics-sku-rationalization.png",
+  "imageAlt": "Buyer hands moving a compact sample into a review tray beside unbranded adapter, AI box, dashboard screen and motorcycle display samples on a navy table",
+  "contentPath": "/content/blog-articles/automotive-electronics-sku-rationalization.md",
+  "readTime": "12 min read",
+  "primaryKeyword": "automotive electronics SKU rationalization",
+  "secondaryKeywords": [
+    "distributor assortment review",
+    "SKU consolidation",
+    "product retirement",
+    "substitution evidence",
+    "buyer coverage"
+  ],
+  "funnel": "BOFU",
+  "targetBuyer": "Automotive electronics distributor category managers, importer procurement committees and private-label product leaders",
+  "intro": "Retire redundant offers only after buyer coverage, substitution evidence and remaining commitments are visible.",
+  "relatedLinks": [
+    [
+      "Stocked vs Special-Order SKUs",
+      "https://trolink-tek.com/blog/stocked-vs-special-order-automotive-electronics/"
+    ],
+    [
+      "Distributor Sell-Through Reporting",
+      "https://trolink-tek.com/blog/automotive-electronics-distributor-sell-through-reporting/"
+    ]
+  ],
+  "cta": {
+    "eyebrow": "Plan the retained product range",
+    "title": "Define the product scope behind your next RFQ",
+    "body": "Share the current SKU map, target markets and buyer jobs to discuss the retained configurations, proposed replacements and packaging requirements. Confirm scope and exclusions before committing to supply.",
+    "label": "Submit an RFQ",
+    "href": "https://trolink-tek.com/#quote"
+  },
+  "publishAt": "2026-12-14T19:05:11+08:00",
+  "updatedAt": "2026-12-14T19:05:11+08:00",
+  "faq": [
+    [
+      "Should the lowest-selling automotive electronics SKU always be retired?",
+      "No. Check eligible availability, data completeness, distinct buyer coverage and remaining commitments before deciding. Low sales identify a review candidate, not an automatic exit."
+    ],
+    [
+      "Can similar-looking CarPlay products share one replacement code?",
+      "Only under approved product-identity and substitution rules. Verify the exact configurations and preserve revision, kit and traceability differences even if the public offer becomes simpler."
+    ],
+    [
+      "Is moving a product to special order the same as retiring it?",
+      "No. Special order retains an offer with a different fulfillment promise. Retirement closes new business at a defined boundary while existing obligations may continue."
+    ],
+    [
+      "What should management approve in a rationalization review?",
+      "Approve the outcome, coverage tradeoff, economic assumptions, remaining obligations, effective boundary and accountable owners. Identify any qualification or customer acceptance needed before execution."
+    ],
+    [
+      "What should a distributor send when requesting a revised product shortlist?",
+      "Send the current SKU map, buyer jobs, target markets, installation requirements, proposed substitutions and unresolved support constraints. Request a configuration-specific proposal with assumptions and exclusions visible."
+    ]
+  ]
+},
+{
   "slug": "portable-carplay-dash-cam-memory-card-speed-endurance",
   "title": "Portable CarPlay Dash Cam Memory Cards: Speed Class vs Endurance",
   "category": "Technical insight",
