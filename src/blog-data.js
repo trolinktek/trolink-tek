@@ -1,5 +1,73 @@
 export const blogPosts=[
 {
+  "slug": "portable-carplay-dash-cam-memory-card-speed-endurance",
+  "title": "Portable CarPlay Dash Cam Memory Cards: Speed Class vs Endurance",
+  "category": "Technical insight",
+  "categoryLabel": "Technical insight",
+  "date": "December 14, 2026",
+  "automationRun": "2026-12-10-14",
+  "backfillFor": "2026-12-10-14",
+  "author": "TrolinkTek Editorial Team",
+  "metaTitle": "CarPlay Dash Cam Cards: Speed vs Endurance | TrolinkTek",
+  "excerpt": "Separate card compatibility, sustained writing and endurance for portable CarPlay dash cams. Includes a media qualification worksheet and recording-gap diagnosis.",
+  "image": "/assets/blog/portable-carplay-dash-cam-memory-card-speed-endurance.png",
+  "imageAlt": "Unmarked memory cards in an inspection holder and a gloved hand beside an inactive portable automotive camera screen on a navy workbench",
+  "contentPath": "/content/blog-articles/portable-carplay-dash-cam-memory-card-speed-endurance.md",
+  "readTime": "11 min read",
+  "primaryKeyword": "portable CarPlay dash cam memory card speed vs endurance",
+  "secondaryKeywords": [
+    "sustained writing",
+    "SD speed class",
+    "recording media qualification",
+    "dash cam recording gaps",
+    "memory card endurance"
+  ],
+  "funnel": "MOFU",
+  "targetBuyer": "Automotive electronics importer engineering teams, private-label product managers and after-sales leads",
+  "intro": "Qualify recording media against the exact recorder configuration by separating compatibility, sustained writing and endurance evidence.",
+  "relatedLinks": [
+    [
+      "Portable Screen and Dash Cam Buying Guide",
+      "https://trolink-tek.com/blog/portable-carplay-screen-dash-cam-buying-guide/"
+    ],
+    [
+      "Loop Recording vs Event Protection",
+      "https://trolink-tek.com/blog/portable-carplay-dash-cam-loop-recording-event-protection/"
+    ]
+  ],
+  "cta": {
+    "eyebrow": "Scope recording media evidence",
+    "title": "Qualify the card and recorder together",
+    "body": "Share the screen configuration, proposed card documentation and observed recording symptom. Agree on a scoped validation matrix and the evidence needed for approval.",
+    "label": "Request a Test Matrix",
+    "href": "https://trolink-tek.com/#quote"
+  },
+  "publishAt": "2026-12-14T14:02:59+08:00",
+  "updatedAt": "2026-12-14T14:02:59+08:00",
+  "faq": [
+    [
+      "Does a higher advertised read speed guarantee reliable dash cam recording?",
+      "No. Read speed and sustained recording performance answer different questions. Match the host's documented card requirement and evaluate the intended recording configuration."
+    ],
+    [
+      "Does a speed-class mark specify card lifespan?",
+      "No. Treat writing performance and endurance evidence separately. Review the maker's workload conditions and define an appropriate maintenance and replacement process."
+    ],
+    [
+      "Can a larger card be substituted without another review?",
+      "Only if the existing approval covers that exact configuration. Check the host's supported range, preparation process and applicable recording evidence before releasing a substitution."
+    ],
+    [
+      "Should support format a card immediately when footage is missing?",
+      "Preserve relevant evidence first and obtain authorization for data removal. Follow the model-specific procedure and distinguish recording, retention and playback symptoms before choosing an action."
+    ],
+    [
+      "What should an importer send for a recording-media review?",
+      "Send the screen and firmware identity, camera configuration, recording settings, proposed card documentation and exact observed symptom. Request a scoped test matrix with acceptance criteria and evidence ownership."
+    ]
+  ]
+},
+{
   "slug": "pfmea-automotive-electronics-supplier-risk-review",
   "title": "PFMEA for Automotive Electronics: Turn Supplier Risks Into Prevention",
   "category": "Quality control",
