@@ -4940,7 +4940,96 @@ export const blogPosts=[
 {slug:'carplay-accessory-firmware-release-evidence',title:'Firmware Release Evidence for CarPlay Accessories: A Change-Control Guide',category:'Technical insight',categoryLabel:'Technical insight',date:'November 14, 2026',automationRun:'2026-11-14-14',publishAt:'2026-11-14T14:10:00+08:00',updatedAt:'2026-11-14T14:10:00+08:00',author:'TrolinkTek Editorial Team',metaTitle:'Firmware Release Evidence for CarPlay Accessories | TrolinkTek',excerpt:'Create a firmware-release evidence pack that links revision identity, scope, validation and customer wording.',image:'/assets/blog/carplay-accessory-firmware-release-evidence.png',imageAlt:'Unbranded connected-car accessory at a navy engineering bench with abstract revision cards and test equipment',contentPath:'/content/blog-articles/carplay-accessory-firmware-release-evidence.md',readTime:'8 min read',primaryKeyword:'CarPlay accessory firmware release evidence',secondaryKeywords:['firmware change control','release validation','software revision traceability'],funnel:'MOFU',targetBuyer:'Product managers, quality teams and after-sales leads',intro:'A firmware release is ready for controlled use when the team can identify the exact revision, state the intended change, show the agreed validation scope, define customer-facing boundaries and decide how an unsuccessful update will be handled. A version label alone is not evidence.',sections:[['Start with change identity and intended scope','Tie revision to hardware, purpose, exclusions and owners.'],['Validate planned use case','Record representative configuration and outcome.'],['Communicate without overclaiming','Give partners a bounded update and escalation route.'],['Release workflow','Make release, hold and recovery traceable.']],checklist:['Hardware and firmware identified','Purpose and exclusion documented','Validation configuration retained','Open observations logged','Customer wording reviewed','Update route defined','Recovery decision owned','Release population bounded'],faq:[['Does new firmware guarantee better compatibility?','No. Communicate only the validated scope.'],['Should every customer receive the update?','Follow the approved release population and support route.'],['What if it does not solve the problem?','Preserve evidence and use recovery or escalation route.']],relatedLinks:[['Repeat-Order Change Control','/blog/private-label-carplay-adapter-repeat-order-change-control/'],['Production Test Data Traceability','/blog/automotive-electronics-production-test-data-traceability/'],['Watchdog Recovery Testing','/blog/wireless-carplay-adapter-watchdog-hang-recovery-testing/']],cta:{eyebrow:'Firmware change control',title:'Release updates with evidence your channel can act on.',body:'Share product revisions and scope to request a test matrix.',label:'Request a Test Matrix',href:'https://trolink-tek.com/#quote'}},
 {slug:'smart-car-screen-power-installation-compatibility',title:'Smart Car Screen Power Installation: A Compatibility Guide for Buyers',category:'Compatibility',categoryLabel:'Compatibility',date:'November 14, 2026',automationRun:'2026-11-14-09',publishAt:'2026-11-14T09:10:00+08:00',updatedAt:'2026-11-14T09:10:00+08:00',author:'TrolinkTek Editorial Team',metaTitle:'Smart Car Screen Power Installation Guide | TrolinkTek',excerpt:'Choose and qualify a portable Smart Car Screen power path by checking vehicle outlet, supplied adapter and cable routing.',image:'/assets/blog/smart-car-screen-power-installation-compatibility.png',imageAlt:'Unbranded portable Smart Car Screen mounted in a parked vehicle with a carefully routed power cable',contentPath:'/content/blog-articles/smart-car-screen-power-installation-compatibility.md',readTime:'8 min read',primaryKeyword:'Smart Car Screen power installation',secondaryKeywords:['portable CarPlay screen power','12V outlet installation','dashboard cable routing'],funnel:'TOFU/MOFU',targetBuyer:'Importers and installer networks selecting portable Smart Car Screens',intro:'A portable Smart Car Screen power plan is compatible only when the exact screen, supplied power accessory, vehicle outlet and cable route operate together in the intended installation. A visible USB socket or 12V outlet is not a universal approval.',sections:[['Choose path before sales message','Separate power, projection and audio qualification.'],['Check complete installation','Review route and normal startup while parked.'],['Installer example','Scope each cabin rather than repeating broad wording.'],['Buyer checklist','Record configuration and its limits.']],checklist:['Screen and accessory identified','Target outlet checked','Cable route reviewed','Normal startup observed','Phone and audio assessed separately','Install boundary stated'],faq:[['Can any USB port power a portable Smart Car Screen?','Do not assume it. Confirm the planned configuration.'],['Does powering on prove good fit?','No. Placement, phone, audio and camera expectations need separate review.'],['Can it approve a hardwired install?','No. Use relevant product and vehicle procedure.']],relatedLinks:[['Portable CarPlay Screen Size Selection','/blog/portable-carplay-screen-size-selection-guide/'],['Factory Backup Camera Retention','/blog/portable-carplay-screen-factory-backup-camera-retention/'],['Wireless CarPlay Adapter vs Portable Screen','/blog/wireless-carplay-adapter-vs-portable-carplay-screen/']],cta:{eyebrow:'Screen installation review',title:'Choose a power path that matches the cabin.',body:'Share cabin, outlet and desired functions for a compatibility review.',label:'Request a Compatibility Review',href:'https://trolink-tek.com/#quote'}},
 {slug:'oem-odm-pilot-build-exit-criteria',title:'OEM/ODM Pilot Build Exit Criteria for Connected-Car Accessories',category:'OEM / ODM',categoryLabel:'OEM / ODM',date:'November 13, 2026',automationRun:'2026-11-13-19',publishAt:'2026-11-13T19:10:00+08:00',updatedAt:'2026-11-13T19:10:00+08:00',author:'TrolinkTek Editorial Team',metaTitle:'OEM/ODM Pilot Build Exit Criteria | TrolinkTek',excerpt:'Set evidence-based pilot-build exit criteria before authorizing a connected-car accessory production release.',image:'/assets/blog/oem-odm-pilot-build-exit-criteria.png',imageAlt:'Unbranded connected-car devices in production trays beside a neutral factory pilot-build fixture',contentPath:'/content/blog-articles/oem-odm-pilot-build-exit-criteria.md',readTime:'8 min read',primaryKeyword:'OEM ODM pilot build exit criteria',secondaryKeywords:['pilot production release','sample approval','production readiness review'],funnel:'BOFU',targetBuyer:'OEM/ODM buyers and private-label procurement committees',intro:'A pilot build should exit to production only when buyer and supplier agree what configuration was built, which planned evidence is complete, which exceptions remain and who owns the next decision. A demonstration unit is not automatically a production release.',sections:[['Define release unit','Name SKU, hardware, firmware, accessories, packaging and market.'],['Use exit table','Review configuration, function, process, packaging, traceability and deviations.'],['Treat deviations as business decisions','Bound open issues and decide release, retest or hold.'],['Pilot-exit workflow','Link decision to next build and support route.']],checklist:['Pilot configuration frozen','Test evidence reviewed','Packaging state known','Traceability planned','Deviation log owned','Release decision signed','Next-build actions assigned'],faq:[['Can a pilot build be released with open items?','Only through controlled decision with scope and ownership.'],['Does a pilot prove mass production quality?','No. It is evidence for defined configuration.'],['What should buyer request?','Configuration, evidence summary, deviation log, pack state and traceability.']],relatedLinks:[['Repeat-Order Change Control','/blog/private-label-carplay-adapter-repeat-order-change-control/'],['Long-Lead Component Buy Authorization','/blog/long-lead-component-buy-authorization-oem-odm/'],['Production Test Data Traceability','/blog/automotive-electronics-production-test-data-traceability/']],cta:{eyebrow:'Pilot release gate',title:'Turn pilot build into a controlled production decision.',body:'Share release criteria to discuss an OEM/ODM project.',label:'Discuss an OEM/ODM Project',href:'https://trolink-tek.com/oem-odm/'}},
-{slug:'carplay-ai-box-vs-aftermarket-android-head-unit',title:'CarPlay AI Box vs Aftermarket Android Head Unit: A Distributor Comparison',category:'Product comparison',categoryLabel:'Product comparison',date:'November 13, 2026',automationRun:'2026-11-13-09',publishAt:'2026-11-13T09:10:00+08:00',updatedAt:'2026-11-13T09:10:00+08:00',author:'TrolinkTek Editorial Team',metaTitle:'CarPlay AI Box vs Android Head Unit | TrolinkTek',excerpt:'Compare a CarPlay AI Box and an aftermarket Android head unit by product architecture, installation scope, factory-feature risk and channel support needs.',image:'/assets/blog/carplay-ai-box-vs-aftermarket-android-head-unit.png',imageAlt:'Unbranded compact AI Box beside an unbranded aftermarket Android head unit on a navy technical bench',contentPath:'/content/blog-articles/carplay-ai-box-vs-aftermarket-android-head-unit.md',readTime:'9 min read',primaryKeyword:'CarPlay AI Box vs aftermarket Android head unit',secondaryKeywords:['Android head unit replacement','AI Box installation','factory infotainment retention','aftermarket radio sourcing','connected-car product comparison'],funnel:'TOFU/MOFU',targetBuyer:'Distributors and installer networks choosing a connected-car product architecture',intro:'A CarPlay AI Box and an aftermarket Android head unit solve different product problems. An AI Box normally works through a compatible factory wired-CarPlay host and retains the original head unit as the vehicle interface. An aftermarket Android head unit is a replacement infotainment platform that can involve vehicle-specific fascia, harness, camera, steering-wheel-control and audio integration decisions. Choose the AI Box when the target vehicle already has the required factory connection and the channel wants a lower-intrusion accessory path. Evaluate a replacement head unit when the project needs a new in-dash platform and can support its wider installation and vehicle-integration scope.',sections:[['Compare architecture before features','Similar outcomes do not create similar installation or support responsibility.'],['When an AI Box is clearer','Qualify factory host, port and user outcome.'],['When replacement deserves evaluation','Document vehicle-specific evidence.'],['Selection workflow','Route from vehicle architecture to category.']],checklist:['Factory display baseline identified','Wired CarPlay prerequisite checked','Replacement path scoped','Retention functions named','Installation parts controlled','Support owner assigned','Channel wording aligned'],faq:[['Can AI Box replace Android head unit?','Not generally. It relies on a compatible factory host.'],['Which is easier for installer?','It depends on vehicle and approved configuration.'],['Does head unit guarantee feature retention?','No. Request configuration-specific evidence.']],relatedLinks:[['AI Box USB Port Compatibility','/blog/carplay-ai-box-factory-usb-port-compatibility/'],['Wireless CarPlay Without Factory Wired CarPlay','/blog/wireless-carplay-without-factory-wired-carplay/'],['Adapter vs Portable Screen','/blog/wireless-carplay-adapter-vs-portable-carplay-screen/']],cta:{eyebrow:'Architecture shortlist',title:'Choose product path matching vehicle platform.',body:'Share vehicle, channel and install scope for a product shortlist.',label:'Request a Product Shortlist',href:'https://trolink-tek.com/#quote'}},
+{
+  "slug": "carplay-ai-box-vs-aftermarket-android-head-unit",
+  "title": "CarPlay AI Box vs Android Head Unit: Software Support and Update Ownership",
+  "category": "Product comparison",
+  "categoryLabel": "Product comparison",
+  "date": "November 13, 2026",
+  "automationRun": "2026-11-13-09",
+  "publishAt": "2026-11-13T09:10:00+08:00",
+  "updatedAt": "2026-12-15T08:43:03+08:00",
+  "author": "TrolinkTek Editorial Team",
+  "metaTitle": "AI Box vs Android Head Unit: Software Support | TrolinkTek",
+  "excerpt": "Compare AI Box and Android head-unit software support: image ownership, application scope, update applicability, recovery and distributor service responsibilities.",
+  "image": "/assets/blog/carplay-ai-box-vs-aftermarket-android-head-unit.png",
+  "imageAlt": "Unbranded compact AI Box beside an unbranded aftermarket Android head unit on a navy technical bench",
+  "contentPath": "/content/blog-articles/carplay-ai-box-vs-aftermarket-android-head-unit.md",
+  "readTime": "10 min read",
+  "primaryKeyword": "AI Box vs Android head unit software support",
+  "secondaryKeywords": [
+    "Android head unit replacement",
+    "AI Box installation",
+    "factory infotainment retention",
+    "aftermarket radio sourcing",
+    "connected-car product comparison"
+  ],
+  "funnel": "TOFU/MOFU",
+  "targetBuyer": "Distributors and installer networks choosing a connected-car product architecture",
+  "intro": "Compare software maintenance responsibilities after vehicle fit is established: delivered image, application scope, change ownership, recovery and channel handoff.",
+  "sections": [
+    [
+      "Compare architecture before features",
+      "Similar outcomes do not create similar installation or support responsibility."
+    ],
+    [
+      "When an AI Box is clearer",
+      "Qualify factory host, port and user outcome."
+    ],
+    [
+      "When replacement deserves evaluation",
+      "Document vehicle-specific evidence."
+    ],
+    [
+      "Selection workflow",
+      "Route from vehicle architecture to category."
+    ]
+  ],
+  "checklist": [
+    "Factory display baseline identified",
+    "Wired CarPlay prerequisite checked",
+    "Replacement path scoped",
+    "Retention functions named",
+    "Installation parts controlled",
+    "Support owner assigned",
+    "Channel wording aligned"
+  ],
+  "faq": [
+    [
+      "Does an Android version number prove ongoing support?",
+      "No. Request the delivered image, maintenance scope, change owner and documented process."
+    ],
+    [
+      "Is an AI Box always easier to maintain?",
+      "No. Evaluate the actual host or vehicle-integration configuration and support agreement."
+    ],
+    [
+      "Should every customer receive a new firmware package immediately?",
+      "Follow the supplier-approved release process and verify applicability, correction and recovery scope."
+    ]
+  ],
+  "relatedLinks": [
+    [
+      "CarPlay AI Box vs Aftermarket Head Unit: Which Upgrade Fits the Vehicle?",
+      "https://trolink-tek.com/blog/carplay-ai-box-vs-aftermarket-head-unit/"
+    ],
+    [
+      "CarPlay AI Box 32-Bit vs 64-Bit Apps: Verify the Whole Software Stack",
+      "https://trolink-tek.com/blog/carplay-ai-box-32-bit-vs-64-bit-app-compatibility/"
+    ],
+    [
+      "Wireless CarPlay Adapter Firmware Build Identification Guide",
+      "https://trolink-tek.com/blog/wireless-carplay-adapter-firmware-build-identification/"
+    ]
+  ],
+  "cta": {
+    "eyebrow": "Architecture shortlist",
+    "title": "Choose product path matching vehicle platform.",
+    "body": "Share vehicle, channel and install scope for a product shortlist.",
+    "label": "Request a Product Shortlist",
+    "href": "https://trolink-tek.com/#quote"
+  }
+},
 {slug:'automotive-electronics-channel-launch-readiness',title:'Automotive Electronics Channel Launch Readiness: A Distributor Decision Framework',category:'Market strategy',categoryLabel:'Market strategy',date:'November 12, 2026',automationRun:'2026-11-12-19',publishAt:'2026-11-12T19:10:00+08:00',updatedAt:'2026-11-12T19:10:00+08:00',author:'TrolinkTek Editorial Team',metaTitle:'Automotive Electronics Channel Launch Readiness | TrolinkTek',excerpt:'Decide whether a connected-car accessory is ready for a distributor launch by linking assortment scope, support evidence, packaging, stock and channel commitments.',image:'/assets/blog/automotive-electronics-channel-launch-readiness.png',imageAlt:'Unbranded connected-car accessories and plain cartons arranged for a distributor launch-planning review',contentPath:'/content/blog-articles/automotive-electronics-channel-launch-readiness.md',readTime:'9 min read',primaryKeyword:'automotive electronics channel launch readiness',secondaryKeywords:['distributor launch plan','connected-car assortment','channel enablement','product evidence','private-label launch'],funnel:'BOFU',targetBuyer:'Regional distributors and private-label channel managers',intro:'A connected-car accessory is ready for channel launch when the commercial offer, product evidence and support route agree on what will be sold, to whom, through which partners and with what limits. A sample that powers on is not a launch decision. Before allocating stock to distributors or retailers, define the exact SKU and accessories, target customer use case, product claims, installation route, support owner, packaging version and reorder rule. Then review unresolved evidence and commercial assumptions together.',sections:[['Start with a bounded offer','Define exact SKU, channel role, customer promise and exception boundary before discussing volume.'],['Use a cross-functional launch gate','Make product, sales, support, packaging and stock owners decide from the same evidence.'],['Make enablement part of the product','Give each partner role the approved material it needs to sell and support accurately.'],['Review stock as a channel commitment','Keep sale, sample, service and pending stock roles visible.'],['A 30-day launch review template','Review evidence and exceptions, not only sales totals.']],checklist:['SKU and accessories frozen','Claims approved','Fitment route defined','Packaging controlled','Return route owned','Replenishment trigger assigned','Channel materials aligned','Open launch blockers owned'],faq:[['Is a successful sample enough to start a distributor launch?','No. A launch also needs defined configuration, claims, packaging, support and inventory decisions.'],['Should each channel receive the same technical material?','Use a shared approved source but adapt it to the channel role.'],['What blocks a launch?','Unresolved items that change expectation, configuration identity or return routing should be resolved first.']],relatedLinks:[['Wireless CarPlay Adapter vs Portable Screen','/blog/wireless-carplay-adapter-vs-portable-carplay-screen/'],['CarPlay AI Box vs Wireless CarPlay Adapter','/blog/carplay-ai-box-vs-wireless-carplay-adapter/'],['Distributor Sell-Through Reporting Agreement','/blog/automotive-electronics-distributor-sell-through-reporting/']],cta:{eyebrow:'Channel launch planning',title:'Align your channel offer before inventory reaches partners.',body:'Share target market, channel and launch gate to discuss an OEM/ODM program.',label:'Discuss an OEM/ODM Project',href:'https://trolink-tek.com/oem-odm/'}},
 {slug:'carplay-adapter-dashboard-usb-extension-cable-compatibility',title:'Dashboard USB Extension Cables for CarPlay Adapters: A Compatibility Guide',category:'Compatibility',categoryLabel:'Compatibility',date:'November 12, 2026',automationRun:'2026-11-12-09',publishAt:'2026-11-12T09:10:00+08:00',updatedAt:'2026-11-12T09:10:00+08:00',author:'TrolinkTek Editorial Team',metaTitle:'Dashboard USB Extension Cable Compatibility | TrolinkTek',excerpt:'Qualify a dashboard USB extension cable as part of a wireless CarPlay adapter installation, with a practical path-by-path worksheet for installers and distributors.',image:'/assets/blog/carplay-adapter-dashboard-usb-extension-cable-compatibility.png',imageAlt:'Unbranded wireless CarPlay adapter and dashboard USB extension cable on a navy installation workbench',contentPath:'/content/blog-articles/carplay-adapter-dashboard-usb-extension-cable-compatibility.md',readTime:'8 min read',primaryKeyword:'dashboard USB extension cable compatibility',secondaryKeywords:['wireless CarPlay adapter cable','USB data extension','vehicle USB port','dashboard installation','CarPlay qualification'],funnel:'TOFU/MOFU',targetBuyer:'Installers and distributors qualifying wireless CarPlay adapter installations',intro:'A dashboard USB extension cable is part of the connection path, not a cosmetic accessory. A wireless CarPlay adapter can work when connected directly to a factory data port yet fail, reconnect inconsistently or never start when an extension, right-angle lead, panel-mount socket or converter is added. Qualify the exact vehicle port, direct wired-CarPlay baseline, adapter revision and intended extension together.',sections:[['Why a neat cable route changes the installation','An extension changes data and mechanical conditions, so it must be qualified with the full path.'],['Start with a three-step baseline','Compare phone direct, adapter direct and adapter through extension without changing other variables.'],['Test a normal use cycle, not a single launch','Check expected startup, recovery and physical routing in the intended installed position.'],['Turn sample observations into an installation rule','Freeze the qualified cable configuration and treat substitutions as new variables.']],checklist:['Factory wired CarPlay confirmed','Adapter direct path confirmed','Extension identified','Installed path tested','Normal startup checked','Required functions checked','Vehicle and revision recorded','Listing boundaries aligned'],faq:[['Does a longer USB cable always cause a CarPlay problem?','No. Treat the exact cable and vehicle path as a test variable.'],['Can any USB extension be used if plugs fit?','No. Physical fit is not qualification.'],['Is a direct adapter result enough to approve a hidden installation?','No. Qualify the final intended path.']],relatedLinks:[['USB-A vs USB-C Wireless CarPlay Adapter','/blog/usb-a-vs-usb-c-wireless-carplay-adapter/'],['Do Wireless CarPlay Adapters Work with Factory Controls?','/blog/do-wireless-carplay-adapters-work-with-factory-controls/'],['CarPlay AI Box USB Port Compatibility','/blog/carplay-ai-box-factory-usb-port-compatibility/']],cta:{eyebrow:'Installation compatibility',title:'Qualify the full data path before hiding an adapter.',body:'Share target vehicles, port locations and cable route to request a compatibility review.',label:'Request a Compatibility Review',href:'https://trolink-tek.com/#quote'}},
 {
@@ -8992,17 +9081,114 @@ export const blogPosts=[
     cta:{eyebrow:'Privacy-aware validation planning',title:'Make the support log testable before product release.',body:'Share the support scenario, product baseline and intended export flow to scope the fields and evidence needed for a focused review.',label:'Request a Test Matrix',href:'https://trolink-tek.com/downloads/'},funnel:'MOFU',categoryLabel:'Technical insight'
   },
   {
-    slug:'carplay-ai-box-vs-aftermarket-head-unit',category:'Product comparison',date:'October 25, 2026',publishAt:'2026-10-25T09:01:00+08:00',updatedAt:'2026-10-25T09:01:00+08:00',author:'TrolinkTek Editorial Team',
-    title:'CarPlay AI Box vs Aftermarket Head Unit: Which Upgrade Fits the Vehicle?',metaTitle:'CarPlay AI Box vs Aftermarket Head Unit: Buyer Guide | TrolinkTek',
-    excerpt:'Compare a CarPlay AI Box with an aftermarket head unit by system prerequisites, installation scope, retained factory functions and buyer needs before recommending a retrofit.',
-    image:'/assets/blog/carplay-ai-box-vs-aftermarket-head-unit.png',imageAlt:'Unbranded CarPlay AI Box and aftermarket head unit arranged beside a vehicle-specific wiring harness on a navy evaluation bench',readTime:'12 min read',contentPath:'/content/blog-articles/carplay-ai-box-vs-aftermarket-head-unit.md',primaryKeyword:'CarPlay AI Box vs aftermarket head unit',secondaryKeywords:['Android AI box for car screen','aftermarket stereo replacement','wired CarPlay prerequisite','vehicle-specific stereo integration','car infotainment upgrade options'],
-    intro:'A CarPlay AI Box and an aftermarket head unit solve different retrofit problems. An AI Box is an add-on that uses a compatible existing infotainment host; for many models, the vehicle must already provide a working wired CarPlay or Android Auto connection. An aftermarket head unit replaces or substantially changes the installed radio/display system and requires vehicle-specific fitment and integration planning. Choose the AI Box when the original system works, its required wired connection is confirmed, and the buyer wants the functions offered by that exact box. Consider a replacement head unit when the existing hardware or feature set is the problem and the vehicle can support a suitable installation. Neither option is universal. A distributor should compare the vehicle, the buyer’s actual job, the candidate product’s manual, installation scope and factory features that must remain before recommending a SKU.',
-    sections:[['The short answer: keep a working host or replace the system?','An AI Box depends on a compatible existing host; a head-unit replacement is a physical, vehicle-specific installation project.'],['Compare the two upgrade paths','Compare what changes, host requirements, integration scope, factory-system impact and the evidence buyers should request.'],['When an AI Box is the more suitable shortlist','Qualify the exact wired connection, USB data path, power, input method and candidate model documentation.'],['When a replacement head unit deserves consideration','Verify vehicle fit, harness and interfaces, camera/audio requirements, controls and installer responsibility.'],['Use the buyer’s job to decide','Route the buyer among AI Box, replacement head unit, portable screen or wireless adapter based on the installed system and desired outcome.'],['A practical distributor qualification worksheet','Capture the vehicle, current system baseline, buyer job, candidate product, retained features, evidence and decision.'],['Common mistakes to avoid','Do not infer compatibility from USB presence, assume feature retention, or generalize from one demo vehicle.']],
-    checklist:['Target vehicle, trim, market and installed system identified','Current wired CarPlay/Android Auto baseline confirmed for an AI Box path','Candidate AI Box model and manual-specific prerequisites recorded','Head-unit fitment, harnesses and integration interfaces scoped','Factory functions the buyer expects to retain listed','Installation and service owner assigned','Vehicle and product revisions captured for pilot evidence','No universal compatibility or feature-retention claims made'],
-    faq:[['Can a CarPlay AI Box replace an aftermarket head unit?','No. An AI Box is normally an add-on relying on a compatible host; it does not replace the radio, display or wiring architecture.'],['Does every AI Box work with an aftermarket head unit?','No universal assumption is safe. Compatibility varies by model. Check manuals and test the exact combination.'],['Should a distributor stock both products?','Possibly, if the channel can support both qualification paths. Segment the offers by current system and buyer outcome.'],['Which option is easier to install?','An AI Box may avoid head-unit removal when the host is compatible; a replacement requires vehicle-specific installation. Confirm complexity for the target application.'],['What should an installer test before handover?','Verify the agreed functions for the exact vehicle, device and installation parts, and route unresolved issues to the qualified installer.']],
-    relatedLinks:[['How to Choose Between a CarPlay AI Box and a Portable CarPlay Screen','/blog/choose-carplay-ai-box-or-portable-screen/'],['Portable CarPlay Screen vs Aftermarket Head Unit','/blog/portable-carplay-screen-vs-aftermarket-head-unit/'],['CarPlay AI Box vs Wireless CarPlay Adapter','/blog/carplay-ai-box-vs-wireless-carplay-adapter/']],
-    cta:{eyebrow:'Vehicle upgrade planning',title:'Shortlist the right architecture for your market.',body:'Share target vehicles, current infotainment systems and customer needs to scope an evidence-based product shortlist.',label:'Request a Product Shortlist',href:'https://trolink-tek.com/oem-odm/'},funnel:'MOFU',categoryLabel:'Product comparison'
+  "slug": "carplay-ai-box-vs-aftermarket-head-unit",
+  "category": "Product comparison",
+  "date": "October 25, 2026",
+  "publishAt": "2026-10-25T09:01:00+08:00",
+  "updatedAt": "2026-10-25T09:01:00+08:00",
+  "author": "TrolinkTek Editorial Team",
+  "title": "CarPlay AI Box vs Aftermarket Head Unit: Which Upgrade Fits the Vehicle?",
+  "metaTitle": "CarPlay AI Box vs Aftermarket Head Unit: Buyer Guide | TrolinkTek",
+  "excerpt": "Compare a CarPlay AI Box with an aftermarket head unit by system prerequisites, installation scope, retained factory functions and buyer needs before recommending a retrofit.",
+  "image": "/assets/blog/carplay-ai-box-vs-aftermarket-head-unit.png",
+  "imageAlt": "Unbranded CarPlay AI Box and aftermarket head unit arranged beside a vehicle-specific wiring harness on a navy evaluation bench",
+  "readTime": "12 min read",
+  "contentPath": "/content/blog-articles/carplay-ai-box-vs-aftermarket-head-unit.md",
+  "primaryKeyword": "CarPlay AI Box vs aftermarket head unit",
+  "secondaryKeywords": [
+    "Android AI box for car screen",
+    "aftermarket stereo replacement",
+    "wired CarPlay prerequisite",
+    "vehicle-specific stereo integration",
+    "car infotainment upgrade options"
+  ],
+  "intro": "A CarPlay AI Box and an aftermarket head unit solve different retrofit problems. An AI Box is an add-on that uses a compatible existing infotainment host; for many models, the vehicle must already provide a working wired CarPlay or Android Auto connection. An aftermarket head unit replaces or substantially changes the installed radio/display system and requires vehicle-specific fitment and integration planning. Choose the AI Box when the original system works, its required wired connection is confirmed, and the buyer wants the functions offered by that exact box. Consider a replacement head unit when the existing hardware or feature set is the problem and the vehicle can support a suitable installation. Neither option is universal. A distributor should compare the vehicle, the buyer’s actual job, the candidate product’s manual, installation scope and factory features that must remain before recommending a SKU.",
+  "sections": [
+    [
+      "The short answer: keep a working host or replace the system?",
+      "An AI Box depends on a compatible existing host; a head-unit replacement is a physical, vehicle-specific installation project."
+    ],
+    [
+      "Compare the two upgrade paths",
+      "Compare what changes, host requirements, integration scope, factory-system impact and the evidence buyers should request."
+    ],
+    [
+      "When an AI Box is the more suitable shortlist",
+      "Qualify the exact wired connection, USB data path, power, input method and candidate model documentation."
+    ],
+    [
+      "When a replacement head unit deserves consideration",
+      "Verify vehicle fit, harness and interfaces, camera/audio requirements, controls and installer responsibility."
+    ],
+    [
+      "Use the buyer’s job to decide",
+      "Route the buyer among AI Box, replacement head unit, portable screen or wireless adapter based on the installed system and desired outcome."
+    ],
+    [
+      "A practical distributor qualification worksheet",
+      "Capture the vehicle, current system baseline, buyer job, candidate product, retained features, evidence and decision."
+    ],
+    [
+      "Common mistakes to avoid",
+      "Do not infer compatibility from USB presence, assume feature retention, or generalize from one demo vehicle."
+    ]
+  ],
+  "checklist": [
+    "Target vehicle, trim, market and installed system identified",
+    "Current wired CarPlay/Android Auto baseline confirmed for an AI Box path",
+    "Candidate AI Box model and manual-specific prerequisites recorded",
+    "Head-unit fitment, harnesses and integration interfaces scoped",
+    "Factory functions the buyer expects to retain listed",
+    "Installation and service owner assigned",
+    "Vehicle and product revisions captured for pilot evidence",
+    "No universal compatibility or feature-retention claims made"
+  ],
+  "faq": [
+    [
+      "Can a CarPlay AI Box replace an aftermarket head unit?",
+      "No. An AI Box is normally an add-on relying on a compatible host; it does not replace the radio, display or wiring architecture."
+    ],
+    [
+      "Does every AI Box work with an aftermarket head unit?",
+      "No universal assumption is safe. Compatibility varies by model. Check manuals and test the exact combination."
+    ],
+    [
+      "Should a distributor stock both products?",
+      "Possibly, if the channel can support both qualification paths. Segment the offers by current system and buyer outcome."
+    ],
+    [
+      "Which option is easier to install?",
+      "An AI Box may avoid head-unit removal when the host is compatible; a replacement requires vehicle-specific installation. Confirm complexity for the target application."
+    ],
+    [
+      "What should an installer test before handover?",
+      "Verify the agreed functions for the exact vehicle, device and installation parts, and route unresolved issues to the qualified installer."
+    ]
+  ],
+  "relatedLinks": [
+    [
+      "CarPlay AI Box vs Android Head Unit: Software Support and Update Ownership",
+      "https://trolink-tek.com/blog/carplay-ai-box-vs-aftermarket-android-head-unit/"
+    ],
+    [
+      "CarPlay AI Box USB Port Compatibility: How to Qualify Factory Data Ports",
+      "https://trolink-tek.com/blog/carplay-ai-box-factory-usb-port-compatibility/"
+    ],
+    [
+      "Connected-Car Product Mix Planning for Distributors",
+      "https://trolink-tek.com/blog/connected-car-product-mix-distributors/"
+    ]
+  ],
+  "cta": {
+    "eyebrow": "Vehicle upgrade planning",
+    "title": "Shortlist the right architecture for your market.",
+    "body": "Share target vehicles, current infotainment systems and customer needs to scope an evidence-based product shortlist.",
+    "label": "Request a Product Shortlist",
+    "href": "https://trolink-tek.com/oem-odm/"
   },
+  "funnel": "MOFU",
+  "categoryLabel": "Product comparison"
+},
   {
     slug:'automotive-electronics-distributor-incentive-program',category:'Market strategy',date:'October 24, 2026',publishAt:'2026-10-24T19:04:00+08:00',updatedAt:'2026-10-24T19:04:00+08:00',author:'TrolinkTek Editorial Team',
     title:'How to Design a Distributor Incentive Program for Automotive Electronics',metaTitle:'Automotive Electronics Distributor Incentives: Scorecard & Pilot | TrolinkTek',
@@ -9634,21 +9820,77 @@ export const blogPosts=[
     ]
   },
   {
-    slug:'wireless-carplay-adapter-genesis-compatibility-guide',category:'Compatibility',date:'October 8, 2026',publishAt:'2026-10-08T11:59:31+08:00',updatedAt:'2026-10-08T11:59:31+08:00',author:'TrolinkTek Editorial Team',
-    title:'Wireless CarPlay Adapter for Genesis: Compatibility Check Guide',metaTitle:'Wireless CarPlay Adapter for Genesis | Compatibility Guide',
-    excerpt:'Check Genesis adapter compatibility by proving factory wired CarPlay, identifying the installed infotainment host and validating the exact USB data port.',
-    image:'/assets/blog/wireless-carplay-adapter-genesis-compatibility-guide.png',imageAlt:'Unbranded wireless CarPlay adapter connected inside a premium wide-display sedan beside a blank phone and diagnostic tablet in a deep-navy technical scene',readTime:'12 min read',contentPath:'/content/blog-articles/wireless-carplay-adapter-genesis-compatibility-guide.md',
-    intro:'Genesis compatibility starts with functioning wired Apple CarPlay on the exact installed infotainment host and USB data port, not the badge or powered socket.',
-    sections:[['Qualify the installed host and data path','Record the vehicle, infotainment software, display arrangement, exact port, phone and controlled adapter build before making a fitment claim.']],
-    checklist:['Vehicle recorded','Host identified','Software recorded','Native wireless checked','Wired baseline proven','Data port marked','System type classified','Adapter build frozen','Phone recorded','Functions tested','Multi-phone checked','Claims scoped'],
-    faq:[
-      ['Will a wireless CarPlay adapter work with every Genesis?','No. The exact vehicle needs a compatible installed host and functioning wired-CarPlay USB data path.'],
-      ['Can an adapter add CarPlay to a Genesis without CarPlay?','Normally no. It converts an existing compatible wired-CarPlay connection.'],
-      ['Does a powered USB port prove compatibility?','No. Prove that the exact port repeatedly launches direct wired Apple CarPlay.'],
-      ['What if native wireless CarPlay already exists?','Validate the factory workflow first; an external adapter may be unnecessary.'],
-      ['What should a reseller record?','Record the vehicle, host, software, port, wired result, adapter build, phone and tested functions.']
+  "slug": "wireless-carplay-adapter-genesis-compatibility-guide",
+  "category": "Compatibility",
+  "date": "October 8, 2026",
+  "publishAt": "2026-10-08T11:59:31+08:00",
+  "updatedAt": "2026-10-08T11:59:31+08:00",
+  "author": "TrolinkTek Editorial Team",
+  "title": "Wireless CarPlay Adapter for Genesis: Compatibility Check Guide",
+  "metaTitle": "Wireless CarPlay Adapter for Genesis | Compatibility Guide",
+  "excerpt": "Check Genesis adapter compatibility by proving factory wired CarPlay, identifying the installed infotainment host and validating the exact USB data port.",
+  "image": "/assets/blog/wireless-carplay-adapter-genesis-compatibility-guide.png",
+  "imageAlt": "Unbranded wireless CarPlay adapter connected inside a premium wide-display sedan beside a blank phone and diagnostic tablet in a deep-navy technical scene",
+  "readTime": "12 min read",
+  "contentPath": "/content/blog-articles/wireless-carplay-adapter-genesis-compatibility-guide.md",
+  "intro": "Genesis compatibility starts with functioning wired Apple CarPlay on the exact installed infotainment host and USB data port, not the badge or powered socket.",
+  "sections": [
+    [
+      "Qualify the installed host and data path",
+      "Record the vehicle, infotainment software, display arrangement, exact port, phone and controlled adapter build before making a fitment claim."
     ]
-  },
+  ],
+  "checklist": [
+    "Vehicle recorded",
+    "Host identified",
+    "Software recorded",
+    "Native wireless checked",
+    "Wired baseline proven",
+    "Data port marked",
+    "System type classified",
+    "Adapter build frozen",
+    "Phone recorded",
+    "Functions tested",
+    "Multi-phone checked",
+    "Claims scoped"
+  ],
+  "faq": [
+    [
+      "Will a wireless CarPlay adapter work with every Genesis?",
+      "No. The exact vehicle needs a compatible installed host and functioning wired-CarPlay USB data path."
+    ],
+    [
+      "Can an adapter add CarPlay to a Genesis without CarPlay?",
+      "Normally no. It converts an existing compatible wired-CarPlay connection."
+    ],
+    [
+      "Does a powered USB port prove compatibility?",
+      "No. Prove that the exact port repeatedly launches direct wired Apple CarPlay."
+    ],
+    [
+      "What if native wireless CarPlay already exists?",
+      "Validate the factory workflow first; an external adapter may be unnecessary."
+    ],
+    [
+      "What should a reseller record?",
+      "Record the vehicle, host, software, port, wired result, adapter build, phone and tested functions."
+    ]
+  ],
+  "relatedLinks": [
+    [
+      "Wireless CarPlay Adapter for Hyundai: Compatibility Check Guide",
+      "https://trolink-tek.com/blog/wireless-carplay-adapter-hyundai-compatibility-guide/"
+    ],
+    [
+      "Wireless CarPlay Adapter for Ram Trucks: Compatibility Check Guide",
+      "https://trolink-tek.com/blog/wireless-carplay-adapter-ram-truck-compatibility-guide/"
+    ],
+    [
+      "Wireless CarPlay Adapter Audio Troubleshooting: Music, Calls and Navigation",
+      "https://trolink-tek.com/blog/wireless-carplay-adapter-audio-troubleshooting/"
+    ]
+  ]
+},
   {
     slug:'wireless-carplay-adapter-supplier-bank-account-change-verification',category:'OEM / ODM',date:'October 7, 2026',publishAt:'2026-10-07T19:00:58+08:00',updatedAt:'2026-10-07T19:00:58+08:00',author:'TrolinkTek Editorial Team',
     title:'Wireless CarPlay Adapter Supplier Bank Account Change Verification Checklist',metaTitle:'Supplier Bank Account Change Verification Checklist | TrolinkTek',
@@ -9826,21 +10068,77 @@ export const blogPosts=[
     ]
   },
   {
-    slug:'wireless-carplay-adapter-ram-truck-compatibility-guide',category:'Compatibility',date:'October 3, 2026',publishAt:'2026-10-03T09:01:22+08:00',updatedAt:'2026-10-03T09:01:22+08:00',author:'TrolinkTek Editorial Team',
-    title:'Wireless CarPlay Adapter for Ram Trucks: Compatibility Check Guide',metaTitle:'Wireless CarPlay Adapter for Ram Trucks | Guide',
-    excerpt:'Check Ram truck adapter compatibility by proving wired CarPlay, identifying the installed host and validating the exact USB data port.',
-    image:'/assets/blog/wireless-carplay-adapter-ram-truck-compatibility-guide.png',imageAlt:'Unbranded wireless CarPlay adapter connected in a generic pickup cabin beside a blank phone and diagnostic tablet in a deep-blue test workshop',readTime:'12 min read',contentPath:'/content/blog-articles/wireless-carplay-adapter-ram-truck-compatibility-guide.md',
-    intro:'Ram truck compatibility depends on the exact installed infotainment host and a proven wired-CarPlay USB data path, not the badge, year or powered socket.',
-    sections:[['Qualify the installed truck configuration','Identify the host and exact data port, prove wired CarPlay, freeze the adapter and phone builds, then compare setup, audio, controls and repeated recovery.']],
-    checklist:['Truck recorded','Host identified','Wired baseline proven','Data port verified','Native wireless checked','Firmware frozen','Phone recorded','Pairing tested','Reconnection tested','Controls checked','Audio checked','Claims scoped'],
-    faq:[
-      ['Will an adapter work with every Ram truck?','No. The exact truck needs a compatible installed host and a functioning wired-CarPlay USB data path.'],
-      ['Can an adapter add missing CarPlay?','Normally no. A standard adapter converts an existing compatible wired-CarPlay path to wireless operation.'],
-      ['Does Uconnect Bluetooth prove compatibility?','No. Bluetooth calls or audio do not prove that the intended USB port supports wired CarPlay.'],
-      ['Which USB port should be used?','Use the exact port that reliably launches direct wired CarPlay with a verified data cable.'],
-      ['What if the truck already has wireless CarPlay?','Validate and use the factory wireless workflow first; an external adapter is usually unnecessary.']
+  "slug": "wireless-carplay-adapter-ram-truck-compatibility-guide",
+  "category": "Compatibility",
+  "date": "October 3, 2026",
+  "publishAt": "2026-10-03T09:01:22+08:00",
+  "updatedAt": "2026-10-03T09:01:22+08:00",
+  "author": "TrolinkTek Editorial Team",
+  "title": "Wireless CarPlay Adapter for Ram Trucks: Compatibility Check Guide",
+  "metaTitle": "Wireless CarPlay Adapter for Ram Trucks | Guide",
+  "excerpt": "Check Ram truck adapter compatibility by proving wired CarPlay, identifying the installed host and validating the exact USB data port.",
+  "image": "/assets/blog/wireless-carplay-adapter-ram-truck-compatibility-guide.png",
+  "imageAlt": "Unbranded wireless CarPlay adapter connected in a generic pickup cabin beside a blank phone and diagnostic tablet in a deep-blue test workshop",
+  "readTime": "12 min read",
+  "contentPath": "/content/blog-articles/wireless-carplay-adapter-ram-truck-compatibility-guide.md",
+  "intro": "Ram truck compatibility depends on the exact installed infotainment host and a proven wired-CarPlay USB data path, not the badge, year or powered socket.",
+  "sections": [
+    [
+      "Qualify the installed truck configuration",
+      "Identify the host and exact data port, prove wired CarPlay, freeze the adapter and phone builds, then compare setup, audio, controls and repeated recovery."
     ]
-  },
+  ],
+  "checklist": [
+    "Truck recorded",
+    "Host identified",
+    "Wired baseline proven",
+    "Data port verified",
+    "Native wireless checked",
+    "Firmware frozen",
+    "Phone recorded",
+    "Pairing tested",
+    "Reconnection tested",
+    "Controls checked",
+    "Audio checked",
+    "Claims scoped"
+  ],
+  "faq": [
+    [
+      "Will an adapter work with every Ram truck?",
+      "No. The exact truck needs a compatible installed host and a functioning wired-CarPlay USB data path."
+    ],
+    [
+      "Can an adapter add missing CarPlay?",
+      "Normally no. A standard adapter converts an existing compatible wired-CarPlay path to wireless operation."
+    ],
+    [
+      "Does Uconnect Bluetooth prove compatibility?",
+      "No. Bluetooth calls or audio do not prove that the intended USB port supports wired CarPlay."
+    ],
+    [
+      "Which USB port should be used?",
+      "Use the exact port that reliably launches direct wired CarPlay with a verified data cable."
+    ],
+    [
+      "What if the truck already has wireless CarPlay?",
+      "Validate and use the factory wireless workflow first; an external adapter is usually unnecessary."
+    ]
+  ],
+  "relatedLinks": [
+    [
+      "Wireless CarPlay Adapter for Jeep: Compatibility Check Guide",
+      "https://trolink-tek.com/blog/wireless-carplay-adapter-jeep-compatibility-guide/"
+    ],
+    [
+      "Wireless CarPlay Adapter for Ford: Compatibility Check Guide",
+      "https://trolink-tek.com/blog/wireless-carplay-adapter-ford-compatibility-guide/"
+    ],
+    [
+      "Wireless CarPlay Adapter Audio Troubleshooting: Music, Calls and Navigation",
+      "https://trolink-tek.com/blog/wireless-carplay-adapter-audio-troubleshooting/"
+    ]
+  ]
+},
   {
     slug:'wireless-carplay-adapter-incoterms-shipping-responsibility-checklist',category:'OEM / ODM',date:'October 2, 2026',publishAt:'2026-10-02T20:57:38+08:00',updatedAt:'2026-10-02T20:57:38+08:00',author:'TrolinkTek Editorial Team',
     title:'Wireless CarPlay Adapter Incoterms and Shipping Responsibility Checklist',metaTitle:'CarPlay Adapter Incoterms Checklist | TrolinkTek',
@@ -10114,21 +10412,75 @@ export const blogPosts=[
     ]
   },
   {
-    slug:'wireless-carplay-adapter-jeep-compatibility-guide',category:'Compatibility',date:'September 27, 2026',publishAt:'2026-09-27T09:03:41+08:00',updatedAt:'2026-09-27T09:03:41+08:00',author:'TrolinkTek Editorial Team',
-    title:'Wireless CarPlay Adapter for Jeep: Compatibility Check Guide',metaTitle:'Wireless CarPlay Adapter for Jeep | Compatibility Guide',
-    excerpt:'Check Jeep compatibility by proving wired CarPlay, identifying the installed Uconnect host and validating the exact USB data port.',
-    image:'/assets/blog/wireless-carplay-adapter-jeep-compatibility-guide.png',imageAlt:'Unbranded wireless CarPlay adapter connected to a USB data port beside a rugged SUV infotainment display, blank phone and compatibility checklist',readTime:'11 min read',contentPath:'/content/blog-articles/wireless-carplay-adapter-jeep-compatibility-guide.md',
-    intro:'Jeep compatibility depends on the exact installed Uconnect or other host and a proven wired-CarPlay USB data path, not the badge or powered socket.',
-    sections:[['Prove the installed host and data path','Record the vehicle, installed Uconnect or other host, exact USB port, phone and adapter build, then compare wired and wireless behavior.']],
-    checklist:['Vehicle recorded','Host identified','Wired CarPlay proven','Data port confirmed','Native wireless checked','Phone recorded','Adapter build recorded','Controls tested','Audio checked','Restart repeated'],
-    faq:[
-      ['Will an adapter work with every Jeep?','No. The exact installed host and USB data path must provide compatible wired CarPlay.'],
-      ['Can an adapter add missing CarPlay?','A standard wired-to-wireless adapter normally cannot create a missing CarPlay host.'],
-      ['Does Uconnect Bluetooth prove compatibility?','No. Bluetooth calls or music do not prove the required wired CarPlay USB host.'],
-      ['Which USB port should be used?','Use the exact port that reliably launches direct wired CarPlay with the intended iPhone.'],
-      ['What evidence should a distributor publish?','Publish the tested vehicle, host, port, phone, adapter build, date, functions and limitations.']
+  "slug": "wireless-carplay-adapter-jeep-compatibility-guide",
+  "category": "Compatibility",
+  "date": "September 27, 2026",
+  "publishAt": "2026-09-27T09:03:41+08:00",
+  "updatedAt": "2026-09-27T09:03:41+08:00",
+  "author": "TrolinkTek Editorial Team",
+  "title": "Wireless CarPlay Adapter for Jeep: Compatibility Check Guide",
+  "metaTitle": "Wireless CarPlay Adapter for Jeep | Compatibility Guide",
+  "excerpt": "Check Jeep compatibility by proving wired CarPlay, identifying the installed Uconnect host and validating the exact USB data port.",
+  "image": "/assets/blog/wireless-carplay-adapter-jeep-compatibility-guide.png",
+  "imageAlt": "Unbranded wireless CarPlay adapter connected to a USB data port beside a rugged SUV infotainment display, blank phone and compatibility checklist",
+  "readTime": "11 min read",
+  "contentPath": "/content/blog-articles/wireless-carplay-adapter-jeep-compatibility-guide.md",
+  "intro": "Jeep compatibility depends on the exact installed Uconnect or other host and a proven wired-CarPlay USB data path, not the badge or powered socket.",
+  "sections": [
+    [
+      "Prove the installed host and data path",
+      "Record the vehicle, installed Uconnect or other host, exact USB port, phone and adapter build, then compare wired and wireless behavior."
     ]
-  },
+  ],
+  "checklist": [
+    "Vehicle recorded",
+    "Host identified",
+    "Wired CarPlay proven",
+    "Data port confirmed",
+    "Native wireless checked",
+    "Phone recorded",
+    "Adapter build recorded",
+    "Controls tested",
+    "Audio checked",
+    "Restart repeated"
+  ],
+  "faq": [
+    [
+      "Will an adapter work with every Jeep?",
+      "No. The exact installed host and USB data path must provide compatible wired CarPlay."
+    ],
+    [
+      "Can an adapter add missing CarPlay?",
+      "A standard wired-to-wireless adapter normally cannot create a missing CarPlay host."
+    ],
+    [
+      "Does Uconnect Bluetooth prove compatibility?",
+      "No. Bluetooth calls or music do not prove the required wired CarPlay USB host."
+    ],
+    [
+      "Which USB port should be used?",
+      "Use the exact port that reliably launches direct wired CarPlay with the intended iPhone."
+    ],
+    [
+      "What evidence should a distributor publish?",
+      "Publish the tested vehicle, host, port, phone, adapter build, date, functions and limitations."
+    ]
+  ],
+  "relatedLinks": [
+    [
+      "Wireless CarPlay Adapter for Ram Trucks: Compatibility Check Guide",
+      "https://trolink-tek.com/blog/wireless-carplay-adapter-ram-truck-compatibility-guide/"
+    ],
+    [
+      "Wireless CarPlay Adapter for Hyundai: Compatibility Check Guide",
+      "https://trolink-tek.com/blog/wireless-carplay-adapter-hyundai-compatibility-guide/"
+    ],
+    [
+      "Wireless CarPlay Adapter Audio Troubleshooting: Music, Calls and Navigation",
+      "https://trolink-tek.com/blog/wireless-carplay-adapter-audio-troubleshooting/"
+    ]
+  ]
+},
   {
     slug:'wireless-carplay-adapter-quality-agreement-checklist',category:'OEM / ODM',date:'September 26, 2026',publishAt:'2026-09-26T19:03:17+08:00',updatedAt:'2026-09-26T19:03:17+08:00',author:'TrolinkTek Editorial Team',
     title:'Wireless CarPlay Adapter Quality Agreement Checklist for OEM/ODM Buyers',metaTitle:'CarPlay Adapter Quality Agreement Checklist | TrolinkTek',
@@ -10536,20 +10888,67 @@ export const blogPosts=[
     ]
   },
   {
-    slug:'wireless-carplay-adapter-kia-compatibility-guide',category:'Compatibility',date:'September 9, 2026',publishAt:'2026-09-09T09:05:44+08:00',updatedAt:'2026-09-09T09:05:44+08:00',author:'TrolinkTek Editorial Team',
-    title:'Wireless CarPlay Adapter for Kia: Compatibility Check Guide',metaTitle:'Wireless CarPlay Adapter for Kia | Compatibility Guide',
-    excerpt:'Check a Kia wireless CarPlay adapter fit by proving wired Apple CarPlay, identifying the installed infotainment host and USB data port, then validating the exact setup.',
-    image:'/assets/blog/wireless-carplay-adapter-kia-compatibility-guide.png',imageAlt:'Unbranded wireless CarPlay adapter connected to a vehicle USB data port beside a generic diagnostic tablet on a deep-blue automotive electronics compatibility bench',readTime:'12 min read',contentPath:'/content/blog-articles/wireless-carplay-adapter-kia-compatibility-guide.md',
-    intro:'Kia compatibility starts with a functioning wired Apple CarPlay connection on the exact installed infotainment host and USB data port, not the vehicle badge alone.',
-    sections:[['Prove the wired baseline before selecting an adapter','Record the exact vehicle, installed head unit, data port, phone and expected functions, then validate the wireless session in that controlled configuration.']],
-    checklist:['Vehicle identified','Infotainment recorded','Wired CarPlay proven','Data port confirmed','Wireless session tested','Configuration documented'],
-    faq:[
-      ['Will a wireless CarPlay adapter work with every Kia?','No. The exact vehicle needs a functioning compatible wired Apple CarPlay host through the intended USB data port.'],
-      ['Does a Kia USB port prove a wireless CarPlay adapter will work?','No. A port can support charging, media or service functions without hosting wired CarPlay.'],
-      ['Does Kia Bluetooth prove adapter compatibility?','No. Bluetooth calling or music does not prove the wired CarPlay host an adapter needs.'],
-      ['Can an adapter add CarPlay to a Kia that has no CarPlay?','Normally no. A standard adapter converts an existing compatible wired-CarPlay path to wireless operation.']
+  "slug": "wireless-carplay-adapter-kia-compatibility-guide",
+  "category": "Compatibility",
+  "date": "September 9, 2026",
+  "publishAt": "2026-09-09T09:05:44+08:00",
+  "updatedAt": "2026-09-09T09:05:44+08:00",
+  "author": "TrolinkTek Editorial Team",
+  "title": "Wireless CarPlay Adapter for Kia: Compatibility Check Guide",
+  "metaTitle": "Wireless CarPlay Adapter for Kia | Compatibility Guide",
+  "excerpt": "Check a Kia wireless CarPlay adapter fit by proving wired Apple CarPlay, identifying the installed infotainment host and USB data port, then validating the exact setup.",
+  "image": "/assets/blog/wireless-carplay-adapter-kia-compatibility-guide.png",
+  "imageAlt": "Unbranded wireless CarPlay adapter connected to a vehicle USB data port beside a generic diagnostic tablet on a deep-blue automotive electronics compatibility bench",
+  "readTime": "12 min read",
+  "contentPath": "/content/blog-articles/wireless-carplay-adapter-kia-compatibility-guide.md",
+  "intro": "Kia compatibility starts with a functioning wired Apple CarPlay connection on the exact installed infotainment host and USB data port, not the vehicle badge alone.",
+  "sections": [
+    [
+      "Prove the wired baseline before selecting an adapter",
+      "Record the exact vehicle, installed head unit, data port, phone and expected functions, then validate the wireless session in that controlled configuration."
     ]
-  },
+  ],
+  "checklist": [
+    "Vehicle identified",
+    "Infotainment recorded",
+    "Wired CarPlay proven",
+    "Data port confirmed",
+    "Wireless session tested",
+    "Configuration documented"
+  ],
+  "faq": [
+    [
+      "Will a wireless CarPlay adapter work with every Kia?",
+      "No. The exact vehicle needs a functioning compatible wired Apple CarPlay host through the intended USB data port."
+    ],
+    [
+      "Does a Kia USB port prove a wireless CarPlay adapter will work?",
+      "No. A port can support charging, media or service functions without hosting wired CarPlay."
+    ],
+    [
+      "Does Kia Bluetooth prove adapter compatibility?",
+      "No. Bluetooth calling or music does not prove the wired CarPlay host an adapter needs."
+    ],
+    [
+      "Can an adapter add CarPlay to a Kia that has no CarPlay?",
+      "Normally no. A standard adapter converts an existing compatible wired-CarPlay path to wireless operation."
+    ]
+  ],
+  "relatedLinks": [
+    [
+      "Wireless CarPlay Adapter for Hyundai: Compatibility Check Guide",
+      "https://trolink-tek.com/blog/wireless-carplay-adapter-hyundai-compatibility-guide/"
+    ],
+    [
+      "Wireless CarPlay Adapter for Ram Trucks: Compatibility Check Guide",
+      "https://trolink-tek.com/blog/wireless-carplay-adapter-ram-truck-compatibility-guide/"
+    ],
+    [
+      "Wireless CarPlay Adapter Audio Troubleshooting: Music, Calls and Navigation",
+      "https://trolink-tek.com/blog/wireless-carplay-adapter-audio-troubleshooting/"
+    ]
+  ]
+},
   {
     slug:'wireless-carplay-adapter-sales-forecast-planning',category:'OEM / ODM',date:'September 8, 2026',publishAt:'2026-09-08T19:04:06+08:00',updatedAt:'2026-09-08T19:04:06+08:00',author:'TrolinkTek Editorial Team',
     title:'Wireless CarPlay Adapter Sales Forecast Planning for Distributors',metaTitle:'Wireless CarPlay Adapter Sales Forecast Planning | TrolinkTek',
@@ -10611,35 +11010,130 @@ export const blogPosts=[
     ]
   },
   {
-    slug:'wireless-carplay-adapter-firmware-build-identification',category:'Technical insight',date:'September 5, 2026',publishAt:'2026-09-05T14:05:52+08:00',updatedAt:'2026-09-05T14:05:52+08:00',author:'TrolinkTek Editorial Team',
-    title:'Wireless CarPlay Adapter Firmware Build Identification Guide',metaTitle:'Identify Wireless CarPlay Adapter Firmware Builds | TrolinkTek',
-    excerpt:'Identify the installed firmware build on a wireless CarPlay adapter before testing, updates, receiving inspection or technical escalation by tying it to the hardware and configuration record.',
-    image:'/assets/blog/wireless-carplay-adapter-firmware-build-identification.png',imageAlt:'Unbranded wireless CarPlay adapter with a blank identification tag and sample tray on a deep-blue automotive electronics firmware-validation bench',readTime:'12 min read',contentPath:'/content/blog-articles/wireless-carplay-adapter-firmware-build-identification.md',
-    intro:'Firmware build identification connects the software value shown on a physical adapter to its hardware, accessories, vehicle test path and supplier-controlled release scope before a buyer makes a technical decision.',
-    sections:[['Create an identity record before testing','Record the physical adapter, hardware revision, installed build, release scope, USB path, vehicle host and phone state before comparing results or applying an update.']],
-    checklist:['Physical unit identified','Hardware scope recorded','Installed build verified','Release scope linked','USB path documented','Vehicle and phone state recorded','Evidence stored'],
-    faq:[
-      ['Is a firmware filename enough to identify the build on an adapter?','No. A filename describes a package, not necessarily the software installed on the observed unit. Use the supplier-approved method to record the displayed build value.'],
-      ['Can the same adapter model use more than one firmware build?','Yes. Sample, production and support units can differ, so record the installed identity and applicable hardware scope rather than relying on the retail model name.'],
-      ['Does a successful connection prove the correct firmware was installed?','No. It is one result in a documented setup. The installed build, hardware, vehicle host, phone and USB path still need to be recorded.'],
-      ['What should a distributor request for a firmware update?','Ask for applicable hardware, supported starting versions, package identity, method, verification route, change purpose, limitations and recovery instructions.']
+  "slug": "wireless-carplay-adapter-firmware-build-identification",
+  "category": "Technical insight",
+  "date": "September 5, 2026",
+  "publishAt": "2026-09-05T14:05:52+08:00",
+  "updatedAt": "2026-09-05T14:05:52+08:00",
+  "author": "TrolinkTek Editorial Team",
+  "title": "Wireless CarPlay Adapter Firmware Build Identification Guide",
+  "metaTitle": "Identify Wireless CarPlay Adapter Firmware Builds | TrolinkTek",
+  "excerpt": "Identify the installed firmware build on a wireless CarPlay adapter before testing, updates, receiving inspection or technical escalation by tying it to the hardware and configuration record.",
+  "image": "/assets/blog/wireless-carplay-adapter-firmware-build-identification.png",
+  "imageAlt": "Unbranded wireless CarPlay adapter with a blank identification tag and sample tray on a deep-blue automotive electronics firmware-validation bench",
+  "readTime": "12 min read",
+  "contentPath": "/content/blog-articles/wireless-carplay-adapter-firmware-build-identification.md",
+  "intro": "Firmware build identification connects the software value shown on a physical adapter to its hardware, accessories, vehicle test path and supplier-controlled release scope before a buyer makes a technical decision.",
+  "sections": [
+    [
+      "Create an identity record before testing",
+      "Record the physical adapter, hardware revision, installed build, release scope, USB path, vehicle host and phone state before comparing results or applying an update."
     ]
-  },
+  ],
+  "checklist": [
+    "Physical unit identified",
+    "Hardware scope recorded",
+    "Installed build verified",
+    "Release scope linked",
+    "USB path documented",
+    "Vehicle and phone state recorded",
+    "Evidence stored"
+  ],
+  "faq": [
+    [
+      "Is a firmware filename enough to identify the build on an adapter?",
+      "No. A filename describes a package, not necessarily the software installed on the observed unit. Use the supplier-approved method to record the displayed build value."
+    ],
+    [
+      "Can the same adapter model use more than one firmware build?",
+      "Yes. Sample, production and support units can differ, so record the installed identity and applicable hardware scope rather than relying on the retail model name."
+    ],
+    [
+      "Does a successful connection prove the correct firmware was installed?",
+      "No. It is one result in a documented setup. The installed build, hardware, vehicle host, phone and USB path still need to be recorded."
+    ],
+    [
+      "What should a distributor request for a firmware update?",
+      "Ask for applicable hardware, supported starting versions, package identity, method, verification route, change purpose, limitations and recovery instructions."
+    ]
+  ],
+  "relatedLinks": [
+    [
+      "Wireless CarPlay Adapter Wi-Fi Interference and Coexistence Testing",
+      "https://trolink-tek.com/blog/wireless-carplay-adapter-wifi-interference-coexistence-testing/"
+    ],
+    [
+      "Wireless CarPlay Adapter Audio Troubleshooting: Music, Calls and Navigation",
+      "https://trolink-tek.com/blog/wireless-carplay-adapter-audio-troubleshooting/"
+    ],
+    [
+      "Wireless CarPlay Adapter Firmware Update Testing: A Validation and Rollback Guide",
+      "https://trolink-tek.com/blog/wireless-carplay-adapter-firmware-update-validation/"
+    ]
+  ]
+},
   {
-    slug:'wireless-carplay-adapter-ford-compatibility-guide',category:'Compatibility',date:'September 5, 2026',publishAt:'2026-09-05T09:06:46+08:00',updatedAt:'2026-09-05T09:06:46+08:00',author:'TrolinkTek Editorial Team',
-    title:'Wireless CarPlay Adapter for Ford: Compatibility Check Guide',metaTitle:'Wireless CarPlay Adapter for Ford | Compatibility Guide',
-    excerpt:'Check a Ford wireless CarPlay adapter fit by proving wired Apple CarPlay, identifying the installed infotainment host and USB data port, then validating the exact setup.',
-    image:'/assets/blog/wireless-carplay-adapter-ford-compatibility-guide.png',imageAlt:'Unbranded wireless CarPlay adapter connected to a vehicle USB data port beside a diagnostic tablet on a deep-blue automotive electronics compatibility bench',readTime:'11 min read',contentPath:'/content/blog-articles/wireless-carplay-adapter-ford-compatibility-guide.md',
-    intro:'Ford compatibility starts with a functioning wired Apple CarPlay connection on the exact installed infotainment host and USB data port, not the vehicle badge alone.',
-    sections:[['Prove the wired baseline before selecting an adapter','Record the exact vehicle, installed head unit, data port, phone and expected functions, then validate the wireless session in that controlled configuration.']],
-    checklist:['Vehicle identified','Infotainment recorded','Wired CarPlay proven','Data port confirmed','Wireless session tested','Configuration documented'],
-    faq:[
-      ['Will a wireless CarPlay adapter work with every Ford?','No. The exact vehicle needs a functioning compatible wired Apple CarPlay host through the intended USB data port.'],
-      ['Does a Ford USB port prove a wireless CarPlay adapter will work?','No. A port can support charging, media or service functions without hosting wired CarPlay.'],
-      ['Does Ford Bluetooth prove adapter compatibility?','No. Bluetooth calling or music does not prove the wired CarPlay host an adapter needs.'],
-      ['Can an adapter add CarPlay to a Ford that has no CarPlay?','Normally no. A standard adapter converts an existing compatible wired-CarPlay path to wireless operation.']
+  "slug": "wireless-carplay-adapter-ford-compatibility-guide",
+  "category": "Compatibility",
+  "date": "September 5, 2026",
+  "publishAt": "2026-09-05T09:06:46+08:00",
+  "updatedAt": "2026-09-05T09:06:46+08:00",
+  "author": "TrolinkTek Editorial Team",
+  "title": "Wireless CarPlay Adapter for Ford: Compatibility Check Guide",
+  "metaTitle": "Wireless CarPlay Adapter for Ford | Compatibility Guide",
+  "excerpt": "Check a Ford wireless CarPlay adapter fit by proving wired Apple CarPlay, identifying the installed infotainment host and USB data port, then validating the exact setup.",
+  "image": "/assets/blog/wireless-carplay-adapter-ford-compatibility-guide.png",
+  "imageAlt": "Unbranded wireless CarPlay adapter connected to a vehicle USB data port beside a diagnostic tablet on a deep-blue automotive electronics compatibility bench",
+  "readTime": "11 min read",
+  "contentPath": "/content/blog-articles/wireless-carplay-adapter-ford-compatibility-guide.md",
+  "intro": "Ford compatibility starts with a functioning wired Apple CarPlay connection on the exact installed infotainment host and USB data port, not the vehicle badge alone.",
+  "sections": [
+    [
+      "Prove the wired baseline before selecting an adapter",
+      "Record the exact vehicle, installed head unit, data port, phone and expected functions, then validate the wireless session in that controlled configuration."
     ]
-  },
+  ],
+  "checklist": [
+    "Vehicle identified",
+    "Infotainment recorded",
+    "Wired CarPlay proven",
+    "Data port confirmed",
+    "Wireless session tested",
+    "Configuration documented"
+  ],
+  "faq": [
+    [
+      "Will a wireless CarPlay adapter work with every Ford?",
+      "No. The exact vehicle needs a functioning compatible wired Apple CarPlay host through the intended USB data port."
+    ],
+    [
+      "Does a Ford USB port prove a wireless CarPlay adapter will work?",
+      "No. A port can support charging, media or service functions without hosting wired CarPlay."
+    ],
+    [
+      "Does Ford Bluetooth prove adapter compatibility?",
+      "No. Bluetooth calling or music does not prove the wired CarPlay host an adapter needs."
+    ],
+    [
+      "Can an adapter add CarPlay to a Ford that has no CarPlay?",
+      "Normally no. A standard adapter converts an existing compatible wired-CarPlay path to wireless operation."
+    ]
+  ],
+  "relatedLinks": [
+    [
+      "Wireless CarPlay Adapter for Ram Trucks: Compatibility Check Guide",
+      "https://trolink-tek.com/blog/wireless-carplay-adapter-ram-truck-compatibility-guide/"
+    ],
+    [
+      "Wireless CarPlay Adapter for Hyundai: Compatibility Check Guide",
+      "https://trolink-tek.com/blog/wireless-carplay-adapter-hyundai-compatibility-guide/"
+    ],
+    [
+      "Wireless CarPlay Adapter Audio Troubleshooting: Music, Calls and Navigation",
+      "https://trolink-tek.com/blog/wireless-carplay-adapter-audio-troubleshooting/"
+    ]
+  ]
+},
   {
     slug:'wireless-carplay-adapter-demo-program-checklist',category:'OEM / ODM',date:'September 4, 2026',publishAt:'2026-09-04T19:07:03+08:00',updatedAt:'2026-09-04T19:07:03+08:00',author:'TrolinkTek Editorial Team',
     title:'Wireless CarPlay Adapter Demo Program Checklist for Distributors',metaTitle:'Wireless CarPlay Adapter Demo Program Checklist | TrolinkTek',
@@ -10686,20 +11180,67 @@ export const blogPosts=[
     ]
   },
   {
-    slug:'wireless-carplay-adapter-hyundai-compatibility-guide',category:'Compatibility',date:'September 3, 2026',publishAt:'2026-09-03T09:03:53+08:00',updatedAt:'2026-09-03T09:03:53+08:00',author:'TrolinkTek Editorial Team',
-    title:'Wireless CarPlay Adapter for Hyundai: Compatibility Check Guide',metaTitle:'Wireless CarPlay Adapter for Hyundai | Compatibility Guide',
-    excerpt:'Check a Hyundai wireless CarPlay adapter fit by proving wired Apple CarPlay, identifying the infotainment host and USB data port, then validating the exact setup.',
-    image:'/assets/blog/wireless-carplay-adapter-hyundai-compatibility-guide.png',imageAlt:'Wireless CarPlay adapter connected to a vehicle USB data port during a deep-blue automotive electronics compatibility inspection',readTime:'12 min read',contentPath:'/content/blog-articles/wireless-carplay-adapter-hyundai-compatibility-guide.md',
-    intro:'Hyundai compatibility starts with a functioning wired Apple CarPlay connection on the exact installed infotainment host and USB data port, not the vehicle badge alone.',
-    sections:[['Prove the wired baseline before selecting an adapter','Record the exact vehicle, installed head unit, data port, phone and expected functions, then validate the wireless session in that controlled configuration.']],
-    checklist:['Vehicle identified','Infotainment recorded','Wired CarPlay proven','Data port confirmed','Wireless session tested','Configuration documented'],
-    faq:[
-      ['Will a wireless CarPlay adapter work with every Hyundai?','No. The exact vehicle needs a functioning compatible wired Apple CarPlay host through the intended USB data port.'],
-      ['Does a Hyundai USB port prove a wireless CarPlay adapter will work?','No. A port can support charging, media or service functions without hosting wired CarPlay.'],
-      ['Does Hyundai Bluetooth prove adapter compatibility?','No. Bluetooth calling or music does not prove the wired CarPlay host an adapter needs.'],
-      ['Can an adapter add CarPlay to a Hyundai that has no CarPlay?','Normally no. A standard adapter converts an existing compatible wired-CarPlay path to wireless operation.']
+  "slug": "wireless-carplay-adapter-hyundai-compatibility-guide",
+  "category": "Compatibility",
+  "date": "September 3, 2026",
+  "publishAt": "2026-09-03T09:03:53+08:00",
+  "updatedAt": "2026-09-03T09:03:53+08:00",
+  "author": "TrolinkTek Editorial Team",
+  "title": "Wireless CarPlay Adapter for Hyundai: Compatibility Check Guide",
+  "metaTitle": "Wireless CarPlay Adapter for Hyundai | Compatibility Guide",
+  "excerpt": "Check a Hyundai wireless CarPlay adapter fit by proving wired Apple CarPlay, identifying the infotainment host and USB data port, then validating the exact setup.",
+  "image": "/assets/blog/wireless-carplay-adapter-hyundai-compatibility-guide.png",
+  "imageAlt": "Wireless CarPlay adapter connected to a vehicle USB data port during a deep-blue automotive electronics compatibility inspection",
+  "readTime": "12 min read",
+  "contentPath": "/content/blog-articles/wireless-carplay-adapter-hyundai-compatibility-guide.md",
+  "intro": "Hyundai compatibility starts with a functioning wired Apple CarPlay connection on the exact installed infotainment host and USB data port, not the vehicle badge alone.",
+  "sections": [
+    [
+      "Prove the wired baseline before selecting an adapter",
+      "Record the exact vehicle, installed head unit, data port, phone and expected functions, then validate the wireless session in that controlled configuration."
     ]
-  },
+  ],
+  "checklist": [
+    "Vehicle identified",
+    "Infotainment recorded",
+    "Wired CarPlay proven",
+    "Data port confirmed",
+    "Wireless session tested",
+    "Configuration documented"
+  ],
+  "faq": [
+    [
+      "Will a wireless CarPlay adapter work with every Hyundai?",
+      "No. The exact vehicle needs a functioning compatible wired Apple CarPlay host through the intended USB data port."
+    ],
+    [
+      "Does a Hyundai USB port prove a wireless CarPlay adapter will work?",
+      "No. A port can support charging, media or service functions without hosting wired CarPlay."
+    ],
+    [
+      "Does Hyundai Bluetooth prove adapter compatibility?",
+      "No. Bluetooth calling or music does not prove the wired CarPlay host an adapter needs."
+    ],
+    [
+      "Can an adapter add CarPlay to a Hyundai that has no CarPlay?",
+      "Normally no. A standard adapter converts an existing compatible wired-CarPlay path to wireless operation."
+    ]
+  ],
+  "relatedLinks": [
+    [
+      "Wireless CarPlay Adapter for Kia: Compatibility Check Guide",
+      "https://trolink-tek.com/blog/wireless-carplay-adapter-kia-compatibility-guide/"
+    ],
+    [
+      "Wireless CarPlay Adapter for Genesis: Compatibility Check Guide",
+      "https://trolink-tek.com/blog/wireless-carplay-adapter-genesis-compatibility-guide/"
+    ],
+    [
+      "Wireless CarPlay Adapter Audio Troubleshooting: Music, Calls and Navigation",
+      "https://trolink-tek.com/blog/wireless-carplay-adapter-audio-troubleshooting/"
+    ]
+  ]
+},
   {
     slug:'wireless-carplay-adapter-supplier-transition-checklist',category:'OEM / ODM',date:'September 2, 2026',publishAt:'2026-09-02T19:05:22+08:00',updatedAt:'2026-09-02T19:05:22+08:00',author:'TrolinkTek Editorial Team',
     title:'Wireless CarPlay Adapter Supplier Transition Checklist',metaTitle:'CarPlay Adapter Supplier Transition Checklist | TrolinkTek',
@@ -10973,22 +11514,67 @@ export const blogPosts=[
     ]
   },
   {
-    slug:'connected-car-product-mix-distributors',category:'Market strategy',date:'August 14, 2026',publishAt:'2026-08-14T19:01:00+08:00',updatedAt:'2026-08-14T19:01:00+08:00',author:'TrolinkTek Editorial Team',
-    title:'Connected-Car Product Mix Planning for Distributors',
-    metaTitle:'Connected-Car Product Mix for Distributors | TrolinkTek',
-    excerpt:'Plan a distributor product mix across wireless CarPlay adapters, AI boxes and smart screens using buyer fit, support load, SKU roles and launch evidence.',
-    image:'/assets/blog/connected-car-product-mix-distributors.png',imageAlt:'B2B product managers planning a distributor assortment of CarPlay adapters, AI boxes and smart screens',readTime:'12 min read',
-    contentPath:'/content/blog-articles/connected-car-product-mix-distributors.md',
-    intro:'A useful product mix gives every SKU a distinct buyer problem, compatibility boundary, channel role and evidence-based inventory plan.',
-    sections:[['Build category roles before choosing models','Separate wireless adapters, AI boxes and smart screens by buyer problem, prerequisite, support load and commercial purpose.']],
-    checklist:['Buyer problems defined','Categories separated','SKU roles assigned','Support load estimated','Launch evidence planned','Reorder rules documented'],
-    faq:[
-      ['How many connected-car products should a distributor launch?','Start with the smallest assortment that covers distinct validated buyer problems, then expand using conversion, return, support and reorder evidence.'],
-      ['Should adapters, AI boxes and smart screens be sold together?','They can form a useful portfolio when prerequisites, capabilities, installation and support processes are clearly separated.'],
-      ['What is assortment breadth versus inventory depth?','Breadth is the number of distinct needs covered; depth is the stock held behind each approved SKU.'],
-      ['How can a distributor reduce product overlap?','Compare each SKU role, buyer, compatibility boundary, price position, accessories and support scope, then consolidate models without verified differentiation.']
+  "slug": "connected-car-product-mix-distributors",
+  "category": "Market strategy",
+  "date": "August 14, 2026",
+  "publishAt": "2026-08-14T19:01:00+08:00",
+  "updatedAt": "2026-08-14T19:01:00+08:00",
+  "author": "TrolinkTek Editorial Team",
+  "title": "Connected-Car Product Mix Planning for Distributors",
+  "metaTitle": "Connected-Car Product Mix for Distributors | TrolinkTek",
+  "excerpt": "Plan a distributor product mix across wireless CarPlay adapters, AI boxes and smart screens using buyer fit, support load, SKU roles and launch evidence.",
+  "image": "/assets/blog/connected-car-product-mix-distributors.png",
+  "imageAlt": "B2B product managers planning a distributor assortment of CarPlay adapters, AI boxes and smart screens",
+  "readTime": "12 min read",
+  "contentPath": "/content/blog-articles/connected-car-product-mix-distributors.md",
+  "intro": "A useful product mix gives every SKU a distinct buyer problem, compatibility boundary, channel role and evidence-based inventory plan.",
+  "sections": [
+    [
+      "Build category roles before choosing models",
+      "Separate wireless adapters, AI boxes and smart screens by buyer problem, prerequisite, support load and commercial purpose."
     ]
-  },
+  ],
+  "checklist": [
+    "Buyer problems defined",
+    "Categories separated",
+    "SKU roles assigned",
+    "Support load estimated",
+    "Launch evidence planned",
+    "Reorder rules documented"
+  ],
+  "faq": [
+    [
+      "How many connected-car products should a distributor launch?",
+      "Start with the smallest assortment that covers distinct validated buyer problems, then expand using conversion, return, support and reorder evidence."
+    ],
+    [
+      "Should adapters, AI boxes and smart screens be sold together?",
+      "They can form a useful portfolio when prerequisites, capabilities, installation and support processes are clearly separated."
+    ],
+    [
+      "What is assortment breadth versus inventory depth?",
+      "Breadth is the number of distinct needs covered; depth is the stock held behind each approved SKU."
+    ],
+    [
+      "How can a distributor reduce product overlap?",
+      "Compare each SKU role, buyer, compatibility boundary, price position, accessories and support scope, then consolidate models without verified differentiation."
+    ]
+  ],
+  "relatedLinks": [
+    [
+      "CarPlay AI Box vs Android Head Unit: Software Support and Update Ownership",
+      "https://trolink-tek.com/blog/carplay-ai-box-vs-aftermarket-android-head-unit/"
+    ],
+    [
+      "Automotive Electronics SKU Rationalization: Retire Duplicates Without Losing Buyer Coverage",
+      "https://trolink-tek.com/blog/automotive-electronics-sku-rationalization/"
+    ],
+    [
+      "Stocked vs Special-Order SKUs for Automotive Electronics Distributors",
+      "https://trolink-tek.com/blog/stocked-vs-special-order-automotive-electronics/"
+    ]
+  ]
+},
   {
     slug:'wireless-carplay-adapter-usb-recognition-testing',category:'Technical insight',date:'August 14, 2026',publishAt:'2026-08-14T14:01:00+08:00',updatedAt:'2026-08-14T14:01:00+08:00',author:'TrolinkTek Editorial Team',
     title:'Wireless CarPlay Adapter USB Recognition and Enumeration Testing',
@@ -11041,22 +11627,67 @@ export const blogPosts=[
     ]
   },
   {
-    slug:'wireless-carplay-adapter-wifi-interference-coexistence-testing',category:'Technical insight',date:'August 13, 2026',publishAt:'2026-08-13T14:04:00+08:00',updatedAt:'2026-08-13T14:04:00+08:00',author:'TrolinkTek Editorial Team',
-    title:'Wireless CarPlay Adapter Wi-Fi Interference and Coexistence Testing',
-    metaTitle:'CarPlay Adapter Wi-Fi Interference Testing | TrolinkTek',
-    excerpt:'Test wireless CarPlay adapters under controlled Wi-Fi, hotspot and Bluetooth coexistence conditions using repeatable traffic, placement and recovery evidence.',
-    image:'/assets/blog/wireless-carplay-adapter-wifi-interference-testing.png',imageAlt:'Engineer evaluating a wireless CarPlay adapter in a controlled automotive radio coexistence laboratory',readTime:'11 min read',
-    contentPath:'/content/blog-articles/wireless-carplay-adapter-wifi-interference-coexistence-testing.md',
-    intro:'Coexistence testing changes one radio condition at a time and measures startup, audio, controls, session stability and recovery against a clean baseline.',
-    sections:[['Define the radio environment before judging the product','Record active radios, traffic, distance, placement, phone and vehicle identity so failures can be reproduced.']],
-    checklist:['Clean baseline passed','Radio sources identified','Traffic controlled','Placement recorded','Functions monitored','Recovery verified'],
-    faq:[
-      ['Can nearby Wi-Fi affect wireless CarPlay?','It can contribute to contention or interference, but the result depends on frequency use, traffic, distance, shielding and the complete phone-adapter-vehicle system.'],
-      ['Is a busy showroom a valid interference test?','It is a useful field scenario but not a controlled comparison unless radio sources, traffic and placement are recorded.'],
-      ['Should Bluetooth be disabled during testing?','Not by default. Bluetooth may support discovery and session setup, so test the intended product workflow before isolating variables.'],
-      ['What counts as recovery after interference?','The session should return to the agreed usable state with image, audio, controls and reconnection verified within defined criteria.']
+  "slug": "wireless-carplay-adapter-wifi-interference-coexistence-testing",
+  "category": "Technical insight",
+  "date": "August 13, 2026",
+  "publishAt": "2026-08-13T14:04:00+08:00",
+  "updatedAt": "2026-08-13T14:04:00+08:00",
+  "author": "TrolinkTek Editorial Team",
+  "title": "Wireless CarPlay Adapter Wi-Fi Interference and Coexistence Testing",
+  "metaTitle": "CarPlay Adapter Wi-Fi Interference Testing | TrolinkTek",
+  "excerpt": "Test wireless CarPlay adapters under controlled Wi-Fi, hotspot and Bluetooth coexistence conditions using repeatable traffic, placement and recovery evidence.",
+  "image": "/assets/blog/wireless-carplay-adapter-wifi-interference-testing.png",
+  "imageAlt": "Engineer evaluating a wireless CarPlay adapter in a controlled automotive radio coexistence laboratory",
+  "readTime": "11 min read",
+  "contentPath": "/content/blog-articles/wireless-carplay-adapter-wifi-interference-coexistence-testing.md",
+  "intro": "Coexistence testing changes one radio condition at a time and measures startup, audio, controls, session stability and recovery against a clean baseline.",
+  "sections": [
+    [
+      "Define the radio environment before judging the product",
+      "Record active radios, traffic, distance, placement, phone and vehicle identity so failures can be reproduced."
     ]
-  },
+  ],
+  "checklist": [
+    "Clean baseline passed",
+    "Radio sources identified",
+    "Traffic controlled",
+    "Placement recorded",
+    "Functions monitored",
+    "Recovery verified"
+  ],
+  "faq": [
+    [
+      "Can nearby Wi-Fi affect wireless CarPlay?",
+      "It can contribute to contention or interference, but the result depends on frequency use, traffic, distance, shielding and the complete phone-adapter-vehicle system."
+    ],
+    [
+      "Is a busy showroom a valid interference test?",
+      "It is a useful field scenario but not a controlled comparison unless radio sources, traffic and placement are recorded."
+    ],
+    [
+      "Should Bluetooth be disabled during testing?",
+      "Not by default. Bluetooth may support discovery and session setup, so test the intended product workflow before isolating variables."
+    ],
+    [
+      "What counts as recovery after interference?",
+      "The session should return to the agreed usable state with image, audio, controls and reconnection verified within defined criteria."
+    ]
+  ],
+  "relatedLinks": [
+    [
+      "Wireless CarPlay Adapter Firmware Build Identification Guide",
+      "https://trolink-tek.com/blog/wireless-carplay-adapter-firmware-build-identification/"
+    ],
+    [
+      "Wireless CarPlay Adapter Audio Troubleshooting: Music, Calls and Navigation",
+      "https://trolink-tek.com/blog/wireless-carplay-adapter-audio-troubleshooting/"
+    ],
+    [
+      "Wireless CarPlay Adapter Audio Latency Measurement and Test Method",
+      "https://trolink-tek.com/blog/wireless-carplay-adapter-audio-latency-measurement-testing/"
+    ]
+  ]
+},
   {
     slug:'wireless-carplay-adapter-power-interruption-voltage-drop-testing',category:'Technical insight',date:'August 12, 2026',publishAt:'2026-08-12T14:01:00+08:00',updatedAt:'2026-08-12T14:01:00+08:00',author:'TrolinkTek Editorial Team',
     title:'Wireless CarPlay Adapter Power-Interruption and Voltage-Drop Testing',
@@ -11415,22 +12046,66 @@ export const blogPosts=[
     ]
   },
   {
-    slug:'wireless-carplay-adapter-audio-troubleshooting',category:'Technical insight',date:'August 5, 2026',publishAt:'2026-08-05T14:01:00+08:00',updatedAt:'2026-08-05T14:01:00+08:00',author:'TrolinkTek Editorial Team',
-    title:'Wireless CarPlay Adapter Audio Troubleshooting: Music, Calls and Navigation',
-    metaTitle:'Wireless CarPlay Adapter Audio Troubleshooting | TrolinkTek',
-    excerpt:'Diagnose wireless CarPlay audio by separating music, call output, microphone input, navigation prompts, vehicle sources and firmware evidence.',
-    image:'/assets/blog/wireless-carplay-adapter-audio-troubleshooting.png',imageAlt:'Wireless CarPlay adapter audio routing test with vehicle display, measurement microphone and diagnostic waveforms',readTime:'11 min read',
-    contentPath:'/content/blog-articles/wireless-carplay-adapter-audio-troubleshooting.md',
-    intro:'CarPlay audio troubleshooting starts by identifying whether media, call, microphone, prompt or assistant routing fails.',
-    sections:[['Separate the audio paths','Prove the direct wired baseline and test each function under a controlled configuration.']],
-    checklist:['Direct wired baseline tested','Audio paths isolated','Vehicle source recorded','Firmware identified','Escalation evidence prepared'],
-    faq:[
-      ['Why does music work but navigation has no sound?','Navigation prompts can use a separate volume state. Adjust vehicle volume while a prompt is speaking and repeat the test.'],
-      ['Why can I hear the caller but they cannot hear me?','That points toward microphone uplink. Verify call routing, the factory microphone and the direct wired baseline.'],
-      ['Should I reset the adapter immediately?','Record the symptom, configuration and firmware first. Then follow the model-specific reset method and repeat the same test.'],
-      ['Will firmware fix every CarPlay audio issue?','No. Vehicle, phone, source, settings and installation also affect audio behavior.']
+  "slug": "wireless-carplay-adapter-audio-troubleshooting",
+  "category": "Technical insight",
+  "date": "August 5, 2026",
+  "publishAt": "2026-08-05T14:01:00+08:00",
+  "updatedAt": "2026-08-05T14:01:00+08:00",
+  "author": "TrolinkTek Editorial Team",
+  "title": "Wireless CarPlay Adapter Audio Troubleshooting: Music, Calls and Navigation",
+  "metaTitle": "Wireless CarPlay Adapter Audio Troubleshooting | TrolinkTek",
+  "excerpt": "Diagnose wireless CarPlay audio by separating music, call output, microphone input, navigation prompts, vehicle sources and firmware evidence.",
+  "image": "/assets/blog/wireless-carplay-adapter-audio-troubleshooting.png",
+  "imageAlt": "Wireless CarPlay adapter audio routing test with vehicle display, measurement microphone and diagnostic waveforms",
+  "readTime": "11 min read",
+  "contentPath": "/content/blog-articles/wireless-carplay-adapter-audio-troubleshooting.md",
+  "intro": "CarPlay audio troubleshooting starts by identifying whether media, call, microphone, prompt or assistant routing fails.",
+  "sections": [
+    [
+      "Separate the audio paths",
+      "Prove the direct wired baseline and test each function under a controlled configuration."
     ]
-  },
+  ],
+  "checklist": [
+    "Direct wired baseline tested",
+    "Audio paths isolated",
+    "Vehicle source recorded",
+    "Firmware identified",
+    "Escalation evidence prepared"
+  ],
+  "faq": [
+    [
+      "Why does music work but navigation has no sound?",
+      "Navigation prompts can use a separate volume state. Adjust vehicle volume while a prompt is speaking and repeat the test."
+    ],
+    [
+      "Why can I hear the caller but they cannot hear me?",
+      "That points toward microphone uplink. Verify call routing, the factory microphone and the direct wired baseline."
+    ],
+    [
+      "Should I reset the adapter immediately?",
+      "Record the symptom, configuration and firmware first. Then follow the model-specific reset method and repeat the same test."
+    ],
+    [
+      "Will firmware fix every CarPlay audio issue?",
+      "No. Vehicle, phone, source, settings and installation also affect audio behavior."
+    ]
+  ],
+  "relatedLinks": [
+    [
+      "Wireless CarPlay Adapter Wi-Fi Interference and Coexistence Testing",
+      "https://trolink-tek.com/blog/wireless-carplay-adapter-wifi-interference-coexistence-testing/"
+    ],
+    [
+      "Wireless CarPlay Adapter Firmware Build Identification Guide",
+      "https://trolink-tek.com/blog/wireless-carplay-adapter-firmware-build-identification/"
+    ],
+    [
+      "Wireless CarPlay Adapter Audio Source Switching and Recovery Testing",
+      "https://trolink-tek.com/blog/wireless-carplay-adapter-audio-source-switching-testing/"
+    ]
+  ]
+},
   {
     slug:'wireless-carplay-without-factory-wired-carplay',category:'Compatibility',date:'August 5, 2026',publishAt:'2026-08-05T09:01:00+08:00',updatedAt:'2026-08-05T09:01:00+08:00',author:'TrolinkTek Editorial Team',
     title:'Can You Use a Wireless CarPlay Adapter Without Factory Wired CarPlay?',

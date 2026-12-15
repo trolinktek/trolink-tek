@@ -151,3 +151,8 @@ Record the vehicle, installed host, software, exact USB port, wired result, adap
 ## Turn a vehicle question into a controlled decision
 
 The dependable answer to “Which wireless CarPlay adapter fits this Genesis?” begins with a known installed host, a verified wired-CarPlay port and a reproducible baseline. Test the full user journey, document limitations and keep the listing aligned with the evidence matrix. For a model recommendation or private-label validation plan, [send TrolinkTek the vehicle and host details](/#quote).
+
+
+## Route a different vehicle enquiry
+
+When an enquiry concerns a Hyundai vehicle, route it to the [Hyundai compatibility evidence guide](/blog/wireless-carplay-adapter-hyundai-compatibility-guide/). Shared marketing terms do not replace a direct wired test on the actual installed host.

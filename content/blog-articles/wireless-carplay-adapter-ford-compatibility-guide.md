@@ -139,3 +139,8 @@ State the prerequisite: the adapter is for vehicles with functioning wired Apple
 ## Let the installed system decide
 
 The useful answer to “which wireless CarPlay adapter fits my Ford?” begins with the installed infotainment host, not the vehicle badge. Prove direct wired CarPlay, record the complete connection path and validate the functions the buyer actually expects. That gives distributors credible product guidance and gives private-label teams evidence they can reuse in support, packaging and product planning.
+
+
+## Route a different vehicle enquiry
+
+For mixed truck fleets, evaluate each vehicle on its own host evidence. The [Ram truck compatibility guide](/blog/wireless-carplay-adapter-ram-truck-compatibility-guide/) provides a separate route for Ram enquiries; a successful Ford installation does not establish Ram fitment.

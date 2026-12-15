@@ -174,3 +174,8 @@ Publish the tested vehicle and market, installed host, USB port, phone/iOS, adap
 The safest Jeep compatibility decision starts with the installed Uconnect or other host and a proven wired-CarPlay USB path. Once that baseline passes, compare the adapter function by function across setup, display, audio, calls, navigation, controls and repeated recovery. This approach gives B2B buyers useful fitment evidence without making an absolute promise for every Jeep configuration.
 
 To evaluate an adapter for your vehicle and channel mix, [browse product options](/products/) or [send the Jeep, host, USB-port and market requirements](/#quote). Private-label buyers can also review [TrolinkTek OEM/ODM capabilities](/oem-odm/).
+
+
+## Route a different vehicle enquiry
+
+For a Ram truck enquiry, use the [Ram and Uconnect configuration guide](/blog/wireless-carplay-adapter-ram-truck-compatibility-guide/) rather than transferring a Jeep result to another vehicle. Record the installed host and USB data path independently.

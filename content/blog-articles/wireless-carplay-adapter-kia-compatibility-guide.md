@@ -139,3 +139,8 @@ State the prerequisite: the adapter is for vehicles with functioning wired Apple
 ## Let the installed system decide
 
 The useful answer to “which wireless CarPlay adapter fits my Kia?” begins with the installed infotainment host, not the vehicle badge. Prove direct wired CarPlay, record the complete connection path and validate the functions the buyer actually expects. That gives distributors credible product guidance and gives private-label teams evidence they can reuse in support, packaging and product planning.
+
+
+## Route a different vehicle enquiry
+
+For enquiries involving Hyundai vehicles, use the [Hyundai host qualification guide](/blog/wireless-carplay-adapter-hyundai-compatibility-guide/) and record that vehicle separately. A Kia result is not evidence for another brand or infotainment configuration.
