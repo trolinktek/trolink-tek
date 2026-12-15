@@ -1,5 +1,73 @@
 export const blogPosts=[
 {
+  "slug": "oem-odm-cad-handover-step-vs-native-files",
+  "title": "OEM/ODM CAD Handover: STEP Files or Native Design Files?",
+  "category": "OEM / ODM",
+  "categoryLabel": "OEM / ODM",
+  "date": "December 15, 2026",
+  "automationRun": "2026-12-10-19",
+  "backfillFor": "2026-12-10-19",
+  "author": "TrolinkTek Editorial Team",
+  "metaTitle": "OEM/ODM CAD Handover: STEP vs Native Files | TrolinkTek",
+  "excerpt": "Choose STEP exports, native CAD packages and drawing deliverables by the receiving task. Define a usable mechanical design handover for OEM/ODM projects.",
+  "image": "/assets/blog/oem-odm-cad-handover-step-vs-native-files.png",
+  "imageAlt": "Rugged motorcycle display beside a separate rear housing, mounting plate and fastener tray on a navy engineering desk",
+  "contentPath": "/content/blog-articles/oem-odm-cad-handover-step-vs-native-files.md",
+  "readTime": "11 min read",
+  "primaryKeyword": "OEM ODM CAD handover STEP vs native files",
+  "secondaryKeywords": [
+    "mechanical design deliverables",
+    "native CAD package",
+    "STEP geometry exchange",
+    "receiving engineering review",
+    "released drawing baseline"
+  ],
+  "funnel": "BOFU",
+  "targetBuyer": "Private-label automotive electronics product managers, sourcing leads and receiving mechanical engineers",
+  "intro": "Define a usable mechanical design handover by the engineering task, file dependencies and receiving demonstration.",
+  "relatedLinks": [
+    [
+      "Project Asset Ownership",
+      "https://trolink-tek.com/blog/oem-wireless-carplay-adapter-nre-tooling-asset-ownership/"
+    ],
+    [
+      "Mold Transfer vs Replacement",
+      "https://trolink-tek.com/blog/oem-odm-mold-transfer-vs-replacement/"
+    ]
+  ],
+  "cta": {
+    "eyebrow": "Scope the mechanical handover",
+    "title": "Define usable engineering deliverables for your project",
+    "body": "Share the custom enclosure or bracket boundary, receiving task and future maintenance responsibility to discuss project deliverables.",
+    "label": "Discuss an OEM/ODM Project",
+    "href": "https://trolink-tek.com/#quote"
+  },
+  "publishAt": "2026-12-15T19:07:32+08:00",
+  "updatedAt": "2026-12-15T19:07:32+08:00",
+  "faq": [
+    [
+      "Is a STEP file enough for an OEM/ODM enclosure handover?",
+      "It can be enough for a defined geometry-review task if the recipient verifies the required interfaces and configuration. Continued editing, manufacturing requirements and design dependencies may require additional deliverables."
+    ],
+    [
+      "Do native CAD files guarantee a complete design package?",
+      "No. Missing references, incompatible versions or undocumented configurations can prevent the intended work. Require a receiving demonstration in the planned software environment."
+    ],
+    [
+      "Should every private-label buyer request the supplier's complete platform design?",
+      "Scope the request to the agreed customization and future engineering responsibilities. Identify platform exclusions and the support dependency they leave, rather than assuming every project requires the same access."
+    ],
+    [
+      "Can a CAD acceptance exercise approve a design change?",
+      "The exercise should use a working copy and demonstrate usability. A proposed production change still needs the project's separate engineering review and release process."
+    ],
+    [
+      "What should buyers send before discussing the handover scope?",
+      "Send the product category, custom mechanical boundary, intended receiving task, preferred software environment and future maintenance responsibility. Identify missing drawings or uncertain interface definitions before agreeing acceptance."
+    ]
+  ]
+},
+{
   "slug": "carplay-ai-box-wifi-link-speed-vs-internet-throughput",
   "title": "CarPlay AI Box Wi-Fi Link Speed vs Internet Throughput: Read the Right Evidence",
   "category": "Technical insight",
