@@ -1,4 +1,4 @@
-import { copyFileSync, cpSync, existsSync, mkdirSync, readdirSync, rmSync, writeFileSync } from 'node:fs';
+import { copyFileSync, cpSync, existsSync, mkdirSync, readdirSync, readFileSync, rmSync, writeFileSync } from 'node:fs';
 import { dirname, relative, resolve, sep } from 'node:path';
 import { spawnSync } from 'node:child_process';
 import { blogPosts } from '../src/blog-data.js';
@@ -18,7 +18,9 @@ function copyHtmlPages(directory) {
       const rel = relative(root, absolute);
       const target = resolve(legacyDir, rel);
       mkdirSync(dirname(target), { recursive: true });
-      copyFileSync(absolute, target);
+      const html = readFileSync(absolute, 'utf8').replace(/<link\b[^>]*\brel=["'](?:shortcut icon|icon)["'][^>]*>/gi, '');
+      const icons = '<link rel="icon" href="/favicon.ico?v=brand-20261215" sizes="16x16 32x32 48x48 64x64 128x128 256x256"><link rel="icon" type="image/png" sizes="256x256" href="/assets/trolinktek-favicon.png?v=brand-20261215">';
+      writeFileSync(target, html.replace(/<\/head>/i, `${icons}</head>`));
     }
   }
 }
