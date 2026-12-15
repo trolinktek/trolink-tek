@@ -1,5 +1,73 @@
 export const blogPosts=[
 {
+  "slug": "carplay-ai-box-wifi-link-speed-vs-internet-throughput",
+  "title": "CarPlay AI Box Wi-Fi Link Speed vs Internet Throughput: Read the Right Evidence",
+  "category": "Technical insight",
+  "categoryLabel": "Technical insight",
+  "date": "December 15, 2026",
+  "automationRun": "2026-12-11-14",
+  "backfillFor": "2026-12-11-14",
+  "author": "TrolinkTek Editorial Team",
+  "metaTitle": "AI Box Wi-Fi Link Speed vs Internet Throughput | TrolinkTek",
+  "excerpt": "Separate AI Box Wi-Fi link rates, local throughput and internet performance. Use a supplier evidence worksheet before comparing samples or assigning faults.",
+  "image": "/assets/blog/carplay-ai-box-wifi-link-speed-vs-internet-throughput.png",
+  "imageAlt": "Unbranded automotive AI box on a navy bench with a separate wireless access point and distant network cabinet connected by an Ethernet cable",
+  "contentPath": "/content/blog-articles/carplay-ai-box-wifi-link-speed-vs-internet-throughput.md",
+  "readTime": "12 min read",
+  "primaryKeyword": "CarPlay AI Box Wi-Fi link speed vs internet throughput",
+  "secondaryKeywords": [
+    "negotiated Wi-Fi rate",
+    "local network throughput",
+    "AI Box internet performance",
+    "receive and transmit link speed",
+    "supplier network evidence"
+  ],
+  "funnel": "MOFU",
+  "targetBuyer": "Automotive electronics importer engineering teams, private-label product managers and after-sales leads",
+  "intro": "Interpret radio rates, endpoint transfers and application tasks as separate evidence before comparing AI Box network performance.",
+  "relatedLinks": [
+    [
+      "AI Box Connected but No Internet",
+      "https://trolink-tek.com/blog/carplay-ai-box-connected-no-internet-diagnosis/"
+    ],
+    [
+      "Privacy-Safe Diagnostic Logs",
+      "https://trolink-tek.com/blog/privacy-safe-diagnostic-logs-connected-car-accessories/"
+    ]
+  ],
+  "cta": {
+    "eyebrow": "Define the measurement boundary",
+    "title": "Scope AI Box network evidence for your deployment",
+    "body": "Share your supported configuration, upstream route and required tasks to define local transfer, internet and application acceptance evidence.",
+    "label": "Request a Test Matrix",
+    "href": "https://trolink-tek.com/#quote"
+  },
+  "publishAt": "2026-12-15T14:03:54+08:00",
+  "updatedAt": "2026-12-15T14:03:54+08:00",
+  "faq": [
+    [
+      "Does a higher Wi-Fi link speed guarantee faster AI Box downloads?",
+      "No. The reported radio rate and an internet transfer describe different boundaries. Request a box-side transfer over a named route and record the configuration before comparing products."
+    ],
+    [
+      "Can a phone speed test prove the box's throughput?",
+      "No. It can provide a comparison observation for that phone and route. The AI Box needs its own measurement or an explicitly documented equivalent method with remaining limitations stated."
+    ],
+    [
+      "Is a local throughput result an internet speed result?",
+      "No. A local endpoint excludes the upstream service and remote destination. Use it to characterize the named local path, then evaluate the added internet path separately."
+    ],
+    [
+      "Should buyers require one minimum Mbps figure for every AI Box?",
+      "No. Define the supported application workflow, route and conditions first. Agree meaningful acceptance evidence with the supplier instead of borrowing an unrelated threshold."
+    ],
+    [
+      "What should we send when requesting a test matrix?",
+      "Send the AI Box and firmware identifiers, vehicle interface, intended upstream route, required tasks and available measurement methods. Request endpoint, direction, repetition and evidence fields, plus explicit exclusions."
+    ]
+  ]
+},
+{
   "slug": "can-ipad-use-carplay-fleet-device-compatibility",
   "title": "Can an iPad Use CarPlay? A Fleet Buyer's Device Compatibility Guide",
   "category": "Compatibility",
