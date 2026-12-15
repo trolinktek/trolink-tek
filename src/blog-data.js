@@ -1,5 +1,73 @@
 export const blogPosts=[
 {
+  "slug": "can-ipad-use-carplay-fleet-device-compatibility",
+  "title": "Can an iPad Use CarPlay? A Fleet Buyer's Device Compatibility Guide",
+  "category": "Compatibility",
+  "categoryLabel": "Compatibility",
+  "date": "December 15, 2026",
+  "automationRun": "2026-12-10-09",
+  "backfillFor": "2026-12-10-09",
+  "author": "TrolinkTek Editorial Team",
+  "metaTitle": "Can an iPad Use CarPlay? Fleet Device Guide | TrolinkTek",
+  "excerpt": "Learn why an iPad cannot replace the iPhone in standard CarPlay. Map tablet, phone and receiver roles before specifying a fleet dashboard display.",
+  "image": "/assets/blog/can-ipad-use-carplay-fleet-device-compatibility.png",
+  "imageAlt": "Unbranded tablet in a foam tray beside a smaller smartphone, separate dashboard display and disconnected USB cable on a navy desk",
+  "contentPath": "/content/blog-articles/can-ipad-use-carplay-fleet-device-compatibility.md",
+  "readTime": "11 min read",
+  "primaryKeyword": "can an iPad use CarPlay",
+  "secondaryKeywords": [
+    "iPad CarPlay compatibility",
+    "CarPlay source device",
+    "fleet work tablet",
+    "tablet screen mirroring",
+    "portable CarPlay receiver"
+  ],
+  "funnel": "TOFU/MOFU",
+  "targetBuyer": "Fleet IT buyers, automotive electronics distributors and commercial vehicle installers",
+  "intro": "Separate the iPad work terminal from the supported iPhone source and CarPlay receiver before specifying the dashboard system.",
+  "relatedLinks": [
+    [
+      "Mobile Service Screens and Work Tablets",
+      "https://trolink-tek.com/blog/carplay-mobile-service-technicians-screen-tablet/"
+    ],
+    [
+      "Managed iPhone CarPlay Compatibility",
+      "https://trolink-tek.com/blog/managed-iphone-carplay-compatibility/"
+    ]
+  ],
+  "cta": {
+    "eyebrow": "Define the device roles",
+    "title": "Review your fleet device and display configuration",
+    "body": "Share your device inventory, required applications and vehicle interface to scope supported CarPlay functions and independent tablet tasks.",
+    "label": "Request a Compatibility Review",
+    "href": "https://trolink-tek.com/#quote"
+  },
+  "publishAt": "2026-12-15T09:06:09+08:00",
+  "updatedAt": "2026-12-15T09:06:09+08:00",
+  "faq": [
+    [
+      "Can a cellular iPad replace an iPhone for standard CarPlay?",
+      "No. Cellular connectivity does not make an iPad a supported source device for Apple's standard CarPlay connection. Specify a compatible iPhone for CarPlay and evaluate the tablet's independent tasks separately."
+    ],
+    [
+      "Will a USB-C cable or connector adapter enable iPad CarPlay?",
+      "No. A connector changes the physical connection; it does not establish the required CarPlay source-device support. Charging or audio behavior should be recorded as a separate result."
+    ],
+    [
+      "Is tablet mirroring the same as CarPlay?",
+      "No. Mirroring uses a separately supported display mechanism. Request documentation for its source devices, controls, audio route and limitations instead of labeling it CarPlay."
+    ],
+    [
+      "Does a CarPlay AI Box automatically solve an iPad requirement?",
+      "No. Evaluate the box's own software, supported apps and vehicle prerequisites. Running applications independently on an AI Box does not demonstrate iPad-to-CarPlay projection."
+    ],
+    [
+      "What should a fleet send for a compatibility review?",
+      "Send the device inventory, required applications and tasks, vehicle interface, management constraints and proposed device roles. Request a shortlist that names the supported configuration, evidence needed and exclusions."
+    ]
+  ]
+},
+{
   "slug": "automotive-electronics-sku-rationalization",
   "title": "Automotive Electronics SKU Rationalization: Retire Duplicates Without Losing Buyer Coverage",
   "category": "Market strategy",
