@@ -16,7 +16,8 @@
 .footer-tiktok-row .footer-contact-icon{color:#d8e5f5}
 .footer-instagram-row .footer-contact-icon{color:#f48db8}
 .footer-youtube-row .footer-contact-icon{color:#ff6464}
-.footer-contact-details .footer-social-links{flex-direction:row;gap:8px}
+.footer-contact-details .footer-social-links{flex-direction:row;align-items:center;gap:clamp(0px,calc((100% - 240px)/4),8px)}
+.footer-social-label{white-space:nowrap;color:#d8e5f5;font-size:13px;font-weight:700;line-height:1.5}
 .footer-social-row{display:grid;place-items:center;width:44px;height:44px;border-radius:6px}
 .footer-social-row .footer-contact-icon svg{width:22px;height:22px}
 .footer-social-row:hover{background:#13243a}

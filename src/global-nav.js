@@ -53,6 +53,7 @@ function syncFooterContact(){
       <span class="footer-contact-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M3.5 6h17v12h-17V6Z"/><path d="m4 7 8 6 8-6"/></svg></span><span>sales03@trolinkiot.com</span>
     </a>
     <div class="footer-social-links" role="group" aria-label="Follow TrolinkTek">
+      <span class="footer-social-label" aria-hidden="true">Follow us</span>
     <a class="footer-social-row footer-facebook-row" href="https://www.facebook.com/people/TrolinkTek-Carplay-Factory/100089638193728/" target="_blank" rel="noopener noreferrer" aria-label="TrolinkTek on Facebook" title="Facebook">
       <span class="footer-contact-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M22 12a10 10 0 1 0-11.6 9.9v-7H7.9V12h2.5V9.8c0-2.5 1.5-3.9 3.8-3.9 1.1 0 2.3.2 2.3.2v2.5h-1.3c-1.2 0-1.6.7-1.6 1.6V12h2.8l-.5 2.9h-2.3v7A10 10 0 0 0 22 12Z"/></svg></span>
     </a>
