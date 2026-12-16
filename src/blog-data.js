@@ -1,5 +1,73 @@
 export const blogPosts=[
 {
+  "slug": "work-instruction-revision-control-automotive-electronics",
+  "title": "Work Instruction Revision Control for Automotive Electronics: Prove What Reached the Station",
+  "category": "Quality control",
+  "categoryLabel": "Quality control",
+  "date": "December 16, 2026",
+  "automationRun": "2026-12-12-14",
+  "backfillFor": "2026-12-12-14",
+  "author": "TrolinkTek Editorial Team",
+  "metaTitle": "Work Instruction Revision Control | TrolinkTek",
+  "excerpt": "Verify automotive electronics work instruction revisions at the station. Link approval, job applicability, distribution and obsolete-copy withdrawal to lot evidence.",
+  "image": "/assets/blog/work-instruction-revision-control-automotive-electronics.png",
+  "imageAlt": "Gloved hands exchange blank instruction sheets beside an unbranded black CarPlay AI Box on a navy production bench",
+  "contentPath": "/content/blog-articles/work-instruction-revision-control-automotive-electronics.md",
+  "readTime": "11 min read",
+  "primaryKeyword": "work instruction revision control automotive electronics",
+  "secondaryKeywords": [
+    "point-of-use document control",
+    "obsolete work instructions",
+    "effective work-order boundary",
+    "controlled offline copies",
+    "supplier instruction distribution"
+  ],
+  "funnel": "MOFU",
+  "targetBuyer": "Importer supplier-quality engineers, private-label quality managers and OEM/ODM manufacturing teams",
+  "intro": "Link an approved production instruction to the version actually available for the defined product and work order.",
+  "relatedLinks": [
+    [
+      "Production Operator Qualification",
+      "https://trolink-tek.com/blog/production-operator-qualification-automotive-electronics/"
+    ],
+    [
+      "Layered Process Audits",
+      "https://trolink-tek.com/blog/layered-process-audits-automotive-electronics/"
+    ]
+  ],
+  "cta": {
+    "eyebrow": "Production method evidence",
+    "title": "Connect the approved method to the station",
+    "body": "Share the product configuration, operation and revision-control question to define a focused evidence request.",
+    "label": "Request a Test Matrix",
+    "href": "https://trolink-tek.com/#quote"
+  },
+  "publishAt": "2026-12-16T14:06:34+08:00",
+  "updatedAt": "2026-12-16T14:06:34+08:00",
+  "faq": [
+    [
+      "Is the highest revision always the correct instruction?",
+      "No. The correct instruction is the approved revision applicable to the product configuration and job. Different configurations can legitimately require different revisions."
+    ],
+    [
+      "Does an electronic document system remove the need for station checks?",
+      "No. Verify the normal retrieval path, job applicability and treatment of cached or offline copies. A controlled master alone does not demonstrate what reached the station."
+    ],
+    [
+      "Should superseded instructions be deleted?",
+      "Separate obsolete working copies from controlled historical information. Prevent unintended production use while preserving the evidence needed to reconstruct earlier work under agreed retention arrangements."
+    ],
+    [
+      "Does every instruction revision require operator requalification?",
+      "Assess what changed in the actual task. Changes affecting skills, judgment or reaction steps may need a new demonstration; an administrative correction may need a different response."
+    ],
+    [
+      "What should an importer send before requesting a review?",
+      "Provide the product configuration, operation, selected job, instruction identities and unresolved implementation question. Request a bounded evidence review without sharing unrelated confidential records."
+    ]
+  ]
+},
+{
   "slug": "carplay-vs-dedicated-fleet-navigation-delivery-vans",
   "title": "CarPlay vs Dedicated Fleet Navigation: A Delivery Van Buyer Comparison",
   "category": "Product comparison",
