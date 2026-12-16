@@ -1,5 +1,73 @@
 export const blogPosts=[
 {
+  "slug": "carplay-vs-dedicated-fleet-navigation-delivery-vans",
+  "title": "CarPlay vs Dedicated Fleet Navigation: A Delivery Van Buyer Comparison",
+  "category": "Product comparison",
+  "categoryLabel": "Product comparison",
+  "date": "December 16, 2026",
+  "automationRun": "2026-12-11-09",
+  "backfillFor": "2026-12-11-09",
+  "author": "TrolinkTek Editorial Team",
+  "metaTitle": "CarPlay vs Fleet Navigation for Delivery Vans | TrolinkTek",
+  "excerpt": "Compare CarPlay display workflows with dedicated fleet routing by vehicle profile, dispatch handoff and connectivity. Define evidence before choosing delivery van hardware.",
+  "image": "/assets/blog/carplay-vs-dedicated-fleet-navigation-delivery-vans.png",
+  "imageAlt": "Unbranded portable CarPlay display on a navy delivery fleet planning desk with a blurred white van outside",
+  "contentPath": "/content/blog-articles/carplay-vs-dedicated-fleet-navigation-delivery-vans.md",
+  "readTime": "10 min read",
+  "primaryKeyword": "CarPlay vs dedicated fleet navigation delivery vans",
+  "secondaryKeywords": [
+    "delivery van navigation system",
+    "fleet vehicle routing",
+    "dispatch route handoff",
+    "commercial vehicle profile",
+    "CarPlay fleet display"
+  ],
+  "funnel": "MOFU",
+  "targetBuyer": "Delivery fleet procurement managers, vehicle operations leads and automotive electronics distributors",
+  "intro": "Compare display connectivity and fleet route calculation separately before standardizing delivery van navigation hardware.",
+  "relatedLinks": [
+    [
+      "Delivery Fleet Route Sequence",
+      "https://trolink-tek.com/blog/carplay-delivery-fleets-multi-stop-route-sequence/"
+    ],
+    [
+      "CarPlay AI Box or Portable Screen",
+      "https://trolink-tek.com/blog/choose-carplay-ai-box-or-portable-screen/"
+    ]
+  ],
+  "cta": {
+    "eyebrow": "Define the fleet workflow",
+    "title": "Match a display shortlist to your route system",
+    "body": "Share vehicle classes, route authority and driver workflow to scope a compatible display or connection option.",
+    "label": "Request a Product Shortlist",
+    "href": "https://trolink-tek.com/#quote"
+  },
+  "publishAt": "2026-12-16T09:03:59+08:00",
+  "updatedAt": "2026-12-16T09:03:59+08:00",
+  "faq": [
+    [
+      "Does CarPlay automatically provide truck or delivery-van routing?",
+      "CarPlay displays navigation from supported apps. Buyers should verify whether the particular routing app and configuration account for the relevant vehicle profile. The connection interface alone does not establish that capability."
+    ],
+    [
+      "Can a dedicated fleet navigation system work with a CarPlay screen?",
+      "That depends on the fleet software, phone or terminal, supported app and vehicle interface. Request a demonstration of the exact configuration and route handoff before specifying an accessory."
+    ],
+    [
+      "Should delivery drivers use consumer maps for restricted routes?",
+      "The fleet should determine an approved routing process for each vehicle class and instruct drivers to follow current signs and local requirements. Do not assume a consumer route accounts for every commercial restriction."
+    ],
+    [
+      "What should an importer verify before buying display hardware?",
+      "Confirm the compatible phone or terminal, application, connection method, mounting and power requirements, and the system that owns route calculation. Then test the workflow in the intended vehicles."
+    ],
+    [
+      "Is offline navigation enough for a fleet outage plan?",
+      "Offline behavior varies by application and configuration. Ask what map data and route functions remain available, how route freshness is communicated, and how dispatch handles changes during an outage."
+    ]
+  ]
+},
+{
   "slug": "oem-odm-cad-handover-step-vs-native-files",
   "title": "OEM/ODM CAD Handover: STEP Files or Native Design Files?",
   "category": "OEM / ODM",
