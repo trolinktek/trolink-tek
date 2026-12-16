@@ -1,5 +1,73 @@
 export const blogPosts=[
 {
+  "slug": "oem-odm-feature-deferral-launch-scope",
+  "title": "OEM/ODM Feature Deferral: Keep Launch Scope Separate from the Roadmap",
+  "category": "OEM / ODM",
+  "categoryLabel": "OEM / ODM",
+  "date": "December 16, 2026",
+  "automationRun": "2026-12-11-19",
+  "backfillFor": "2026-12-11-19",
+  "author": "TrolinkTek Editorial Team",
+  "metaTitle": "OEM/ODM Feature Deferral and Launch Scope | TrolinkTek",
+  "excerpt": "Decide which OEM/ODM features can wait without weakening the launch product. Separate orderable scope, future options, dependencies and reopening costs before quotation.",
+  "image": "/assets/blog/oem-odm-feature-deferral-launch-scope.png",
+  "imageAlt": "Unbranded rugged motorcycle display on a navy plinth with an optional camera accessory in a separate foam sample case",
+  "contentPath": "/content/blog-articles/oem-odm-feature-deferral-launch-scope.md",
+  "readTime": "11 min read",
+  "primaryKeyword": "OEM ODM feature deferral launch scope",
+  "secondaryKeywords": [
+    "deferred product features",
+    "OEM ODM scope trade-offs",
+    "launch configuration",
+    "product roadmap commitments",
+    "future option dependencies"
+  ],
+  "funnel": "BOFU",
+  "targetBuyer": "Private-label automotive electronics product managers, sourcing leads and launch approval committees",
+  "intro": "Decide what the first order must deliver and which later features remain separately assessed options.",
+  "relatedLinks": [
+    [
+      "Specification Freeze",
+      "https://trolink-tek.com/blog/oem-wireless-carplay-adapter-specification-freeze-checklist/"
+    ],
+    [
+      "OEM/ODM CAD Handover",
+      "https://trolink-tek.com/blog/oem-odm-cad-handover-step-vs-native-files/"
+    ]
+  ],
+  "cta": {
+    "eyebrow": "Agree the launch boundary",
+    "title": "Separate the first release from future options",
+    "body": "Share the launch buyer job, required configuration and proposed deferred features to discuss project scope and dependencies.",
+    "label": "Discuss an OEM/ODM Project",
+    "href": "https://trolink-tek.com/#quote"
+  },
+  "publishAt": "2026-12-16T19:10:28+08:00",
+  "updatedAt": "2026-12-16T19:10:28+08:00",
+  "faq": [
+    [
+      "Does a roadmap entry commit the supplier to a future release?",
+      "Not by itself. Identify whether it is a proposal or an agreed deliverable, and confirm the configuration, evidence, commercial scope and approval conditions before relying on it."
+    ],
+    [
+      "Is preserving an interface enough to promise a later upgrade?",
+      "No. A preserved provision addresses only part of the dependency chain. Hardware, firmware, accessories, installation and support suitability still require assessment for the intended implementation."
+    ],
+    [
+      "Should deferred features stay in the first quotation?",
+      "Show the orderable launch configuration clearly. Any future assessment or option should have a separate status, assumptions and commercial boundary so it cannot be mistaken for an included capability."
+    ],
+    [
+      "Can reducing launch scope increase later costs?",
+      "It can create reopening work such as redesign, new samples or revised documentation. Ask the responsible teams to assess those consequences; there is no universal cost or schedule outcome."
+    ],
+    [
+      "What should a buyer send for an OEM/ODM scope discussion?",
+      "Send the launch customer task, required product configuration, proposed exclusions, future interests and unresolved dependencies. State whether the first release must remain useful without any later upgrade."
+    ]
+  ]
+},
+{
   "slug": "work-instruction-revision-control-automotive-electronics",
   "title": "Work Instruction Revision Control for Automotive Electronics: Prove What Reached the Station",
   "category": "Quality control",
