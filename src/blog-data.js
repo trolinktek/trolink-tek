@@ -1,5 +1,73 @@
 export const blogPosts=[
 {
+  "slug": "portable-carplay-screen-polarized-sunglasses",
+  "title": "Portable CarPlay Screens and Polarized Sunglasses: Why the Image Goes Dark",
+  "category": "Buyer guide",
+  "categoryLabel": "Buyer guide",
+  "date": "December 17, 2026",
+  "automationRun": "2026-12-12-09",
+  "backfillFor": "2026-12-12-09",
+  "author": "TrolinkTek Editorial Team",
+  "metaTitle": "CarPlay Screens and Polarized Sunglasses | TrolinkTek",
+  "excerpt": "Why does a portable CarPlay screen go dark through polarized sunglasses? Separate optical darkening from display faults and shortlist the right mounted combination.",
+  "image": "/assets/blog/portable-carplay-screen-polarized-sunglasses.png",
+  "imageAlt": "Black sunglasses on a navy dashboard beside an unbranded wide portable CarPlay screen in a parked car",
+  "contentPath": "/content/blog-articles/portable-carplay-screen-polarized-sunglasses.md",
+  "readTime": "11 min read",
+  "primaryKeyword": "portable CarPlay screen polarized sunglasses",
+  "secondaryKeywords": [
+    "polarized sunglasses screen blackout",
+    "LCD polarization",
+    "display optical assembly",
+    "mounted screen visibility",
+    "eyewear compatibility"
+  ],
+  "funnel": "TOFU/MOFU",
+  "targetBuyer": "Smart Car Screen importers, distributor product managers and installers",
+  "intro": "Separate eyewear-dependent darkening from an absent picture before choosing a portable screen.",
+  "relatedLinks": [
+    [
+      "IPS vs TN Portable Screens",
+      "https://trolink-tek.com/blog/ips-vs-tn-portable-carplay-screens/"
+    ],
+    [
+      "Night Brightness and Dimming",
+      "https://trolink-tek.com/blog/portable-carplay-screen-night-brightness-auto-dimming/"
+    ]
+  ],
+  "cta": {
+    "eyebrow": "Choose the complete viewing combination",
+    "title": "Shortlist a screen for your installation and eyewear",
+    "body": "Share the cabin, supported mount and eyewear observations to discuss an identifiable sample configuration.",
+    "label": "Request a Product Shortlist",
+    "href": "https://trolink-tek.com/#quote"
+  },
+  "publishAt": "2026-12-17T09:06:41+08:00",
+  "updatedAt": "2026-12-17T09:06:41+08:00",
+  "faq": [
+    [
+      "Do polarized sunglasses always black out portable CarPlay screens?",
+      "No. The appearance depends on the finished display, lenses and relative orientation. Compare the actual combination from the intended mounted viewing position before approving a product claim."
+    ],
+    [
+      "Does higher brightness guarantee that the problem disappears?",
+      "No. Brightness and orientation-dependent light filtering describe different factors. Compare supported settings, but evaluate the sunglasses interaction directly rather than treating a brightness figure as proof."
+    ],
+    [
+      "Does an IPS label prove polarized sunglasses compatibility?",
+      "No. The panel label does not establish the optical behavior of the complete screen assembly with particular lenses. Evaluate the finished sample and retain its configuration details."
+    ],
+    [
+      "Should an installer rotate the screen to solve the issue?",
+      "Only consider positions and orientations supported by the product and suitable for the installation. A rotated counter demonstration is diagnostic evidence, not approval for a different mounting arrangement."
+    ],
+    [
+      "What should importers send with a shortlist request?",
+      "Send the target cabin and mount position, eyewear references, direct and through-lens observations, display settings and any proposed optical accessories. Ask for identifiable sample configurations and document the limits of the resulting review."
+    ]
+  ]
+},
+{
   "slug": "oem-odm-feature-deferral-launch-scope",
   "title": "OEM/ODM Feature Deferral: Keep Launch Scope Separate from the Roadmap",
   "category": "OEM / ODM",
