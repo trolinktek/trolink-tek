@@ -1,5 +1,73 @@
 export const blogPosts=[
 {
+  "slug": "automotive-electronics-distributor-branch-rollout",
+  "title": "Automotive Electronics Distributor Branch Rollout: Pilot or Network-Wide Launch?",
+  "category": "Market strategy",
+  "categoryLabel": "Market strategy",
+  "date": "December 17, 2026",
+  "automationRun": "2026-12-12-19",
+  "backfillFor": "2026-12-12-19",
+  "author": "TrolinkTek Editorial Team",
+  "metaTitle": "Distributor Branch Rollout: Pilot or Network Launch? | TrolinkTek",
+  "excerpt": "Decide when to expand a Smart Car Screen offer across distributor branches. Separate showcase success, receiving-team readiness and commercial demand.",
+  "image": "/assets/blog/automotive-electronics-distributor-branch-rollout.png",
+  "imageAlt": "Unbranded rugged automotive display and coiled cable on a navy showroom counter with empty branch-style counters behind it",
+  "contentPath": "/content/blog-articles/automotive-electronics-distributor-branch-rollout.md",
+  "readTime": "11 min read",
+  "primaryKeyword": "automotive electronics distributor branch rollout",
+  "secondaryKeywords": [
+    "pilot branch transfer",
+    "network-wide launch",
+    "receiving-team readiness",
+    "branch release worksheet",
+    "Smart Car Screen channel expansion"
+  ],
+  "funnel": "BOFU",
+  "targetBuyer": "Distributor channel directors, importer management and private-label program owners",
+  "intro": "Approve a repeatable branch offer before expanding network commitments.",
+  "relatedLinks": [
+    [
+      "Installation Capacity Planning",
+      "https://trolink-tek.com/blog/automotive-electronics-installation-capacity-planning/"
+    ],
+    [
+      "Market Entry Sequencing",
+      "https://trolink-tek.com/blog/automotive-electronics-market-entry-sequencing/"
+    ]
+  ],
+  "cta": {
+    "eyebrow": "Prepare the next branch group",
+    "title": "Define the supplier deliverables behind your rollout",
+    "body": "Share your product configuration, branch offer and transfer gaps to scope the next OEM/ODM project discussion.",
+    "label": "Discuss an OEM/ODM Project",
+    "href": "https://trolink-tek.com/#quote"
+  },
+  "publishAt": "2026-12-17T19:09:10+08:00",
+  "updatedAt": "2026-12-17T19:09:10+08:00",
+  "faq": [
+    [
+      "Does a successful pilot branch justify launching everywhere?",
+      "Only within the evidence it establishes. A showcase can help refine the offer, while wider release also needs evidence that receiving teams can deliver it under their own operating conditions with an agreed support route."
+    ],
+    [
+      "How many branches should a distributor pilot?",
+      "Choose locations around the operating differences and unresolved questions that matter to the offer. This guide sets no universal branch count; an evaluation of commercial impact may require a separately designed study."
+    ],
+    [
+      "Should every branch receive exactly the same kit?",
+      "Use an identified approved kit for each released offer. Document justified local variants and their ownership. Avoid informal substitutions that make it impossible to know which configuration produced the observed experience."
+    ],
+    [
+      "What if demand is strong but branches need constant central help?",
+      "Keep demand evidence and readiness separate. Record the interventions, resolve recurring dependencies and repeat the affected transfer tasks before expanding the same customer promise across more locations."
+    ],
+    [
+      "What should an OEM/ODM rollout discussion include?",
+      "Share the product and kit identities, branch offer, released material, receiving-team observations, support handoff and proposed next group. Identify requested supplier deliverables and confirm their scope before making network commitments."
+    ]
+  ]
+},
+{
   "slug": "carplay-ai-box-display-scaling-density-font-size",
   "title": "CarPlay AI Box Display Scaling: Resolution, Density and Font Size",
   "category": "Technical insight",
