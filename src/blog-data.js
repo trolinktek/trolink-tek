@@ -1,5 +1,73 @@
 export const blogPosts=[
 {
+  "slug": "carplay-ai-box-display-scaling-density-font-size",
+  "title": "CarPlay AI Box Display Scaling: Resolution, Density and Font Size",
+  "category": "Technical insight",
+  "categoryLabel": "Technical insight",
+  "date": "December 17, 2026",
+  "automationRun": "2026-12-13-14",
+  "backfillFor": "2026-12-13-14",
+  "author": "TrolinkTek Editorial Team",
+  "metaTitle": "AI Box Display Scaling, Density and Font Size | TrolinkTek",
+  "excerpt": "Diagnose small text and cropped app controls on a CarPlay AI Box. Separate resolution, Android density and font scaling before approving a supported host layout.",
+  "image": "/assets/blog/carplay-ai-box-display-scaling-density-font-size.png",
+  "imageAlt": "Unbranded black AI Box beside a dark wide automotive display and a clear acrylic frame on a navy engineering mat",
+  "contentPath": "/content/blog-articles/carplay-ai-box-display-scaling-density-font-size.md",
+  "readTime": "11 min read",
+  "primaryKeyword": "CarPlay AI Box display scaling",
+  "secondaryKeywords": [
+    "AI Box display density",
+    "Android font scaling",
+    "cropped app buttons",
+    "logical resolution",
+    "app window layout"
+  ],
+  "funnel": "MOFU",
+  "targetBuyer": "Importer engineering teams, private-label product managers and installer support leads",
+  "intro": "Separate output framing, logical density and text preferences before approving a usable app layout.",
+  "relatedLinks": [
+    [
+      "Non-Touchscreen and Rotary Controls",
+      "https://trolink-tek.com/blog/carplay-ai-box-non-touchscreen-rotary-controller/"
+    ],
+    [
+      "Touch Offset and Display Mapping",
+      "https://trolink-tek.com/blog/portable-carplay-screen-touch-offset-mapping/"
+    ]
+  ],
+  "cta": {
+    "eyebrow": "Qualify the complete app layout",
+    "title": "Review your AI Box host and application configuration",
+    "body": "Share the host, box revision, app version and display-layout worksheet to define a supported compatibility review.",
+    "label": "Request a Compatibility Review",
+    "href": "https://trolink-tek.com/#quote"
+  },
+  "publishAt": "2026-12-17T14:06:42+08:00",
+  "updatedAt": "2026-12-17T14:06:42+08:00",
+  "faq": [
+    [
+      "Does higher resolution make AI Box text easier to read?",
+      "Not necessarily. Readability also depends on the active image area, interface layout, font treatment and installed viewing position. Compare the actual tasks on the intended host instead of approving the product from a pixel specification."
+    ],
+    [
+      "Are font size and display density the same setting?",
+      "No. Font preferences concern text, while logical density influences how layout dimensions translate to pixels. The settings exposed by an AI Box and their effect on particular apps depend on its software implementation."
+    ],
+    [
+      "Why can the launcher fit while one app is cropped?",
+      "The app can use a different layout or have less available window space than the launcher. Preserve screenshots and version details, then ask the supplier to investigate the affected page without assuming that the physical display is defective."
+    ],
+    [
+      "Should installers use a hidden density override to reveal a button?",
+      "Use only a supplier-supported procedure for the exact configuration, with an agreed recovery path. An override that reveals one button may create unreadable text, inaccessible dialogs or other unsupported behavior elsewhere."
+    ],
+    [
+      "What should a compatibility-review request include?",
+      "Include the host and box identities, firmware and app versions, original settings, full-screen pictures, the failing task and results of any supported comparison. State which workflow must be completed before the configuration can be approved."
+    ]
+  ]
+},
+{
   "slug": "portable-carplay-screen-polarized-sunglasses",
   "title": "Portable CarPlay Screens and Polarized Sunglasses: Why the Image Goes Dark",
   "category": "Buyer guide",
