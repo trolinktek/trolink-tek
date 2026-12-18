@@ -1,5 +1,72 @@
 export const blogPosts=[
 {
+  "slug": "automotive-electronics-test-sample-disposition",
+  "title": "Automotive Electronics Test Sample Disposition: Can Tested Units Return to Stock?",
+  "category": "Quality control",
+  "categoryLabel": "Quality control",
+  "date": "December 18, 2026",
+  "automationRun": "2026-12-18-14",
+  "author": "TrolinkTek Editorial Team",
+  "metaTitle": "Test Sample Disposition for Automotive Electronics | TrolinkTek",
+  "excerpt": "Control automotive electronics test sample disposition. Separate lot acceptance from specimen release with custody, exposure and stock-return evidence.",
+  "image": "/assets/blog/automotive-electronics-test-sample-disposition.png",
+  "imageAlt": "Unbranded portable automotive display inside a closed clear specimen tote on a dedicated navy stockroom shelf",
+  "contentPath": "/content/blog-articles/automotive-electronics-test-sample-disposition.md",
+  "readTime": "11 min read",
+  "primaryKeyword": "automotive electronics test sample disposition",
+  "secondaryKeywords": [
+    "post-test specimen release",
+    "tested units return to stock",
+    "sample custody",
+    "restricted test samples",
+    "saleable inventory release"
+  ],
+  "funnel": "MOFU",
+  "targetBuyer": "Supplier quality engineers, importer quality managers and automotive electronics warehouse operations teams",
+  "intro": "Close the test specimen custody cycle with an explicit, evidence-based destination before inventory allocation resumes.",
+  "relatedLinks": [
+    [
+      "Electronics Rework Verification",
+      "https://trolink-tek.com/blog/electronics-rework-verification-release/"
+    ],
+    [
+      "OEM/ODM Sample Allocation",
+      "https://trolink-tek.com/blog/oem-odm-sample-allocation-validation-demo-units/"
+    ]
+  ],
+  "cta": {
+    "eyebrow": "Sample program quality planning",
+    "title": "Define the evaluation and specimen disposition together",
+    "body": "Share the product category, planned evaluation and intended sample destinations to discuss a test matrix with clear custody and release responsibilities.",
+    "label": "Request a Test Matrix",
+    "href": "https://trolink-tek.com/#quote"
+  },
+  "publishAt": "2026-12-18T14:06:32+08:00",
+  "updatedAt": "2026-12-18T14:06:32+08:00",
+  "faq": [
+    [
+      "Can a sample that passes its test be shipped to a customer?",
+      "Only when the applicable requirements and an authorized review support its saleable condition. Passing the measured characteristic does not establish that every part of the unit and kit remains suitable after preparation, handling or exposure."
+    ],
+    [
+      "Does every environmental test make the specimen scrap?",
+      "No. The route depends on the performed method, exposure history, product condition and agreed requirements. Where suitability is uncertain, keep the unit restricted until the responsible technical and quality owners decide its permitted use."
+    ],
+    [
+      "Is factory reset enough to release a tested AI Box?",
+      "No. Reset addresses only the data or configuration tasks covered by the approved procedure. Release also needs the correct software identity, physical condition, accessories and any required functional verification for that specific unit."
+    ],
+    [
+      "Who should authorize return to saleable inventory?",
+      "Use the authorities defined in the quality agreement or internal process, normally involving quality and the relevant technical owner. Warehouse staff should execute the recorded destination rather than infer permission from a test sticker."
+    ],
+    [
+      "What if the external laboratory cannot return a specimen?",
+      "Record its identity, retained or consumed status, custodian and agreed destination. Close the quantity reconciliation with supporting evidence, and resolve any retention, investigation or disposal obligations before marking the sample movement complete."
+    ]
+  ]
+},
+{
   "slug": "carplay-vehicle-auction-yards-stock-location",
   "title": "CarPlay for Vehicle Auction Yards: Road Navigation Is Not Stock Location",
   "category": "Vehicle applications",
