@@ -1,5 +1,73 @@
 export const blogPosts=[
 {
+  "slug": "oem-odm-housing-color-approval-production-reference",
+  "title": "OEM/ODM Housing Color Approval: From Color Chip to Production Reference",
+  "category": "OEM / ODM",
+  "categoryLabel": "OEM / ODM",
+  "date": "December 18, 2026",
+  "automationRun": "2026-12-13-19",
+  "backfillFor": "2026-12-13-19",
+  "author": "TrolinkTek Editorial Team",
+  "metaTitle": "OEM/ODM Housing Color Approval | TrolinkTek",
+  "excerpt": "Define OEM/ODM housing color approval with representative samples, finish references and decision rules before releasing private-label automotive electronics.",
+  "image": "/assets/blog/oem-odm-housing-color-approval-production-reference.png",
+  "imageAlt": "Unbranded charcoal AI Box enclosure and separate lid beside dark satin and textured plastic plaques on a navy design plinth",
+  "contentPath": "/content/blog-articles/oem-odm-housing-color-approval-production-reference.md",
+  "readTime": "11 min read",
+  "primaryKeyword": "OEM/ODM housing color approval",
+  "secondaryKeywords": [
+    "plastic appearance standard",
+    "finished enclosure reference",
+    "color master sample",
+    "private-label housing finish",
+    "appearance approval worksheet"
+  ],
+  "funnel": "BOFU",
+  "targetBuyer": "Private-label product managers, sourcing teams and industrial designers",
+  "intro": "Define the physical reference that turns a brand color request into a reviewable production appearance decision.",
+  "relatedLinks": [
+    [
+      "Specification Freeze",
+      "https://trolink-tek.com/blog/oem-wireless-carplay-adapter-specification-freeze-checklist/"
+    ],
+    [
+      "Custom Enclosure Investment",
+      "https://trolink-tek.com/blog/custom-enclosure-vs-standard-housing-oem-odm/"
+    ]
+  ],
+  "cta": {
+    "eyebrow": "Private-label appearance development",
+    "title": "Define the housing finish before production release",
+    "body": "Share your selected platform, brand color direction and target finish to discuss representative samples, approval scope and customization options.",
+    "label": "Discuss an OEM/ODM Project",
+    "href": "https://trolink-tek.com/#quote"
+  },
+  "publishAt": "2026-12-18T19:07:00+08:00",
+  "updatedAt": "2026-12-18T19:07:00+08:00",
+  "faq": [
+    [
+      "Is a brand color code enough to approve an AI Box housing?",
+      "It is useful for communicating an initial target, but production appearance needs a representative reference and agreed review method. Confirm the actual material, finish, geometry and applicable surfaces before releasing the customized housing."
+    ],
+    [
+      "Can a photograph replace the approved physical sample?",
+      "A photograph can document a location or support discussion, but it should not silently replace the controlling reference. Capture and display conditions can change appearance. Agree how remote observations will be confirmed against the approved standard."
+    ],
+    [
+      "Should every housing surface have the same acceptance criteria?",
+      "Not necessarily. Define cosmetic zones and their requirements according to the product and buyer expectations. Any different treatment of hidden and visible surfaces needs explicit agreement rather than an assumption by the inspector."
+    ],
+    [
+      "What color-difference tolerance should the RFQ specify?",
+      "There is no universal tolerance provided by this guide. Have the responsible specialists agree a suitable method and acceptance criteria for the material, finish and product. Keep visual and instrumental decision rules consistent and documented."
+    ],
+    [
+      "Does appearance approval release the complete product for shipment?",
+      "No. It approves only the characteristics and scope stated in the record. Functional validation, configuration, compatibility, packaging and other shipment requirements still need their applicable release decisions."
+    ]
+  ]
+},
+{
   "slug": "automotive-electronics-test-sample-disposition",
   "title": "Automotive Electronics Test Sample Disposition: Can Tested Units Return to Stock?",
   "category": "Quality control",
