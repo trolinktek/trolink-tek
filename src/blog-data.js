@@ -1,5 +1,73 @@
 export const blogPosts=[
 {
+  "slug": "carplay-vehicle-auction-yards-stock-location",
+  "title": "CarPlay for Vehicle Auction Yards: Road Navigation Is Not Stock Location",
+  "category": "Vehicle applications",
+  "categoryLabel": "Vehicle applications",
+  "date": "December 18, 2026",
+  "automationRun": "2026-12-13-09",
+  "backfillFor": "2026-12-13-09",
+  "author": "TrolinkTek Editorial Team",
+  "metaTitle": "CarPlay for Vehicle Auction Yards | TrolinkTek",
+  "excerpt": "Separate road navigation from stock location and release approval in vehicle auction yards. Map device responsibilities before buying fleet CarPlay displays.",
+  "image": "/assets/blog/carplay-vehicle-auction-yards-stock-location.png",
+  "imageAlt": "Unbranded portable automotive screen and separate rugged inventory tablet beside a key tray overlooking a vehicle auction yard",
+  "contentPath": "/content/blog-articles/carplay-vehicle-auction-yards-stock-location.md",
+  "readTime": "11 min read",
+  "primaryKeyword": "CarPlay for vehicle auction yards",
+  "secondaryKeywords": [
+    "auction vehicle stock location",
+    "collection gate destination",
+    "auction inventory terminal",
+    "vehicle release handoff",
+    "collection fleet display"
+  ],
+  "funnel": "TOFU/MOFU",
+  "targetBuyer": "Vehicle remarketing operators, auction logistics managers and automotive accessory distributors",
+  "intro": "Assign road navigation, stock lookup and release approval to the interfaces and information owners that can support them.",
+  "relatedLinks": [
+    [
+      "Mobile Service Technician Screen or Tablet",
+      "https://trolink-tek.com/blog/carplay-mobile-service-technicians-screen-tablet/"
+    ],
+    [
+      "Used-Car Dealer Upgrade Workflow",
+      "https://trolink-tek.com/blog/used-car-dealer-carplay-upgrade-program-workflow/"
+    ]
+  ],
+  "cta": {
+    "eyebrow": "Collection fleet product selection",
+    "title": "Shortlist a road display for your collection vehicles",
+    "body": "Share the assigned vehicle group, navigation app and destination handoff, with inventory integration scoped separately.",
+    "label": "Request a Product Shortlist",
+    "href": "https://trolink-tek.com/#quote"
+  },
+  "publishAt": "2026-12-18T09:04:29+08:00",
+  "updatedAt": "2026-12-18T09:04:29+08:00",
+  "faq": [
+    [
+      "Can CarPlay locate a specific auction vehicle inside a yard?",
+      "Do not assume so. Public-road navigation and live stock location are separate requirements. Any claimed stock-location workflow needs an identified supported application, authorized data access and a demonstration against the operator's current records."
+    ],
+    [
+      "Will a portable screen show our existing inventory website?",
+      "A portable CarPlay screen does not establish browser or inventory application support. Confirm the intended architecture and application requirements separately, and retain an approved phone, tablet or staffed process where needed."
+    ],
+    [
+      "Should every vehicle awaiting collection receive an adapter?",
+      "No universal allocation follows from this use case. Identify the vehicle carrying the road interface, confirm host prerequisites and qualify the configuration before assigning equipment to support vehicles or changing stock vehicles."
+    ],
+    [
+      "What should happen when the stock location is wrong?",
+      "Follow the auction operator's agreed hold and escalation process. Record the conflicting information and obtain an authorized update; finding a vehicle or seeing an old map pin does not establish release permission."
+    ],
+    [
+      "What information should we send for a product shortlist?",
+      "Share the assigned vehicle group, existing CarPlay capability, intended phone and navigation app, approved destination handoff, mounting and power constraints, and the inventory tasks retained on other equipment. Identify any proposed integration separately."
+    ]
+  ]
+},
+{
   "slug": "automotive-electronics-distributor-branch-rollout",
   "title": "Automotive Electronics Distributor Branch Rollout: Pilot or Network-Wide Launch?",
   "category": "Market strategy",
