@@ -4,7 +4,7 @@ export const blogPosts=[
   "title": "Automotive Electronics Distributor Branch Rollout: Pilot or Network-Wide Launch?",
   "category": "Market strategy",
   "categoryLabel": "Market strategy",
-  "date": "December 17, 2026",
+  "date": "December 18, 2026",
   "automationRun": "2026-12-12-19",
   "backfillFor": "2026-12-12-19",
   "author": "TrolinkTek Editorial Team",
@@ -42,8 +42,8 @@ export const blogPosts=[
     "label": "Discuss an OEM/ODM Project",
     "href": "https://trolink-tek.com/#quote"
   },
-  "publishAt": "2026-12-17T19:09:10+08:00",
-  "updatedAt": "2026-12-17T19:09:10+08:00",
+  "publishAt": "2026-12-18T08:43:07+08:00",
+  "updatedAt": "2026-12-18T08:43:07+08:00",
   "faq": [
     [
       "Does a successful pilot branch justify launching everywhere?",

@@ -8,8 +8,8 @@ canonical: "https://trolink-tek.com/blog/automotive-electronics-distributor-bran
 slug: "automotive-electronics-distributor-branch-rollout"
 category: "Market strategy"
 author: "TrolinkTek Editorial Team"
-published: "2026-12-17T19:09:10+08:00"
-updated: "2026-12-17T19:09:10+08:00"
+published: "2026-12-18T08:43:07+08:00"
+updated: "2026-12-18T08:43:07+08:00"
 primary_keyword: "automotive electronics distributor branch rollout"
 secondary_keywords: ["pilot branch transfer","network-wide launch","receiving-team readiness","branch release worksheet","Smart Car Screen channel expansion"]
 funnel: "BOFU"
