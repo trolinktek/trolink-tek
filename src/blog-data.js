@@ -1,5 +1,72 @@
 export const blogPosts=[
 {
+  "slug": "carplay-ai-box-location-drift-gps-map-matching",
+  "title": "CarPlay AI Box Location Drift: GPS Fix, Stale Position or Map Matching?",
+  "category": "Technical insight",
+  "categoryLabel": "Technical insight",
+  "date": "December 19, 2026",
+  "automationRun": "2026-12-19-14",
+  "author": "TrolinkTek Editorial Team",
+  "metaTitle": "CarPlay AI Box Location Drift: Diagnosis | TrolinkTek",
+  "excerpt": "Diagnose AI Box location drift by separating source architecture, stale positions, reception and map matching. Includes an importer support worksheet.",
+  "image": "/assets/blog/carplay-ai-box-location-drift-gps-map-matching.png",
+  "imageAlt": "Unbranded rounded black AI Box and dark display on a navy car console with campus buildings beyond the windshield",
+  "contentPath": "/content/blog-articles/carplay-ai-box-location-drift-gps-map-matching.md",
+  "readTime": "10 min read",
+  "primaryKeyword": "CarPlay AI Box location drift",
+  "secondaryKeywords": [
+    "AI Box GPS fix",
+    "stale location observation",
+    "map matching",
+    "GNSS reception",
+    "navigation diagnostic worksheet"
+  ],
+  "funnel": "MOFU",
+  "targetBuyer": "Importer engineering teams, supplier quality engineers and automotive electronics after-sales leads",
+  "intro": "Separate the supported position source, observation freshness and map interpretation before replacing hardware.",
+  "relatedLinks": [
+    [
+      "AI Box Location and Microphone Permissions",
+      "https://trolink-tek.com/blog/carplay-ai-box-app-permissions-location-microphone/"
+    ],
+    [
+      "AI Box Buying Guide",
+      "https://trolink-tek.com/blog/carplay-ai-box-buying-guide-importers/"
+    ]
+  ],
+  "cta": {
+    "eyebrow": "Navigation evidence review",
+    "title": "Define the location question before replacing hardware",
+    "body": "Share the selected model, supported location source, installation, active application and recorded symptom to scope a bounded diagnostic comparison.",
+    "label": "Request a Test Matrix",
+    "href": "https://trolink-tek.com/#quote"
+  },
+  "publishAt": "2026-12-19T14:07:01+08:00",
+  "updatedAt": "2026-12-19T14:07:01+08:00",
+  "faq": [
+    [
+      "Does an AI Box automatically use the vehicle's GPS antenna?",
+      "No automatic sharing should be assumed. Obtain the selected model's documented location architecture and supported installation. A connection that carries the user interface does not by itself prove access to factory positioning data."
+    ],
+    [
+      "Does precise location permission guarantee an accurate map marker?",
+      "No. Permission allows the application to request the corresponding access within its software environment. Source availability, freshness, reception and map interpretation still require separate evidence for the actual configuration."
+    ],
+    [
+      "Can a phone map prove that the AI Box receiver is faulty?",
+      "It can document a visible disagreement, but the devices may use different receivers, providers and processing. Use it as contextual evidence unless engineering has established an appropriate reference method for the required measurement."
+    ],
+    [
+      "Should support clear app data before collecting evidence?",
+      "Collect the original configuration and symptom first. Clearing data can change several relevant settings and remove useful context. Use a documented, authorized change only when it answers a defined diagnostic question."
+    ],
+    [
+      "What should an importer send for a navigation test matrix?",
+      "Send the box and firmware baseline, vehicle host, active app and mode, documented location source, installation, observation timing and affected environment. Include available source metadata and the specific buying or release decision the comparison needs to support."
+    ]
+  ]
+},
+{
   "slug": "carplay-vs-phone-screen-mirroring",
   "title": "CarPlay vs Screen Mirroring: Which Interface Should Your Product Promise?",
   "category": "Product comparison",
