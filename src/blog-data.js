@@ -1,5 +1,72 @@
 export const blogPosts=[
 {
+  "slug": "carplay-retrofit-business-case-buying-committee",
+  "title": "CarPlay Retrofit Business Case: What Should a Buying Committee Approve?",
+  "category": "Buyer guide",
+  "categoryLabel": "Buyer guide",
+  "date": "December 19, 2026",
+  "automationRun": "2026-12-19-19",
+  "author": "TrolinkTek Editorial Team",
+  "metaTitle": "CarPlay Retrofit Business Case: Buyer Approval | TrolinkTek",
+  "excerpt": "Build a CarPlay retrofit business case around the current setup, credible alternatives, benefit evidence and approval boundaries. Includes a committee worksheet.",
+  "image": "/assets/blog/carplay-retrofit-business-case-buying-committee.png",
+  "imageAlt": "Unbranded wide portable automotive display and closed navy folder on a conference table with a parked sedan beyond glass",
+  "contentPath": "/content/blog-articles/carplay-retrofit-business-case-buying-committee.md",
+  "readTime": "11 min read",
+  "primaryKeyword": "CarPlay retrofit business case",
+  "secondaryKeywords": [
+    "fleet retrofit investment approval",
+    "current setup baseline",
+    "retrofit benefit evidence",
+    "buying committee worksheet",
+    "incremental operating commitments"
+  ],
+  "funnel": "BOFU",
+  "targetBuyer": "Fleet procurement committees, corporate vehicle operations sponsors and importer solution teams",
+  "intro": "Approve a defined operational change by comparing credible alternatives and exposing the assumptions behind the purchase.",
+  "relatedLinks": [
+    [
+      "Portable Screen vs Aftermarket Head Unit",
+      "https://trolink-tek.com/blog/portable-carplay-screen-vs-aftermarket-head-unit/"
+    ],
+    [
+      "Rental and Shared-Fleet Deployment",
+      "https://trolink-tek.com/blog/portable-carplay-screen-rental-fleet-deployment/"
+    ]
+  ],
+  "cta": {
+    "eyebrow": "Procurement decision brief",
+    "title": "Define the problem before requesting the hardware",
+    "body": "Share the target vehicle groups, intended workflow, installation boundary and open evidence questions for a comparable configuration discussion.",
+    "label": "Submit an RFQ",
+    "href": "https://trolink-tek.com/#quote"
+  },
+  "publishAt": "2026-12-19T19:07:56+08:00",
+  "updatedAt": "2026-12-19T19:07:56+08:00",
+  "faq": [
+    [
+      "Is a supplier quotation a business case?",
+      "No. It describes an offered commercial scope. A business case explains why the buyer should change the current arrangement, compares credible alternatives and identifies who owns the expected outcome and continuing commitments."
+    ],
+    [
+      "Must every retrofit proposal promise a payback period?",
+      "No. Use the organization's approval policy. Some objectives are qualitative, while quantified savings need defensible assumptions and evidence. Do not convert uncertain convenience benefits into a guaranteed financial return."
+    ],
+    [
+      "Can a successful sample approve the whole fleet?",
+      "No. A sample supports observations within its documented configuration and conditions. Fleet deployment requires its own scope, installation and operating approvals, including vehicle groups that the sample did not represent."
+    ],
+    [
+      "When is keeping the existing setup reasonable?",
+      "When the current arrangement meets the essential need, the proposed improvement lacks evidence or the change creates unsupported commitments. Record the accepted limitations and triggers for reviewing that decision again."
+    ],
+    [
+      "What should the supplier receive before an RFQ?",
+      "Share the target vehicle groups, intended workflow, product boundary, required evidence and open configuration questions. Keep internal sensitive valuations controlled while giving the supplier enough detail to scope a comparable offer."
+    ]
+  ]
+},
+{
   "slug": "carplay-ai-box-location-drift-gps-map-matching",
   "title": "CarPlay AI Box Location Drift: GPS Fix, Stale Position or Map Matching?",
   "category": "Technical insight",
