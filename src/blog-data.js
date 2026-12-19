@@ -1,5 +1,72 @@
 export const blogPosts=[
 {
+  "slug": "carplay-vs-phone-screen-mirroring",
+  "title": "CarPlay vs Screen Mirroring: Which Interface Should Your Product Promise?",
+  "category": "Product comparison",
+  "categoryLabel": "Product comparison",
+  "date": "December 19, 2026",
+  "automationRun": "2026-12-19-09",
+  "author": "TrolinkTek Editorial Team",
+  "metaTitle": "CarPlay vs Screen Mirroring: Buyer Comparison | TrolinkTek",
+  "excerpt": "Compare CarPlay and phone screen mirroring by interface, controls, audio and supported content. Build an evidence-based portable-display product brief.",
+  "image": "/assets/blog/carplay-vs-phone-screen-mirroring.png",
+  "imageAlt": "Unbranded wide automotive display and upright smartphone beside a reflective panel in a navy technology studio",
+  "contentPath": "/content/blog-articles/carplay-vs-phone-screen-mirroring.md",
+  "readTime": "10 min read",
+  "primaryKeyword": "CarPlay vs screen mirroring",
+  "secondaryKeywords": [
+    "phone screen mirroring",
+    "portable display interface",
+    "receiver touch control",
+    "AirPlay video support",
+    "automotive display product brief"
+  ],
+  "funnel": "TOFU/MOFU",
+  "targetBuyer": "Automotive accessory importers, distributor product managers and private-label category teams",
+  "intro": "Choose the interface promise by customer task, source-device eligibility and demonstrated control boundaries.",
+  "relatedLinks": [
+    [
+      "iPad and CarPlay Compatibility",
+      "https://trolink-tek.com/blog/can-ipad-use-carplay-fleet-device-compatibility/"
+    ],
+    [
+      "Factory Microphone Compatibility",
+      "https://trolink-tek.com/blog/portable-carplay-screen-factory-microphone-compatibility/"
+    ]
+  ],
+  "cta": {
+    "eyebrow": "Interface selection for your product range",
+    "title": "Shortlist the interface your customers need",
+    "body": "Share your intended phones, required apps, control expectations and audio path, identifying each interface mode separately.",
+    "label": "Request a Product Shortlist",
+    "href": "https://trolink-tek.com/#quote"
+  },
+  "publishAt": "2026-12-19T09:00:53+08:00",
+  "updatedAt": "2026-12-19T09:00:53+08:00",
+  "faq": [
+    [
+      "Is screen mirroring the same as CarPlay?",
+      "No. CarPlay provides supported iPhone functions through its automotive interface. Mirroring uses a separately supported mode to reproduce phone content. A device may offer both, but each function requires its own configuration and evidence."
+    ],
+    [
+      "Can I control every mirrored app from the portable screen?",
+      "Do not assume so. Receiver menu touch control does not establish source-phone control. Ask the supplier to demonstrate the required actions on the exact phone, application and mirroring mode."
+    ],
+    [
+      "Does CarPlay support video on every display?",
+      "No universal video claim follows from CarPlay support. Apple's current guidance describes supported configurations when not driving. Obtain specific receiver documentation and a parked demonstration before including that capability in a listing."
+    ],
+    [
+      "Does a working mirrored video prove streaming app compatibility?",
+      "No. The demonstration establishes only the content and configuration shown. Verify each required application and its permitted playback behavior without treating a local clip as proof of unrelated services."
+    ],
+    [
+      "What should buyers send for a product shortlist?",
+      "Send the primary customer task, intended phones and software, required applications, receiver control expectations, audio destination and operating conditions. Identify CarPlay and any separate mirroring requirement by name, with mandatory and optional functions clearly marked."
+    ]
+  ]
+},
+{
   "slug": "oem-odm-housing-color-approval-production-reference",
   "title": "OEM/ODM Housing Color Approval: From Color Chip to Production Reference",
   "category": "OEM / ODM",
