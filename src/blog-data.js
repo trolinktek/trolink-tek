@@ -1,5 +1,72 @@
 export const blogPosts=[
 {
+  "slug": "oem-odm-rfq-clarifications-common-baseline",
+  "title": "OEM/ODM RFQ Clarifications: Give Every Supplier the Same Baseline",
+  "category": "OEM / ODM",
+  "categoryLabel": "OEM / ODM",
+  "date": "December 20, 2026",
+  "automationRun": "2026-12-20-19",
+  "author": "TrolinkTek Editorial Team",
+  "metaTitle": "OEM/ODM RFQ Clarifications and Quote Baselines | TrolinkTek",
+  "excerpt": "Manage OEM/ODM RFQ questions, shared answers, amendments and confidential supplier proposals so every quotation can be reviewed against the same baseline.",
+  "image": "/assets/blog/oem-odm-rfq-clarifications-common-baseline.png",
+  "imageAlt": "Three blank navy document folios in an open archive drawer beside an unbranded charcoal automotive AI Box on a dark worktop",
+  "contentPath": "/content/blog-articles/oem-odm-rfq-clarifications-common-baseline.md",
+  "readTime": "10 min read",
+  "primaryKeyword": "OEM/ODM RFQ clarifications",
+  "secondaryKeywords": [
+    "RFQ clarification log",
+    "quotation baseline",
+    "supplier question bulletin",
+    "RFQ amendment",
+    "confidential supplier proposals"
+  ],
+  "funnel": "BOFU",
+  "targetBuyer": "Private-label sourcing managers, importer procurement leads and OEM/ODM engineering owners managing competitive quotations",
+  "intro": "Resolve supplier questions through a controlled common baseline before comparing OEM/ODM offers.",
+  "relatedLinks": [
+    [
+      "Supplier Selection Matrix",
+      "https://trolink-tek.com/blog/supplier-selection-matrix-automotive-electronics/"
+    ],
+    [
+      "Engineering Change Request Approval",
+      "https://trolink-tek.com/blog/oem-odm-engineering-change-request-impact-review/"
+    ]
+  ],
+  "cta": {
+    "eyebrow": "Controlled OEM/ODM inquiry",
+    "title": "Request an offer against a clear quotation baseline",
+    "body": "Share your controlled product scope, current clarification issue and unresolved buyer inputs. Ask for a baseline offer with optional alternatives identified separately.",
+    "label": "Submit an RFQ",
+    "href": "https://trolink-tek.com/#quote"
+  },
+  "publishAt": "2026-12-20T19:08:53+08:00",
+  "updatedAt": "2026-12-20T19:08:53+08:00",
+  "faq": [
+    [
+      "Should every supplier question be sent to all bidders?",
+      "No. Review whether the answer changes shared buyer information and remove confidential supplier material before any approved distribution. Bidder-specific explanations and proprietary proposals need appropriate restricted handling."
+    ],
+    [
+      "Is a clarification the same as an RFQ amendment?",
+      "No. A clarification explains the existing requirement; an amendment changes it. If an answer changes scope, evidence or responsibility, record its actual effect and use the authorized revision process."
+    ],
+    [
+      "Can suppliers quote an alternative after a clarification?",
+      "Where your RFQ process permits alternatives, request a clearly identified baseline offer and a separate explanation of each proposed departure. Do not silently compare an alternative configuration against another supplier's compliant baseline."
+    ],
+    [
+      "Does acknowledgment prove the supplier included the change?",
+      "No. Receipt acknowledgment confirms delivery of information. Ask the supplier to reconcile the current quotation with the released issue and identify changed scope, assumptions, exclusions and any commercial impact."
+    ],
+    [
+      "What should accompany an OEM/ODM RFQ after questions are resolved?",
+      "Provide the controlled requirement package, current clarification or amendment issue, response format and unresolved dependency list. Identify buyer-owned inputs and invite explicit qualifications so the offer can be reviewed against a common baseline."
+    ]
+  ]
+},
+{
   "slug": "usb-c-iphone-wired-carplay-phone-upgrade",
   "title": "USB-C iPhone and Wired CarPlay: Qualifying a Phone Upgrade",
   "category": "Compatibility",
