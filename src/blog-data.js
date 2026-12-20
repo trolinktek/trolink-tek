@@ -1,5 +1,72 @@
 export const blogPosts=[
 {
+  "slug": "usb-c-iphone-wired-carplay-phone-upgrade",
+  "title": "USB-C iPhone and Wired CarPlay: Qualifying a Phone Upgrade",
+  "category": "Compatibility",
+  "categoryLabel": "Compatibility",
+  "date": "December 20, 2026",
+  "automationRun": "2026-12-20-14",
+  "author": "TrolinkTek Editorial Team",
+  "metaTitle": "USB-C iPhone Wired CarPlay Compatibility | TrolinkTek",
+  "excerpt": "Qualify a Lightning-to-USB-C iPhone upgrade without confusing charging, cable conversion and wired CarPlay compatibility. A practical installer evidence workflow.",
+  "image": "/assets/blog/usb-c-iphone-wired-carplay-phone-upgrade.png",
+  "imageAlt": "Two unbranded smartphones with dark screens beside separate USB cables and a compact charcoal automotive adapter on a navy service bench",
+  "contentPath": "/content/blog-articles/usb-c-iphone-wired-carplay-phone-upgrade.md",
+  "readTime": "10 min read",
+  "primaryKeyword": "USB-C iPhone wired CarPlay compatibility",
+  "secondaryKeywords": [
+    "Lightning to USB-C phone upgrade",
+    "wired CarPlay baseline",
+    "USB-C to Lightning adapter",
+    "CarPlay cable conversion",
+    "installer compatibility evidence"
+  ],
+  "funnel": "MOFU",
+  "targetBuyer": "Automotive accessory distributors, installation workshops and importer support teams handling customer phone upgrades",
+  "intro": "Qualify the phone upgrade against a preserved wired CarPlay baseline before changing the product recommendation.",
+  "relatedLinks": [
+    [
+      "USB-A vs USB-C Adapter Guide",
+      "https://trolink-tek.com/blog/usb-a-vs-usb-c-wireless-carplay-adapter/"
+    ],
+    [
+      "Dashboard USB Extension Compatibility",
+      "https://trolink-tek.com/blog/carplay-adapter-dashboard-usb-extension-cable-compatibility/"
+    ]
+  ],
+  "cta": {
+    "eyebrow": "Phone upgrade review",
+    "title": "Define the supported connection before recommending hardware",
+    "body": "Share the previous working phone, replacement iPhone, vehicle system, cable identities and observed behavior to request a configuration-specific compatibility review.",
+    "label": "Request a Compatibility Review",
+    "href": "https://trolink-tek.com/#quote"
+  },
+  "publishAt": "2026-12-20T14:06:58+08:00",
+  "updatedAt": "2026-12-20T14:06:58+08:00",
+  "faq": [
+    [
+      "Does a charging USB-C iPhone prove wired CarPlay compatibility?",
+      "No. Charging is a power observation. Confirm that the intended CarPlay interface launches and that the agreed user tasks work on the recorded phone, cable, vehicle port and head-unit configuration."
+    ],
+    [
+      "Must every Lightning cable be discarded after a phone upgrade?",
+      "No universal conclusion follows. Some retained-cable and conversion arrangements may work, but they need their own configuration-specific evidence. Compare the proposed arrangement with a suitable direct cable rather than approving it from connector fit alone."
+    ],
+    [
+      "Does a working direct cable prove the conversion adapter is defective?",
+      "No. It shows a difference between recorded connection arrangements. Preserve the component identities and observations before assigning a component-level cause or making a warranty decision."
+    ],
+    [
+      "Should a workshop immediately recommend a wireless CarPlay adapter?",
+      "First establish the intended wired baseline and the customer's requirement. Wireless products have their own prerequisites and qualification scope; an unexplained direct connection failure is not evidence that a wireless accessory will resolve it."
+    ],
+    [
+      "What should an importer send for a compatibility review?",
+      "Provide the previous and replacement phone configurations, vehicle and head-unit identity, exact port, cable and conversion parts, software context, demonstrated tasks and observed outcomes. Identify reported history separately from witnessed results and state the intended customer-facing promise."
+    ]
+  ]
+},
+{
   "slug": "carplay-classic-car-tours-organizer-route",
   "title": "CarPlay for Classic Car Tours: Preserve the Organizer's Route",
   "category": "Vehicle applications",
