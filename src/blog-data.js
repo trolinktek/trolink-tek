@@ -1,5 +1,72 @@
 export const blogPosts=[
 {
+  "slug": "carplay-classic-car-tours-organizer-route",
+  "title": "CarPlay for Classic Car Tours: Preserve the Organizer's Route",
+  "category": "Vehicle applications",
+  "categoryLabel": "Vehicle applications",
+  "date": "December 20, 2026",
+  "automationRun": "2026-12-20-09",
+  "author": "TrolinkTek Editorial Team",
+  "metaTitle": "CarPlay for Classic Car Tours: Route Planning | TrolinkTek",
+  "excerpt": "Help classic car tour buyers preserve the intended itinerary. Separate route import, recalculation, event coordination and portable screen installation.",
+  "image": "/assets/blog/carplay-classic-car-tours-organizer-route.png",
+  "imageAlt": "Wide portable automotive display with a dark screen on a padded workshop bench beside an unbranded classic car with its original wood dashboard",
+  "contentPath": "/content/blog-articles/carplay-classic-car-tours-organizer-route.md",
+  "readTime": "10 min read",
+  "primaryKeyword": "CarPlay for classic car tours",
+  "secondaryKeywords": [
+    "classic car touring route",
+    "organizer itinerary",
+    "CarPlay route import",
+    "scenic route recalculation",
+    "tour readiness worksheet"
+  ],
+  "funnel": "MOFU",
+  "targetBuyer": "Classic car club coordinators, specialist tour operators, accessory importers and restoration dealers",
+  "intro": "Preserve the intended tour route by qualifying the itinerary workflow separately from the vehicle display.",
+  "relatedLinks": [
+    [
+      "Classic Car Reversible Retrofit Guide",
+      "https://trolink-tek.com/blog/carplay-for-classic-cars-reversible-retrofit-guide/"
+    ],
+    [
+      "Portable Screen vs Aftermarket Head Unit",
+      "https://trolink-tek.com/blog/portable-carplay-screen-vs-aftermarket-head-unit/"
+    ]
+  ],
+  "cta": {
+    "eyebrow": "Tour application review",
+    "title": "Match the screen to your tour workflow",
+    "body": "Share the sample route format, intended app, phone environment and vehicle installation constraints to discuss a suitable product shortlist.",
+    "label": "Request a Product Shortlist",
+    "href": "https://trolink-tek.com/#quote"
+  },
+  "publishAt": "2026-12-20T09:03:04+08:00",
+  "updatedAt": "2026-12-20T09:03:04+08:00",
+  "faq": [
+    [
+      "Does CarPlay preserve a classic car tour's exact route?",
+      "Not by itself. The chosen navigation app, supported input and routing behavior determine what becomes guidance. Demonstrate the organizer's actual itinerary and the behavior after a deviation before approving the workflow."
+    ],
+    [
+      "Can every GPX file become turn-by-turn guidance?",
+      "Do not assume so. Confirm what the current app imports, whether the file represents a path or stopping points, and what can be used through CarPlay. Retain the original input and demonstrated result."
+    ],
+    [
+      "Does a portable screen replace the classic car's radio?",
+      "It can provide a separate display while the original receiver remains, subject to the selected product and installation. Power, mounting, audio and preservation requirements still need their own vehicle review."
+    ],
+    [
+      "Can the organizer track participants through CarPlay?",
+      "CarPlay navigation alone does not establish organizer tracking or group communication. Any location-sharing or coordination service needs a separate assessment, participant instructions and a clear explanation of its operating limits."
+    ],
+    [
+      "What should a club ask for before buying multiple screens?",
+      "Request a sample demonstration using the intended itinerary, phone and app, followed by a documented vehicle installation review. Approve the route workflow and hardware configuration separately, with unresolved items assigned to named owners."
+    ]
+  ]
+},
+{
   "slug": "carplay-retrofit-business-case-buying-committee",
   "title": "CarPlay Retrofit Business Case: What Should a Buying Committee Approve?",
   "category": "Buyer guide",
