@@ -1,5 +1,5 @@
 ---
-title: "Wireless CarPlay Adapter for Ram Trucks: Compatibility Check Guide"
+title: "Wireless CarPlay Adapter for Ram: Identify the Uconnect Host"
 metaTitle: "Wireless CarPlay Adapter for Ram Trucks | Guide"
 metaDescription: "Check Ram truck wireless CarPlay adapter compatibility by proving factory wired CarPlay, identifying the installed host and testing the exact USB data port."
 slug: "wireless-carplay-adapter-ram-truck-compatibility-guide"
@@ -173,6 +173,12 @@ For each validated configuration, retain:
 - approved wording for listings and support.
 
 Use the result to define a tested scope, not an absolute brand-wide promise. “Validated on these recorded configurations” is more defensible than “works with all Ram trucks.”
+
+## Ram-specific source check: identify Uconnect before choosing an adapter
+
+The [official Uconnect software support page](https://www.driveuconnect.com/support/software-update.html) distinguishes Uconnect 5 from selected Uconnect 4 and 4C configurations with CarPlay support. Use that information to identify the actual installed system; it does not prove that every truck with a similar screen supports the same connection or aftermarket accessory.
+
+Ask for the Uconnect system identity and the truck's applicable manual, then demonstrate the wired path through the intended media USB port. If native wireless CarPlay is already available, first establish whether there is any unmet buyer need. If the truck has a replacement receiver, follow that receiver's evidence instead of assigning factory Uconnect behavior to it. In mixed work-truck fleets, keep each host configuration separate in the fitment record and connect the decision to the [fleet product architecture comparison](/blog/carplay-vs-dedicated-fleet-navigation-delivery-vans/).
 
 ## FAQ
 

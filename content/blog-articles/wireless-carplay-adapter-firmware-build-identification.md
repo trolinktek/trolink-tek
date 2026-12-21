@@ -6,7 +6,7 @@ slug: "wireless-carplay-adapter-firmware-build-identification"
 primary_keyword: "wireless CarPlay adapter firmware build identification"
 author: "TrolinkTek Editorial Team"
 published: "2026-09-05T14:05:52+08:00"
-updated: "2026-09-05T14:05:52+08:00"
+updated: "2026-12-21T01:13:57.175Z"
 ---
 
 # Wireless CarPlay Adapter Firmware Build Identification Guide
@@ -108,6 +108,12 @@ Do not collect personal phone content or unrelated vehicle data. The purpose is 
 - Keep vehicle-host, phone, OS and remembered-pairing state in the same record.
 - Mark an unreadable or uncertain build as a limitation, not as a guessed value.
 - Store the record with sample approval, inspection or support evidence according to the project process.
+
+## Worked example: the label, installed build and release note disagree
+
+Suppose a returned unit carries the expected retail SKU, its approved information screen reports one build and the support attachment names another. Preserve all three observations. Do not overwrite the installed software to make the records agree. Ask the release owner to map the observed build to the hardware reference, then decide whether the unit can join the intended comparison group. This is a hypothetical evidence conflict, not a reported product defect.
+
+Use separate fields for observed installed identity, proposed update identity and supplier-confirmed applicability. A copied filename belongs in the proposed-update field until the installed state is actually verified. If either value is unavailable, record unknown and the evidence owner. This keeps receiving inspection useful even before the supplier closes the discrepancy. For a broader platform, the [AI Box and Android head-unit software ownership comparison](/blog/carplay-ai-box-vs-aftermarket-android-head-unit/) shows how image ownership differs from the physical device label.
 
 ## Frequently asked questions
 

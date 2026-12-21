@@ -8,7 +8,7 @@ if (!post) throw new Error(`Unknown blog slug: ${slug}`);
 
 const root = resolve(import.meta.dirname, '..');
 const markdown = await readFile(join(root, post.contentPath.replace(/^\//, '')), 'utf8');
-const article = markdown.replace(/^---[\s\S]*?---\s*/, '').replace(/^# [^\r\n]+\r?\n+/, '');
+const article = markdown.replace(/^---[\s\S]*?---\s*/, '').replace(/^# [^\r\n]+\r?\n+/, '').split(/\n## Image plan\b/)[0];
 
 const escapeHtml = value => value.replace(/[&<>"']/g, character => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[character]));
 const inline = value => escapeHtml(value)
@@ -83,6 +83,8 @@ const cta = post.cta || {
   body:'Share your target market, product requirements and next decision.',
   label:'Discuss your project', href:'https://trolink-tek.com/oem-odm/'
 };
+const updatedLabel = new Intl.DateTimeFormat('en-US', {year:'numeric',month:'long',day:'numeric',timeZone:'Asia/Shanghai'}).format(new Date(post.updatedAt || post.publishAt));
+const byline = `<p class="article-update">By ${escapeHtml(post.author)} · Published <time datetime="${post.publishAt}">${escapeHtml(post.date)}</time> · Updated <time datetime="${post.updatedAt || post.publishAt}">${updatedLabel}</time></p>`;
 
 const html = `<!doctype html>
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
@@ -95,9 +97,10 @@ const html = `<!doctype html>
 <section class="article-related"><div class="section-head"><div><p class="section-label light">Continue researching</p><h2>Related buyer insights.</h2></div><a href="/blog/">View all Blog posts &rarr;</a></div><div>${related.map(([title,url])=>`<article><span>${escapeHtml(post.category)}</span><h3>${escapeHtml(title)}</h3><a href="${url}">Read article &rarr;</a></article>`).join('')}</div></section>
 <section class="blog-cta"><div><p class="section-label light">${escapeHtml(cta.eyebrow)}</p><h2>${escapeHtml(cta.title)}</h2><p>${escapeHtml(cta.body)}</p></div><a class="btn" href="${cta.href}">${escapeHtml(cta.label)}</a></section></main>
 <footer><div class="footer-brand"><img src="/assets/trolinktek-logo.png" alt="TrolinkTek"><p>Connected-drive products engineered for your market.</p></div><div><b>Products</b><a href="/products/">Product Center</a><a href="/solutions/">Solutions</a></div><div><b>Resources</b><a href="/downloads/">Downloads</a><a href="/blog/">Blog</a></div><div><b>Partnership</b><a href="/oem-odm/">OEM/ODM</a><a href="/#quote">Contact</a></div><p class="copyright">Shenzhen TrolinkTek Technology Co., Ltd. &copy; All Rights Reserved.</p></footer>
-<script type="module" src="/src/global-nav.js?v=20260729-arabic-nav1"></script></body></html>`;
+<script type="module">import {initGlobalNav} from '/src/global-nav.js?v=20260729-arabic-nav1';initGlobalNav();document.querySelector('.menu').onclick=()=>document.querySelector('.header').classList.toggle('open');</script></body></html>`;
 
+const datedHtml = html.replace('<div class="article-longform">', '<div class="article-longform">'+byline);
 const output = join(root, 'blog', post.slug, 'index.html');
 await mkdir(dirname(output), {recursive:true});
-await writeFile(output, html, 'utf8');
+await writeFile(output, datedHtml, 'utf8');
 console.log(`Rendered static, crawlable article page: ${output}`);

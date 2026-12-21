@@ -8,7 +8,7 @@ slug: "carplay-ai-box-vs-aftermarket-android-head-unit"
 category: "Product comparison"
 author: "TrolinkTek Editorial Team"
 published: "2026-11-13T09:10:00+08:00"
-updated: "2026-12-15T08:43:03+08:00"
+updated: "2026-12-21T01:13:57.175Z"
 primary_keyword: "AI Box vs Android head unit software support"
 secondary_keywords: ["Android head unit replacement", "AI Box installation", "factory infotainment retention", "aftermarket radio sourcing", "connected-car product comparison"]
 funnel: "TOFU/MOFU"
@@ -87,6 +87,12 @@ The installer-supported offer may justify a different commercial model if its ap
 | End of support | Notice process and responsibilities for remaining stock | Avoid inventing a support lifetime from an open-ended promise |
 
 Use the worksheet for supplier comparison, then carry unresolved items into sample approval or the project agreement. Assign an owner and a next decision to each gap. Do not turn an incomplete support record into an unconditional rejection of an entire product category. The goal is to establish an offer the distributor can describe and service accurately.
+
+## A purchasing decision example: route a failure to the correct owner
+
+In a hypothetical installer program, a replacement head unit retains working navigation but loses a vehicle-specific control after a configuration change. In another vehicle, an AI Box application fails while the original factory interface still works. These observations call for different support handoffs. Record the head-unit integration baseline in the first case and the box application and host baseline in the second. Neither observation alone identifies a component fault.
+
+Before awarding either architecture, ask the supplier to demonstrate how a support ticket reaches the image owner, integration owner and distributor support team. Request one example response record with confidential customer details removed or a clearly labeled demonstration record. Evaluate whether ownership is explicit; do not demand access to another customer's private records. The [product mix planning guide](/blog/connected-car-product-mix-distributors/) places this support commitment alongside the commercial role of each category.
 
 ## FAQ
 

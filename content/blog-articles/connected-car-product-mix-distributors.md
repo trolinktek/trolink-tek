@@ -6,7 +6,7 @@ slug: "connected-car-product-mix-distributors"
 primary_keyword: "connected car product mix for distributors"
 author: "TrolinkTek Editorial Team"
 published: "2026-08-14T19:01:00+08:00"
-updated: "2026-08-14T19:01:00+08:00"
+updated: "2026-12-21T01:13:57.175Z"
 ---
 
 **Direct answer:** a connected-car distributor should build its product mix around distinct buyer problems rather than collecting similar-looking devices. Wireless CarPlay adapters serve vehicles that already have compatible factory wired CarPlay. CarPlay AI boxes target compatible factory displays where buyers want an Android-based application platform. Portable smart screens address vehicles or use cases that need an independent display. Define one role, buyer profile, compatibility boundary, price position and support workflow for every SKU; then start with a controlled assortment that produces reliable sales and return evidence before expanding.
@@ -173,6 +173,12 @@ Ask the supplier to recommend a configuration for each role and identify overlap
 - Use role-based RFQs and controlled sample approval.
 - Define reorder, revision and phase-out rules.
 - Link the final assortment to channel training and product content.
+
+## Turn the category map into a defensible assortment decision
+
+For each proposed SKU, write one sentence explaining which customer cannot be served adequately by the current assortment and why. Then name the evidence and support owner needed to serve that customer. If two entries have the same buyer, prerequisite, use case and support promise, review whether both deserve inventory rather than assuming a different housing creates a new commercial role.
+
+For example, a hypothetical distributor might retain a basic adapter for proven wired-CarPlay vehicles and evaluate a portable screen for older vehicles without that host. An AI Box candidate needs its own application and support promise; it is not simply a premium version of the basic adapter. Compare [AI Box and replacement-head-unit software responsibilities](/blog/carplay-ai-box-vs-aftermarket-android-head-unit/) before adding a replacement receiver category. Record proceed, hold or remove beside each candidate and keep unknown support costs visible.
 
 ## Frequently asked questions
 
