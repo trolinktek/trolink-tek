@@ -1,5 +1,72 @@
 export const blogPosts=[
 {
+  "slug": "first-article-vs-first-piece-inspection-automotive-electronics",
+  "title": "First Article vs First-Piece Inspection in Automotive Electronics",
+  "category": "Quality control",
+  "categoryLabel": "Quality control",
+  "date": "December 21, 2026",
+  "automationRun": "2026-12-21-14",
+  "author": "TrolinkTek Editorial Team",
+  "metaTitle": "First Article vs First-Piece Inspection | TrolinkTek",
+  "excerpt": "Compare first article review and first-piece inspection for automotive electronics: evidence scope, change triggers, approval authority and a buyer worksheet.",
+  "image": "/assets/blog/first-article-vs-first-piece-inspection-automotive-electronics.png",
+  "imageAlt": "Unbranded silver AI Box on a navy inspection pedestal beside a plain caliper and empty fitted tray, with a production lane behind a transparent partition",
+  "contentPath": "/content/blog-articles/first-article-vs-first-piece-inspection-automotive-electronics.md",
+  "readTime": "10 min read",
+  "primaryKeyword": "first article vs first-piece inspection automotive electronics",
+  "secondaryKeywords": [
+    "first article review",
+    "first-piece verification",
+    "production setup approval",
+    "inspection evidence scope",
+    "configuration acceptance"
+  ],
+  "funnel": "MOFU",
+  "targetBuyer": "Supplier quality engineers, importers and private-label product managers purchasing automotive electronics",
+  "intro": "Separate product configuration acceptance from operation start approval before relying on a supplier first-sample report.",
+  "relatedLinks": [
+    [
+      "Production Line Clearance for Electronics Changeovers",
+      "https://trolink-tek.com/blog/automotive-electronics-production-line-clearance-changeover/"
+    ],
+    [
+      "First Shipment Acceptance Guide",
+      "https://trolink-tek.com/blog/wireless-carplay-adapter-first-shipment-acceptance-checklist/"
+    ]
+  ],
+  "cta": {
+    "eyebrow": "Scope the approval evidence",
+    "title": "Connect product requirements to production evidence",
+    "body": "Share your intended product configuration, change scope and next approval gate. Request a matrix separating article review, setup verification and shipment release.",
+    "label": "Request a Test Matrix",
+    "href": "https://trolink-tek.com/#quote"
+  },
+  "publishAt": "2026-12-21T14:09:23+08:00",
+  "updatedAt": "2026-12-21T14:09:23+08:00",
+  "faq": [
+    [
+      "Is first article inspection the same as first-piece inspection?",
+      "Suppliers sometimes use the terms interchangeably. Agree written definitions: product requirement coverage for the first article review, and current setup verification for the first-piece check, with separate approval boundaries."
+    ],
+    [
+      "Does an approved first article release the shipment?",
+      "No automatic shipment release should be inferred. Shipment acceptance depends on the agreed lot evidence, release criteria and authorized approver, even when the product configuration already has article approval."
+    ],
+    [
+      "Must every repeat order have a complete new first article review?",
+      "Use the agreed trigger rules and verify baseline continuity. An unchanged repeat order may use existing product evidence with new setup and routine controls; relevant changes can require renewed evidence for the affected scope."
+    ],
+    [
+      "How many units should be inspected?",
+      "Agree quantities and selection methods against the review objective, requirement coverage, risk and applicable customer conditions. The words first article or first piece do not define a sufficient universal sample quantity."
+    ],
+    [
+      "What should a buyer request before approving production?",
+      "Request the product and production baseline, requirement coverage, current setup evidence, open conditions and named approval authority. Ask for a test matrix that separates configuration acceptance, operation start and shipment release."
+    ]
+  ]
+},
+{
   "slug": "motorcycle-carplay-display-two-bikes-transfer",
   "title": "One Motorcycle CarPlay Display for Two Bikes: What Must Transfer?",
   "category": "Buyer guide",
