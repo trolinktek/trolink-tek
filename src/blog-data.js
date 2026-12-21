@@ -1,5 +1,72 @@
 export const blogPosts=[
 {
+  "slug": "motorcycle-carplay-display-two-bikes-transfer",
+  "title": "One Motorcycle CarPlay Display for Two Bikes: What Must Transfer?",
+  "category": "Buyer guide",
+  "categoryLabel": "Buyer guide",
+  "date": "December 21, 2026",
+  "automationRun": "2026-12-21-09",
+  "author": "TrolinkTek Editorial Team",
+  "metaTitle": "One Motorcycle CarPlay Display for Two Bikes | TrolinkTek",
+  "excerpt": "Can one motorcycle CarPlay display serve two bikes? Define retained parts, approved installations and transfer steps before choosing a shared or separate setup.",
+  "image": "/assets/blog/motorcycle-carplay-display-two-bikes-transfer.png",
+  "imageAlt": "Unbranded rugged motorcycle display with inactive glass in an open carry pouch on a navy workshop counter, with two parked motorcycles behind glass",
+  "contentPath": "/content/blog-articles/motorcycle-carplay-display-two-bikes-transfer.md",
+  "readTime": "10 min read",
+  "primaryKeyword": "one motorcycle CarPlay display for two bikes",
+  "secondaryKeywords": [
+    "second-bike display kit",
+    "motorcycle display transfer",
+    "shared motorcycle screen",
+    "motorcycle display mounting",
+    "two-bike installation"
+  ],
+  "funnel": "TOFU/MOFU",
+  "targetBuyer": "Motorcycle accessory dealers, importers and product managers serving riders who own multiple motorcycles",
+  "intro": "Define what travels with a shared display and what each motorcycle must retain before choosing a two-bike package.",
+  "relatedLinks": [
+    [
+      "Motorcycle Display Fitment Guide",
+      "https://trolink-tek.com/blog/motorcycle-carplay-display-compatibility-fitment/"
+    ],
+    [
+      "Self-Install Kit vs Dealer Fitting",
+      "https://trolink-tek.com/blog/motorcycle-carplay-display-self-install-vs-dealer-fitting/"
+    ]
+  ],
+  "cta": {
+    "eyebrow": "Two-bike application review",
+    "title": "Shortlist a display for both motorcycle installations",
+    "body": "Share both motorcycle configurations, phone and helmet, accessory requirements and switching routine. Ask which product arrangements can be evaluated and what each bike must retain.",
+    "label": "Request a Product Shortlist",
+    "href": "https://trolink-tek.com/#quote"
+  },
+  "publishAt": "2026-12-21T09:07:27+08:00",
+  "updatedAt": "2026-12-21T09:07:27+08:00",
+  "faq": [
+    [
+      "Can any motorcycle CarPlay display be moved between two bikes?",
+      "No. Confirm that the supplier supports repeated removal and installation for the identified display revision, and qualify each motorcycle's complete installation. A portable description or similar connector does not establish a supported transfer system."
+    ],
+    [
+      "Is a second mounting bracket enough for the other motorcycle?",
+      "Only if the supplier's approved arrangement says so. The other bike may need its own power harness, cradle, controller or connection protection. Obtain a complete parts list rather than inferring the package from a bracket photograph."
+    ],
+    [
+      "Will the phone and helmet reconnect automatically after every transfer?",
+      "Do not promise that without evidence for the offered configuration. Demonstrate the supported switch in both directions and document any phone, display or headset selection steps. A single successful session does not establish universal automatic reconnection."
+    ],
+    [
+      "When should a dealer recommend two separate displays?",
+      "Consider two displays when both bikes are used simultaneously or need independent readiness, or when the supported transfer process is impractical for the owner. Each motorcycle still needs an approved installation, and the complete offers should be compared before purchase."
+    ],
+    [
+      "What should a two-bike product shortlist request include?",
+      "Provide both motorcycle configurations, intended phone and helmet, required controls and accessories, usage overlap, and who will install and transfer the unit. Ask the supplier to identify supported display revisions, retained components, transfer steps and any unresolved fitment limitations."
+    ]
+  ]
+},
+{
   "slug": "oem-odm-rfq-clarifications-common-baseline",
   "title": "OEM/ODM RFQ Clarifications: Give Every Supplier the Same Baseline",
   "category": "OEM / ODM",
