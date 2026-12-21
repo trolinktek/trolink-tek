@@ -1,5 +1,72 @@
 export const blogPosts=[
 {
+  "slug": "distributor-demo-units-loan-pool-vs-dealer-allocation",
+  "title": "Distributor Demo Units: Loan Pool or Permanent Dealer Allocation?",
+  "category": "Market strategy",
+  "categoryLabel": "Market strategy",
+  "date": "December 21, 2026",
+  "automationRun": "2026-12-21-19",
+  "author": "TrolinkTek Editorial Team",
+  "metaTitle": "Distributor Demo Units: Loan or Dealer Allocation? | TrolinkTek",
+  "excerpt": "Compare shared demo loan pools and dedicated dealer units for automotive electronics. Plan access, custody, preparation, costs and allocation review triggers.",
+  "image": "/assets/blog/distributor-demo-units-loan-pool-vs-dealer-allocation.png",
+  "imageAlt": "Open charcoal transit case holding an unbranded silver automotive AI Box and coiled USB lead on a navy dealer counter beside a plain key",
+  "contentPath": "/content/blog-articles/distributor-demo-units-loan-pool-vs-dealer-allocation.md",
+  "readTime": "10 min read",
+  "primaryKeyword": "distributor demo units loan pool vs dealer allocation",
+  "secondaryKeywords": [
+    "demo kit custody",
+    "dealer demo allocation",
+    "shared demonstration loan pool",
+    "demo asset readiness",
+    "demo kit return process"
+  ],
+  "funnel": "BOFU",
+  "targetBuyer": "Automotive electronics importer channel managers, private-label sales directors and distributor purchasing committees",
+  "intro": "Choose how dealers access demonstration hardware by comparing demand, custody, preparation and the complete cost of availability.",
+  "relatedLinks": [
+    [
+      "Distributor Demo Program Guide",
+      "https://trolink-tek.com/blog/wireless-carplay-adapter-demo-program-checklist/"
+    ],
+    [
+      "OEM/ODM Sample Allocation",
+      "https://trolink-tek.com/blog/oem-odm-sample-allocation-validation-demo-units/"
+    ]
+  ],
+  "cta": {
+    "eyebrow": "Plan channel demonstration assets",
+    "title": "Define a demo kit for your channel model",
+    "body": "Share your product shortlist, dealer roles, allocation plan and kit requirements. Ask for confirmed configuration options, commercial terms and preparation documentation.",
+    "label": "Submit an RFQ",
+    "href": "https://trolink-tek.com/#quote"
+  },
+  "publishAt": "2026-12-21T19:05:08+08:00",
+  "updatedAt": "2026-12-21T19:05:08+08:00",
+  "faq": [
+    [
+      "Does a dedicated dealer demo unit belong to the dealer?",
+      "Not necessarily. Dedicated describes continuing allocation at a location. Record the owner, custodian and permitted use under the actual agreement; do not infer ownership or resale rights from the length of the allocation."
+    ],
+    [
+      "When should a distributor choose a shared loan pool?",
+      "Consider a pool when qualified requests can be scheduled and transport, recovery and preparation can meet the agreed access promise. Include unavailable preparation time and overlapping requests when evaluating capacity."
+    ],
+    [
+      "Can a returned demo kit immediately go to the next dealer?",
+      "Only after the designated owner confirms the agreed readiness conditions. Check identity, contents, condition, supported configuration and prior-user information through documented procedures. Hold unresolved kits instead of treating physical return as availability."
+    ],
+    [
+      "Is a GS1 asset identifier mandatory for a demo program?",
+      "This guide does not establish such a requirement. An internal persistent asset ID may suit a small program. If standardized cross-company identification is needed, assess the relevant GS1 rules and implementation requirements before adopting GIAI."
+    ],
+    [
+      "What evidence supports changing the allocation model?",
+      "Review actual booking conflicts, unfulfilled qualified requests, preparation failures, movement costs and dedicated-kit inactivity over an agreed period. Compare that evidence with the channel access promise before approving a larger pool or another dedicated allocation."
+    ]
+  ]
+},
+{
   "slug": "first-article-vs-first-piece-inspection-automotive-electronics",
   "title": "First Article vs First-Piece Inspection in Automotive Electronics",
   "category": "Quality control",
