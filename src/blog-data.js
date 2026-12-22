@@ -1,5 +1,72 @@
 export const blogPosts=[
 {
+  "slug": "oem-odm-ui-localization-source-strings",
+  "title": "OEM/ODM UI Localization: Who Owns the Source Strings?",
+  "category": "OEM / ODM",
+  "categoryLabel": "OEM / ODM",
+  "date": "December 22, 2026",
+  "automationRun": "2026-12-22-19",
+  "author": "TrolinkTek Editorial Team",
+  "metaTitle": "OEM/ODM UI Localization: Source String Ownership | TrolinkTek",
+  "excerpt": "Define buyer and supplier responsibilities for automotive electronics UI localization: editable surfaces, source strings, language review, integration and future builds.",
+  "image": "/assets/blog/oem-odm-ui-localization-source-strings.png",
+  "imageAlt": "Unbranded silver automotive AI Box and coiled USB cable beside an inactive monitor and blank tabbed paper cards on a navy planning desk",
+  "contentPath": "/content/blog-articles/oem-odm-ui-localization-source-strings.md",
+  "readTime": "10 min read",
+  "primaryKeyword": "OEM ODM UI localization source strings",
+  "secondaryKeywords": [
+    "interface localization responsibility",
+    "buyer supplied translations",
+    "device menu customization",
+    "localization resource handover",
+    "language acceptance"
+  ],
+  "funnel": "BOFU",
+  "targetBuyer": "Private-label automotive electronics product managers, importer sourcing leads and regional language owners",
+  "intro": "Assign source meaning, translation, integration and maintenance responsibilities before buying a localized automotive device interface.",
+  "relatedLinks": [
+    [
+      "Brand Asset Handoff Guide",
+      "https://trolink-tek.com/blog/private-label-wireless-carplay-adapter-brand-asset-handoff/"
+    ],
+    [
+      "Manual Localization Guide",
+      "https://trolink-tek.com/blog/private-label-carplay-adapter-manual-localization/"
+    ]
+  ],
+  "cta": {
+    "eyebrow": "Scope device interface localization",
+    "title": "Define who maintains each interface language",
+    "body": "Share your product category, target locales, editable surfaces and reviewer availability. Request confirmation of resource deliverables, integration ownership and the future update route.",
+    "label": "Discuss an OEM/ODM Project",
+    "href": "https://trolink-tek.com/#quote"
+  },
+  "publishAt": "2026-12-22T19:06:34+08:00",
+  "updatedAt": "2026-12-22T19:06:34+08:00",
+  "faq": [
+    [
+      "Does a translated spreadsheet prove that the device supports a language?",
+      "No. It records content. Confirm the editable interface scope, resource integration, rendering and behavior in the identified device build, with separate language and integration approvals."
+    ],
+    [
+      "Can the OEM/ODM supplier translate every screen seen during CarPlay use?",
+      "Do not assume so. Separate device-owned menus from phone-projected interfaces, operating-system surfaces and third-party applications, then ask who controls each surface and what the supplier's offer includes."
+    ],
+    [
+      "Should the buyer or supplier hire the translator?",
+      "Either model can work when source meaning, context questions, language review, integration and maintenance have named owners. Compare those responsibilities and deliverables before comparing translation fees."
+    ],
+    [
+      "Are screenshots sufficient for an interface localization handover?",
+      "Screenshots provide context and review evidence, but may omit conditional messages and stable identifiers. For ongoing changes, agree a controlled source package and a repeatable integration route alongside the visual examples."
+    ],
+    [
+      "Must every firmware update repeat every language review?",
+      "Assess the actual change scope. Ask for affected resources and interface behavior, then agree the necessary language and on-device review. Do not assume unchanged text proves unchanged layout or behavior."
+    ]
+  ]
+},
+{
   "slug": "carplay-display-faults-screenshot-vs-camera-evidence",
   "title": "CarPlay Display Faults: Screenshot or Camera Evidence?",
   "category": "Technical insight",
