@@ -1,5 +1,72 @@
 export const blogPosts=[
 {
+  "slug": "carplay-ai-box-rear-seat-hdmi-screen",
+  "title": "Can a CarPlay AI Box Feed a Rear-Seat HDMI Screen?",
+  "category": "Compatibility",
+  "categoryLabel": "Compatibility",
+  "date": "December 22, 2026",
+  "automationRun": "2026-12-22-09",
+  "author": "TrolinkTek Editorial Team",
+  "metaTitle": "CarPlay AI Box to Rear-Seat HDMI Screen | TrolinkTek",
+  "excerpt": "Can a CarPlay AI Box feed a rear-seat HDMI screen? Verify output direction, mirrored or independent display modes, audio and controls before specifying a kit.",
+  "image": "/assets/blog/carplay-ai-box-rear-seat-hdmi-screen.png",
+  "imageAlt": "Unbranded silver automotive box and unattached HDMI cable on a navy rear armrest beside an inactive headrest display in a stationary vehicle studio mockup",
+  "contentPath": "/content/blog-articles/carplay-ai-box-rear-seat-hdmi-screen.md",
+  "readTime": "10 min read",
+  "primaryKeyword": "CarPlay AI Box rear-seat HDMI screen",
+  "secondaryKeywords": [
+    "AI Box HDMI output",
+    "rear-seat display compatibility",
+    "mirrored vs independent display",
+    "passenger screen controls",
+    "HDMI input vs output"
+  ],
+  "funnel": "TOFU/MOFU",
+  "targetBuyer": "Automotive accessory importers, installer networks and private-label product managers specifying rear-seat display kits",
+  "intro": "Qualify the complete box-to-rear-display system before promising a passenger entertainment mode.",
+  "relatedLinks": [
+    [
+      "AI Box Factory USB Port Compatibility",
+      "https://trolink-tek.com/blog/carplay-ai-box-factory-usb-port-compatibility/"
+    ],
+    [
+      "CarPlay vs Screen Mirroring",
+      "https://trolink-tek.com/blog/carplay-vs-phone-screen-mirroring/"
+    ]
+  ],
+  "cta": {
+    "eyebrow": "Define the complete display path",
+    "title": "Qualify your rear-seat display configuration",
+    "body": "Share the proposed box, vehicle host, rear display and passenger activities. Request confirmed interface capabilities, supported modes and an evidence plan before choosing a sample.",
+    "label": "Request a Compatibility Review",
+    "href": "https://trolink-tek.com/#quote"
+  },
+  "publishAt": "2026-12-22T09:06:02+08:00",
+  "updatedAt": "2026-12-22T09:06:02+08:00",
+  "faq": [
+    [
+      "Does every CarPlay AI Box have HDMI output?",
+      "No. The category name does not establish an external video port. Require a model-specific specification identifying HDMI output and the supported display modes before selecting a rear-seat screen."
+    ],
+    [
+      "Can HDMI input feed a rear display?",
+      "An input receives a signal. It does not establish an output function. Ask for a connection diagram showing a documented source output feeding the rear display's input."
+    ],
+    [
+      "Does a USB-C connector mean the box supports video output?",
+      "No. Connector shape alone does not establish port functions. Verify the exact port's documented capability and any approved adapter before purchasing a display connection."
+    ],
+    [
+      "Can passengers control the AI Box from a rear touchscreen?",
+      "Only if the exact system supports an appropriate control path. A displayed HDMI picture does not prove touchscreen control of the source. Confirm the supported input method and its effect on front-seat functions."
+    ],
+    [
+      "Can the front and rear screens show different content?",
+      "Only where the supplier documents and demonstrates the specified concurrent mode. Duplicate output is not proof of independent operation. Record front and rear activities, audio routing, controls and exclusions for the approved configuration."
+    ]
+  ]
+},
+{
   "slug": "distributor-demo-units-loan-pool-vs-dealer-allocation",
   "title": "Distributor Demo Units: Loan Pool or Permanent Dealer Allocation?",
   "category": "Market strategy",
