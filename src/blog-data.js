@@ -1,5 +1,72 @@
 export const blogPosts=[
 {
+  "slug": "carplay-display-faults-screenshot-vs-camera-evidence",
+  "title": "CarPlay Display Faults: Screenshot or Camera Evidence?",
+  "category": "Technical insight",
+  "categoryLabel": "Technical insight",
+  "date": "December 22, 2026",
+  "automationRun": "2026-12-22-14",
+  "author": "TrolinkTek Editorial Team",
+  "metaTitle": "CarPlay Display Fault Evidence: Screenshot vs Camera | TrolinkTek",
+  "excerpt": "Compare screenshots and camera recordings of CarPlay display faults. Define capture boundaries, align events and route supplier investigations without premature diagnosis.",
+  "image": "/assets/blog/carplay-display-faults-screenshot-vs-camera-evidence.png",
+  "imageAlt": "Unbranded rugged portable automotive display with inactive glass on a navy desk, with a small camera on a tabletop tripod aimed at the screen",
+  "contentPath": "/content/blog-articles/carplay-display-faults-screenshot-vs-camera-evidence.md",
+  "readTime": "10 min read",
+  "primaryKeyword": "CarPlay display fault screenshot vs camera evidence",
+  "secondaryKeywords": [
+    "display capture boundary",
+    "external screen recording",
+    "portable screen visual fault",
+    "paired diagnostic evidence",
+    "display artifact investigation"
+  ],
+  "funnel": "MOFU",
+  "targetBuyer": "Importer after-sales engineers and private-label quality teams reviewing automotive display fault evidence",
+  "intro": "Define what each capture observes before assigning a display fault to hardware or software.",
+  "relatedLinks": [
+    [
+      "Black-Screen and Freeze Diagnostics",
+      "https://trolink-tek.com/blog/wireless-carplay-adapter-black-screen-freeze-diagnostics/"
+    ],
+    [
+      "Diagnostic Timestamp Alignment",
+      "https://trolink-tek.com/blog/diagnostic-log-timestamp-alignment-carplay-ai-box/"
+    ]
+  ],
+  "cta": {
+    "eyebrow": "Improve supplier diagnostic evidence",
+    "title": "Define the evidence your display investigation needs",
+    "body": "Share the product configuration, affected mode, observed symptom and available capture methods. Request a bounded evidence plan with clear capture scope and escalation ownership.",
+    "label": "Request a Test Matrix",
+    "href": "https://trolink-tek.com/#quote"
+  },
+  "publishAt": "2026-12-22T14:10:20+08:00",
+  "updatedAt": "2026-12-22T14:10:20+08:00",
+  "faq": [
+    [
+      "Does a clean screenshot prove the display panel is faulty?",
+      "No. It shows only that the reported feature was absent from that capture. Confirm its boundary, event timing and external observation before assigning a failed component."
+    ],
+    [
+      "Can a phone screenshot represent the final CarPlay screen?",
+      "Do not assume it does. Identify the producing device, interface and supported capture scope. A phone capture does not by itself document the physical panel or every downstream display stage."
+    ],
+    [
+      "What if the product has no screenshot function?",
+      "Record that limitation and request the supplier-approved evidence method. Use contextual external recording and direct observations without installing unapproved software or inventing an internal result."
+    ],
+    [
+      "Are bands in a camera video proof of visible flicker?",
+      "No. Compare the recording with direct observation and a controlled alternative capture. Quantitative flicker or display acceptance requires an agreed measurement method and suitable equipment."
+    ],
+    [
+      "Should support clear data or update firmware before recording?",
+      "Preserve the original configuration and symptom first where safe and supported. Make changes through the agreed procedure, label each condition and retain the original evidence for comparison."
+    ]
+  ]
+},
+{
   "slug": "carplay-ai-box-rear-seat-hdmi-screen",
   "title": "Can a CarPlay AI Box Feed a Rear-Seat HDMI Screen?",
   "category": "Compatibility",
