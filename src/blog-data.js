@@ -1,5 +1,72 @@
 export const blogPosts=[
 {
+  "slug": "portable-carplay-screen-vs-phone-mount",
+  "title": "Portable CarPlay Screen vs Phone Mount: When Is a Second Display Worth It?",
+  "category": "Product comparison",
+  "categoryLabel": "Product comparison",
+  "date": "December 23, 2026",
+  "automationRun": "2026-12-23-09",
+  "author": "TrolinkTek Editorial Team",
+  "metaTitle": "Portable CarPlay Screen vs Phone Mount | TrolinkTek",
+  "excerpt": "Compare a portable CarPlay screen and phone mount by supported tasks, cabin placement, audio and daily setup. Decide when a second display adds useful value.",
+  "image": "/assets/blog/portable-carplay-screen-vs-phone-mount.png",
+  "imageAlt": "Inactive landscape portable automotive display on an older car dashboard beside an inactive portrait smartphone in a vent cradle, under navy studio lighting",
+  "contentPath": "/content/blog-articles/portable-carplay-screen-vs-phone-mount.md",
+  "readTime": "10 min read",
+  "primaryKeyword": "portable CarPlay screen vs phone mount",
+  "secondaryKeywords": [
+    "second dashboard display",
+    "phone holder vs CarPlay screen",
+    "supported CarPlay apps",
+    "older car display upgrade",
+    "daily phone connection"
+  ],
+  "funnel": "TOFU/MOFU",
+  "targetBuyer": "Automotive accessory distributors, retail buyers and installer networks choosing an upgrade for older passenger cars",
+  "intro": "Choose a second display only when its supported interface improves a defined cabin task beyond an adequately mounted phone.",
+  "relatedLinks": [
+    [
+      "Portable Screen Audio Routing",
+      "https://trolink-tek.com/blog/portable-carplay-screen-audio-routing-guide/"
+    ],
+    [
+      "Screen Size and Viewing Position",
+      "https://trolink-tek.com/blog/portable-carplay-screen-size-viewing-position/"
+    ]
+  ],
+  "cta": {
+    "eyebrow": "Choose the useful upgrade",
+    "title": "Match the screen to the customer task",
+    "body": "Share the target car, phone, required navigation or call task, existing audio inputs and intended placement. Ask for a shortlist with a documented connection and audio path.",
+    "label": "Request a Product Shortlist",
+    "href": "https://trolink-tek.com/#quote"
+  },
+  "publishAt": "2026-12-23T09:03:54+08:00",
+  "updatedAt": "2026-12-23T09:03:54+08:00",
+  "faq": [
+    [
+      "Does a phone mount add CarPlay?",
+      "No. A phone mount holds the phone. It does not create a CarPlay receiver. Any charging, vehicle audio connection or supported receiver function must be established separately."
+    ],
+    [
+      "Will a portable CarPlay screen show every iPhone app?",
+      "No. Confirm the task in the application's supported CarPlay interface. An app being available on the phone does not establish the same interface or functionality on a receiver."
+    ],
+    [
+      "Does a larger receiver always make navigation easier to read?",
+      "No. Compare the actual interface from the intended seating position. Screen size, layout, viewing distance, placement and reflections all need review on the proposed installation."
+    ],
+    [
+      "Can I keep the phone out of sight after adding a screen?",
+      "Only within a placement arrangement suitable for the selected phone, connection, charging method and product instructions. Do not assume the receiver removes phone preparation or storage requirements. Confirm the complete supported setup while parked."
+    ],
+    [
+      "What should a distributor request before stocking a screen upgrade?",
+      "Request a documented sample configuration, supported task demonstration, installation scope, audio route, daily connection procedure and clear package contents. Use those boundaries to decide which customers benefit from a receiver and which are adequately served by their existing phone arrangement."
+    ]
+  ]
+},
+{
   "slug": "oem-odm-ui-localization-source-strings",
   "title": "OEM/ODM UI Localization: Who Owns the Source Strings?",
   "category": "OEM / ODM",
