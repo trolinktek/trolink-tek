@@ -1,5 +1,72 @@
 export const blogPosts=[
 {
+  "slug": "oem-odm-feasibility-study-deliverables",
+  "title": "OEM/ODM Feasibility Study: What Should Buyers Receive Before Development?",
+  "category": "OEM / ODM",
+  "categoryLabel": "OEM / ODM",
+  "date": "December 23, 2026",
+  "automationRun": "2026-12-23-19",
+  "author": "TrolinkTek Editorial Team",
+  "metaTitle": "OEM/ODM Feasibility Study Deliverables | TrolinkTek",
+  "excerpt": "Define the evidence, alternatives and unresolved risks an OEM/ODM feasibility study should deliver before buyers commit to automotive electronics development.",
+  "image": "/assets/blog/oem-odm-feasibility-study-deliverables.png",
+  "imageAlt": "Unbranded silver automotive AI Box beside white foam concept models, small connector mockups and a translucent plan sheet on a navy engineering bench",
+  "contentPath": "/content/blog-articles/oem-odm-feasibility-study-deliverables.md",
+  "readTime": "11 min read",
+  "primaryKeyword": "OEM ODM feasibility study deliverables",
+  "secondaryKeywords": [
+    "automotive electronics feasibility study",
+    "OEM development decision",
+    "proof of concept limits",
+    "supplier feasibility report",
+    "development uncertainty ledger"
+  ],
+  "funnel": "BOFU",
+  "targetBuyer": "Private-label automotive electronics product managers, importer sourcing leads and purchasing committees deciding whether to fund development",
+  "intro": "Buy a bounded investigation that exposes evidence and unknowns before authorizing the next development commitment.",
+  "relatedLinks": [
+    [
+      "OEM/ODM Stage-Gate Decisions",
+      "https://trolink-tek.com/blog/oem-odm-automotive-electronics-project-stage-gates/"
+    ],
+    [
+      "NRE Upfront vs Unit-Price Recovery",
+      "https://trolink-tek.com/blog/oem-odm-nre-upfront-vs-unit-price-amortization/"
+    ]
+  ],
+  "cta": {
+    "eyebrow": "Define the next commitment",
+    "title": "Turn an open concept into an assessable project brief",
+    "body": "Share the customer task, proposed platform, constraints and unresolved question. Discuss a configuration-specific investigation and the evidence needed for a development decision.",
+    "label": "Discuss an OEM/ODM Project",
+    "href": "https://trolink-tek.com/#quote"
+  },
+  "publishAt": "2026-12-23T19:11:12+08:00",
+  "updatedAt": "2026-12-23T19:11:12+08:00",
+  "faq": [
+    [
+      "What should an OEM/ODM feasibility study deliver?",
+      "It should deliver a defined decision question, alternatives, identifiable evidence, unresolved assumptions, limitations and a recommendation for the next bounded commitment. Agree the exact package and acceptance boundary before authorizing work."
+    ],
+    [
+      "Does a successful proof of concept mean the product is ready for production?",
+      "No. A proof of concept addresses a particular question under identified conditions. Production design, intended-use validation, process readiness and shipment acceptance require their own agreed evidence."
+    ],
+    [
+      "Can a negative conclusion still be an acceptable study result?",
+      "Yes, if the agreed acceptance concerns a complete and credible investigation. Define that basis in advance so an unsupported concept can be stopped without pressuring the report toward a favorable answer."
+    ],
+    [
+      "Should every private-label order start with a paid study?",
+      "No. An existing configuration with clear requirements may need only normal quotation and sample review. Discuss a separate investigation when an unresolved question could materially change the product route or development commitment."
+    ],
+    [
+      "What should buyers send before requesting feasibility work?",
+      "Send the customer task, proposed product or platform, requested changes, operating context, available documents and the decision the findings must support. Identify missing information and who controls it."
+    ]
+  ]
+},
+{
   "slug": "carplay-ai-box-ram-usage-free-cache-pss",
   "title": "CarPlay AI Box RAM Usage: Free Memory, Cache and PSS",
   "category": "Technical insight",
