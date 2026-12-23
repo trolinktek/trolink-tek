@@ -1,5 +1,72 @@
 export const blogPosts=[
 {
+  "slug": "carplay-ai-box-ram-usage-free-cache-pss",
+  "title": "CarPlay AI Box RAM Usage: Free Memory, Cache and PSS",
+  "category": "Technical insight",
+  "categoryLabel": "Technical insight",
+  "date": "December 23, 2026",
+  "automationRun": "2026-12-23-14",
+  "author": "TrolinkTek Editorial Team",
+  "metaTitle": "CarPlay AI Box RAM Usage: Free, Cache and PSS | TrolinkTek",
+  "excerpt": "Understand AI Box free RAM, cache and PSS. Compare defined memory readings with a repeatable workload before diagnosing a fault or choosing a higher RAM tier.",
+  "image": "/assets/blog/carplay-ai-box-ram-usage-free-cache-pss.png",
+  "imageAlt": "Unbranded rounded silver automotive AI Box and curved USB cable in front of overlapping smoked-glass panels with cyan reflections on a navy surface",
+  "contentPath": "/content/blog-articles/carplay-ai-box-ram-usage-free-cache-pss.md",
+  "readTime": "10 min read",
+  "primaryKeyword": "CarPlay AI Box RAM usage",
+  "secondaryKeywords": [
+    "AI Box free RAM",
+    "Android cached memory",
+    "proportional set size",
+    "memory pressure evidence",
+    "AI Box workload acceptance"
+  ],
+  "funnel": "MOFU",
+  "targetBuyer": "Automotive electronics importer engineering leads, distributor support teams and private-label product managers evaluating AI Box workload evidence",
+  "intro": "Interpret defined memory metrics beside a repeatable task outcome before assigning a fault or buying a higher RAM tier.",
+  "relatedLinks": [
+    [
+      "AI Box RAM and Storage Specifications",
+      "https://trolink-tek.com/blog/carplay-ai-box-ram-storage-specification-guide/"
+    ],
+    [
+      "Background App Task Continuity",
+      "https://trolink-tek.com/blog/carplay-ai-box-background-app-task-continuity/"
+    ]
+  ],
+  "cta": {
+    "eyebrow": "Define the evidence",
+    "title": "Match memory observations to the workload",
+    "body": "Share the intended application bundle, host, task sequence and reported symptom. Request defined measurements and configuration-specific acceptance evidence.",
+    "label": "Request a Test Matrix",
+    "href": "https://trolink-tek.com/#quote"
+  },
+  "publishAt": "2026-12-23T14:09:14+08:00",
+  "updatedAt": "2026-12-23T14:09:14+08:00",
+  "faq": [
+    [
+      "Does low free RAM mean a CarPlay AI Box is faulty?",
+      "No. Interpret the defined field alongside the workload, visible behavior and any supplier-supported pressure evidence. A single occupancy capture cannot establish a fault or its cause."
+    ],
+    [
+      "Is PSS the same as the RAM capacity on a quotation?",
+      "No. PSS attributes a measured process footprint with proportional sharing. Quoted RAM capacity describes the offered hardware configuration, which needs its own sample and document evidence."
+    ],
+    [
+      "Does zRAM add physical memory to the product?",
+      "No. zRAM uses compression within RAM. Ask the supplier to state physical capacity separately and explain any software memory-extension terminology used in the listing."
+    ],
+    [
+      "Should support clear every cache before collecting evidence?",
+      "Preserve the original complaint state first. Use any supplier-requested cleanup as a documented comparison, because changing stored or runtime state can alter the conditions being investigated."
+    ],
+    [
+      "What should a buyer request instead of a memory percentage?",
+      "Request a named sample and build, defined metrics, a repeatable application sequence, corresponding task outcomes and the supplier's supported explanation with unresolved limitations recorded."
+    ]
+  ]
+},
+{
   "slug": "portable-carplay-screen-vs-phone-mount",
   "title": "Portable CarPlay Screen vs Phone Mount: When Is a Second Display Worth It?",
   "category": "Product comparison",
