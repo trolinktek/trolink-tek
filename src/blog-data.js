@@ -1,5 +1,72 @@
 export const blogPosts=[
 {
+  "slug": "supplier-audit-nonconformity-requirements-evidence",
+  "title": "Supplier Audit Nonconformity: How to Connect Requirements and Evidence",
+  "category": "Quality control",
+  "categoryLabel": "Quality control",
+  "date": "December 24, 2026",
+  "automationRun": "2026-12-24-14",
+  "author": "TrolinkTek Editorial Team",
+  "metaTitle": "Supplier Audit Nonconformity: Evidence | TrolinkTek",
+  "excerpt": "Write automotive electronics supplier audit nonconformities with applicable requirements, verifiable evidence and a clear gap statement. Includes a record template.",
+  "image": "/assets/blog/supplier-audit-nonconformity-requirements-evidence.png",
+  "imageAlt": "Unbranded silver automotive AI Box beside a blank audit binder and magnifying glass in a navy quality-review room overlooking a workstation",
+  "contentPath": "/content/blog-articles/supplier-audit-nonconformity-requirements-evidence.md",
+  "readTime": "10 min read",
+  "primaryKeyword": "supplier audit nonconformity",
+  "secondaryKeywords": [
+    "audit finding evidence",
+    "nonconformity statement",
+    "supplier audit criteria",
+    "automotive electronics quality audit",
+    "nonconformity record template"
+  ],
+  "funnel": "MOFU",
+  "targetBuyer": "Importer supplier-quality teams and private-label product managers reviewing automotive electronics suppliers",
+  "intro": "Connect the applicable rule, verifiable observation and supported system gap before requesting a corrective response.",
+  "relatedLinks": [
+    [
+      "Supplier Quality-System Evidence Review",
+      "https://trolink-tek.com/blog/automotive-electronics-supplier-quality-system-evidence-review/"
+    ],
+    [
+      "Layered Process Audit Guide",
+      "https://trolink-tek.com/blog/layered-process-audits-automotive-electronics/"
+    ]
+  ],
+  "cta": {
+    "eyebrow": "Prepare a focused supplier review",
+    "title": "Define the evidence needed for your sourcing decision",
+    "body": "Share the product family, process questions, proposed audit scope and customer-specific criteria. Discuss the factory profile and the information needed for a bounded review.",
+    "label": "Request a Factory Profile",
+    "href": "https://trolink-tek.com/#quote"
+  },
+  "publishAt": "2026-12-24T14:04:22+08:00",
+  "updatedAt": "2026-12-24T14:04:22+08:00",
+  "faq": [
+    [
+      "Is every missing document an audit nonconformity?",
+      "No. Establish whether an applicable requirement calls for that document or retained record and whether other valid evidence meets the requirement. Confirmed absence of a required record differs from an unresolved retrieval request."
+    ],
+    [
+      "Can a buyer raise a finding against its preferred method?",
+      "Only when that method is an applicable agreed requirement. If another controlled approach fulfills the requirement, personal preference alone does not establish a nonconformity. Discuss proposed improvements separately."
+    ],
+    [
+      "Should the finding include the root cause?",
+      "The initial finding should state the supported gap and evidence. Root cause requires investigation. Link a subsequently verified cause to the response record instead of presenting an assumption as an observed fact."
+    ],
+    [
+      "Does one nonconformity prove that an entire shipment is defective?",
+      "No. A process or record gap may require a broader product-risk review, but shipment conformity needs its own evidence and authorized disposition. Preserve the audit sample and investigate the potentially affected scope separately."
+    ],
+    [
+      "What should a supplier and buyer do when they disagree?",
+      "Separate factual accuracy, requirement applicability and classification. Review each against the evidence, record unresolved points and use the agreed escalation route. Keep justified stock-protection decisions active while the finding is resolved."
+    ]
+  ]
+},
+{
   "slug": "motorcycle-carplay-track-days-navigation-vs-lap-timing",
   "title": "Motorcycle CarPlay for Track Days: Navigation Display or Lap Timer?",
   "category": "Vehicle applications",
