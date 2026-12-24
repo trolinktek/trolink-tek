@@ -1,5 +1,72 @@
 export const blogPosts=[
 {
+  "slug": "oem-odm-cable-harness-handover",
+  "title": "OEM/ODM Cable Harness Handover: Beyond the Connector Photo",
+  "category": "OEM / ODM",
+  "categoryLabel": "OEM / ODM",
+  "date": "December 24, 2026",
+  "automationRun": "2026-12-24-19",
+  "author": "TrolinkTek Editorial Team",
+  "metaTitle": "OEM/ODM Cable Harness Handover Guide | TrolinkTek",
+  "excerpt": "Define an OEM/ODM accessory cable harness for quotation and acceptance: interfaces, connection schedules, length datums, revisions and a buyer handover worksheet.",
+  "image": "/assets/blog/oem-odm-cable-harness-handover.png",
+  "imageAlt": "Disconnected black accessory cable ends on a navy engineering bench with an inactive wide smart car display and a blank rolled technical sheet behind them",
+  "contentPath": "/content/blog-articles/oem-odm-cable-harness-handover.md",
+  "readTime": "10 min read",
+  "primaryKeyword": "OEM ODM cable harness handover",
+  "secondaryKeywords": [
+    "accessory cable assembly specification",
+    "connector interface definition",
+    "harness connection schedule",
+    "cable length datum",
+    "harness revision control"
+  ],
+  "funnel": "BOFU",
+  "targetBuyer": "Private-label automotive electronics sourcing leads, importer product managers and receiving engineers defining accessory cable deliverables",
+  "intro": "Give quoting, manufacturing and receiving teams one controlled accessory definition before approving the next commitment.",
+  "relatedLinks": [
+    [
+      "OEM/ODM CAD Handover",
+      "https://trolink-tek.com/blog/oem-odm-cad-handover-step-vs-native-files/"
+    ],
+    [
+      "Smart Car Screen Kit Architecture",
+      "https://trolink-tek.com/blog/private-label-smart-car-screen-kit-architecture/"
+    ]
+  ],
+  "cta": {
+    "eyebrow": "Define the accessory boundary",
+    "title": "Prepare a clear cable assembly project brief",
+    "body": "Share the parent product, intended accessory purpose, available drawing revisions, proposed quantity and open interface decisions. Discuss feasibility and the evidence needed before a production commitment.",
+    "label": "Discuss an OEM/ODM Project",
+    "href": "https://trolink-tek.com/#quote"
+  },
+  "publishAt": "2026-12-24T19:07:12+08:00",
+  "updatedAt": "2026-12-24T19:07:12+08:00",
+  "faq": [
+    [
+      "Is a connector photograph enough to request a firm production quote?",
+      "It can start a discussion, but a comparable production quote needs an agreed assembly boundary and sufficient controlled requirements. If details remain open, identify the quotation as assumption-based and separate development work from released production supply."
+    ],
+    [
+      "Does using the same connector mean the cable is interchangeable?",
+      "No. Confirm the exact interface, approved contact mapping, construction, physical requirements and parent-product configuration. Similar appearance or mechanical fit alone does not establish electrical or functional interchangeability."
+    ],
+    [
+      "Should the buyer always own the harness design?",
+      "Ownership and access depend on the agreed project arrangement. The buyer still needs sufficient controlled information for the intended purchasing, integration and service tasks, together with a named authority for unresolved design decisions."
+    ],
+    [
+      "Does a continuity check prove that the complete product will work?",
+      "No. An assembly-level check addresses its defined acceptance scope. Product functions, interface performance and installation suitability require the separate evidence selected by the responsible engineering team for the actual configuration."
+    ],
+    [
+      "Can an approved sample replace the released documentation?",
+      "A sample supports recognition and evaluation of an identified configuration. Use it alongside the controlled definition and acceptance record. It should not leave hidden construction, connection requirements or later revision decisions to visual guesswork."
+    ]
+  ]
+},
+{
   "slug": "supplier-audit-nonconformity-requirements-evidence",
   "title": "Supplier Audit Nonconformity: How to Connect Requirements and Evidence",
   "category": "Quality control",
