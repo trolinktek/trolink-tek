@@ -1,5 +1,72 @@
 export const blogPosts=[
 {
+  "slug": "motorcycle-carplay-track-days-navigation-vs-lap-timing",
+  "title": "Motorcycle CarPlay for Track Days: Navigation Display or Lap Timer?",
+  "category": "Vehicle applications",
+  "categoryLabel": "Vehicle applications",
+  "date": "December 24, 2026",
+  "automationRun": "2026-12-24-09",
+  "author": "TrolinkTek Editorial Team",
+  "metaTitle": "Motorcycle CarPlay for Track Days | TrolinkTek",
+  "excerpt": "Separate motorcycle CarPlay road navigation from lap timing and session data. A dealer guide to track-day buyer needs, evidence and package boundaries.",
+  "image": "/assets/blog/motorcycle-carplay-track-days-navigation-vs-lap-timing.png",
+  "imageAlt": "Inactive motorcycle navigation screen beside the original instruments on a parked motorcycle in an empty navy-lit circuit paddock garage",
+  "contentPath": "/content/blog-articles/motorcycle-carplay-track-days-navigation-vs-lap-timing.md",
+  "readTime": "10 min read",
+  "primaryKeyword": "motorcycle CarPlay for track days",
+  "secondaryKeywords": [
+    "motorcycle navigation vs lap timer",
+    "track day display selection",
+    "motorcycle session data",
+    "CarPlay motorsport app support",
+    "track day accessory scope"
+  ],
+  "funnel": "TOFU/MOFU",
+  "targetBuyer": "Motorcycle accessory dealers, importers and distributor product managers serving road riders and track-day customers",
+  "intro": "Specify the journey, event installation and session-data job separately before choosing a motorcycle display.",
+  "relatedLinks": [
+    [
+      "Motorcycle Display Fitment Guide",
+      "https://trolink-tek.com/blog/motorcycle-carplay-display-compatibility-fitment/"
+    ],
+    [
+      "Motorcycle Display vs Dedicated Navigator",
+      "https://trolink-tek.com/blog/motorcycle-carplay-display-vs-dedicated-gps-navigator/"
+    ]
+  ],
+  "cta": {
+    "eyebrow": "Match the screen to the rider journey",
+    "title": "Choose a display for a defined job",
+    "body": "Share the journey vehicle, proposed installation, phone and app, organizer dependency and any separate recording requirement. Request a shortlist with clear supported functions and open questions.",
+    "label": "Request a Product Shortlist",
+    "href": "https://trolink-tek.com/#quote"
+  },
+  "publishAt": "2026-12-24T09:03:24+08:00",
+  "updatedAt": "2026-12-24T09:03:24+08:00",
+  "faq": [
+    [
+      "Does a motorcycle CarPlay screen automatically provide lap timing?",
+      "No. CarPlay presentation does not establish a lap-timing function. Identify the app or timing system, its observation source and the exact interface supported by the proposed configuration before making that claim."
+    ],
+    [
+      "Can every iPhone motorsport app appear on the display?",
+      "Do not assume so. Confirm current CarPlay support with the app provider and demonstrate the required operation on the proposed phone and receiver. A function available on the handset may have a different presentation scope."
+    ],
+    [
+      "Does road fitment mean the screen is approved for a track day?",
+      "No. Confirm the organizer's applicable equipment conditions for the actual event and proposed installation. Preserve that response with its scope rather than turning it into a general product approval."
+    ],
+    [
+      "What should a buyer request for post-session coaching?",
+      "Specify the required session information and review workflow. Ask the timing-system provider for a representative retrievable file, source identification, incomplete-record handling and the software needed to review it."
+    ],
+    [
+      "Is a motorcycle display useful when the bike travels in a trailer?",
+      "Only if it meets a defined additional job. Navigation may belong in the tow vehicle, while session timing may require a separate system. Request a product shortlist after identifying which task the motorcycle screen would perform."
+    ]
+  ]
+},
+{
   "slug": "oem-odm-feasibility-study-deliverables",
   "title": "OEM/ODM Feasibility Study: What Should Buyers Receive Before Development?",
   "category": "OEM / ODM",
