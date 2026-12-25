@@ -1,5 +1,72 @@
 export const blogPosts=[
 {
+  "slug": "carplay-ai-box-google-play-certification",
+  "title": "CarPlay AI Box Google Play Certification: What Should Buyers Verify?",
+  "category": "Buyer guide",
+  "categoryLabel": "Buyer guide",
+  "date": "December 25, 2026",
+  "automationRun": "2026-12-25-09",
+  "author": "TrolinkTek Editorial Team",
+  "metaTitle": "CarPlay AI Box Google Play Certification | TrolinkTek",
+  "excerpt": "Verify CarPlay AI Box Google Play device certification, sample identity and required app access before shortlisting. Includes a buyer evidence worksheet.",
+  "image": "/assets/blog/carplay-ai-box-google-play-certification.png",
+  "imageAlt": "Unbranded rounded silver AI Box and disconnected USB cable on a navy circular pedestal, with an inactive display and unmarked cases behind them",
+  "contentPath": "/content/blog-articles/carplay-ai-box-google-play-certification.md",
+  "readTime": "10 min read",
+  "primaryKeyword": "CarPlay AI Box Google Play certification",
+  "secondaryKeywords": [
+    "Play Protect device certification",
+    "AI Box app availability",
+    "Google Play supported devices",
+    "AI Box software identity",
+    "application acceptance evidence"
+  ],
+  "funnel": "TOFU/MOFU",
+  "targetBuyer": "Automotive electronics importers and private-label product managers defining a store-based application offer for CarPlay AI Boxes",
+  "intro": "Separate device certification, software identity and required application acceptance before approving an AI Box shortlist.",
+  "relatedLinks": [
+    [
+      "Android Version vs Security Patch Level",
+      "https://trolink-tek.com/blog/carplay-ai-box-android-version-vs-security-patch-level/"
+    ],
+    [
+      "DRM vs Codec Support",
+      "https://trolink-tek.com/blog/carplay-ai-box-drm-vs-codec-streaming-support/"
+    ]
+  ],
+  "cta": {
+    "eyebrow": "Define the software offer",
+    "title": "Shortlist an AI Box around your required applications",
+    "body": "Share the intended vehicle host, destination, required applications and customer installation workflow. Ask for current model-specific evidence and a clear statement of unresolved limitations before moving to samples.",
+    "label": "Request a Product Shortlist",
+    "href": "https://trolink-tek.com/#quote"
+  },
+  "publishAt": "2026-12-25T09:02:54+08:00",
+  "updatedAt": "2026-12-25T09:02:54+08:00",
+  "faq": [
+    [
+      "Does a Google Play Store icon prove that an AI Box is certified?",
+      "No. Request the exact sample's device certification entry together with its model and build identity. A visible icon or preloaded application does not establish that status or its connection to the offered production configuration."
+    ],
+    [
+      "Is a Play Protect app scan the same as device certification?",
+      "No. Google distinguishes the app-protection feature from device certification. Record which status was reviewed and avoid using an app scan result as evidence for a separate certification requirement."
+    ],
+    [
+      "Will a certified box run every application my buyers request?",
+      "No. Evaluate each required application and task in the intended device, account and destination conditions. Store availability, installation and usable operation are separate observations, and compatibility can change."
+    ],
+    [
+      "What should a buyer do if the certification status is unclear?",
+      "Keep the requirement open and request an official supplier explanation tied to the identified model and build. If certification is essential, withhold that approval until evidence resolves the question. Do not substitute an undocumented workaround."
+    ],
+    [
+      "Does this guide confirm certification for a TrolinkTek product?",
+      "No. It defines a buyer evidence process and makes no certification claim for any SKU. Request current model-specific information, the proposed configuration and application requirements before making a sourcing decision."
+    ]
+  ]
+},
+{
   "slug": "oem-odm-cable-harness-handover",
   "title": "OEM/ODM Cable Harness Handover: Beyond the Connector Photo",
   "category": "OEM / ODM",
