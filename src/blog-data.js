@@ -1,5 +1,72 @@
 export const blogPosts=[
 {
+  "slug": "carplay-display-refresh-rate-vs-frame-rate",
+  "title": "CarPlay Display Refresh Rate vs Frame Rate: Read the Full Video Path",
+  "category": "Technical insight",
+  "categoryLabel": "Technical insight",
+  "date": "December 25, 2026",
+  "automationRun": "2026-12-25-14",
+  "author": "TrolinkTek Editorial Team",
+  "metaTitle": "CarPlay Refresh Rate vs Frame Rate | TrolinkTek",
+  "excerpt": "Separate CarPlay display refresh rate, content FPS, frame pacing and input latency. Use a supplier evidence worksheet to compare the complete video path.",
+  "image": "/assets/blog/carplay-display-refresh-rate-vs-frame-rate.png",
+  "imageAlt": "Unbranded rugged portable display with inactive glass on a navy stand, with separate dark panels receding diagonally behind it",
+  "contentPath": "/content/blog-articles/carplay-display-refresh-rate-vs-frame-rate.md",
+  "readTime": "11 min read",
+  "primaryKeyword": "CarPlay display refresh rate vs frame rate",
+  "secondaryKeywords": [
+    "portable screen refresh rate",
+    "content frames per second",
+    "frame pacing evidence",
+    "display timing boundary",
+    "input-to-display latency"
+  ],
+  "funnel": "MOFU",
+  "targetBuyer": "Automotive electronics importer engineering leads and private-label product managers reviewing portable display experience claims",
+  "intro": "Identify the measured video boundary before comparing refresh specifications, content frame delivery and interaction response.",
+  "relatedLinks": [
+    [
+      "Touch Offset and Display Mapping",
+      "https://trolink-tek.com/blog/portable-carplay-screen-touch-offset-mapping/"
+    ],
+    [
+      "Screenshot vs Camera Evidence",
+      "https://trolink-tek.com/blog/carplay-display-faults-screenshot-vs-camera-evidence/"
+    ]
+  ],
+  "cta": {
+    "eyebrow": "Define the display evidence",
+    "title": "Compare the intended display task on an identified sample",
+    "body": "Share the intended source device, connection path, display task and experience requirement. Request a test matrix with named measurement boundaries and agreed acceptance criteria for the proposed configuration.",
+    "label": "Request a Test Matrix",
+    "href": "https://trolink-tek.com/#quote"
+  },
+  "publishAt": "2026-12-25T14:11:41+08:00",
+  "updatedAt": "2026-12-25T14:11:41+08:00",
+  "faq": [
+    [
+      "Does a 60 Hz specification prove 60 distinct content frames per second?",
+      "No. A display can refresh while showing a previously supplied image again. Identify the source and output boundaries before interpreting either number; the numerical example is explanatory, not a product specification."
+    ],
+    [
+      "Is frame rate the same as touch response speed?",
+      "No. Frame rate describes a named stream or rendering boundary. Touch response is an input-to-response interval across a defined path, which requires its own observation method."
+    ],
+    [
+      "Can an internal screen recording prove final display performance?",
+      "It can show content at its capture boundary, but it does not automatically establish what the physical receiver presented. Pair the evidence with the relevant external observation and document capture limits."
+    ],
+    [
+      "Should buyers compare only the average FPS?",
+      "No. Ask for the metric definition and timing behavior across the agreed task. Averages can conceal interruptions, and counters from different stages may not be comparable."
+    ],
+    [
+      "What should a supplier submit before a display claim is approved?",
+      "Request configuration identity, the claimed boundary and operating mode, a repeatable workload, the measurement method and bounded results against agreed criteria. Keep unsupported stages and unresolved limitations visible."
+    ]
+  ]
+},
+{
   "slug": "carplay-ai-box-google-play-certification",
   "title": "CarPlay AI Box Google Play Certification: What Should Buyers Verify?",
   "category": "Buyer guide",
