@@ -1,5 +1,72 @@
 export const blogPosts=[
 {
+  "slug": "carplay-ai-box-app-installation-minimum-target-sdk",
+  "title": "CarPlay AI Box App Installation Errors: Minimum vs Target SDK",
+  "category": "Technical insight",
+  "categoryLabel": "Technical insight",
+  "date": "December 26, 2026",
+  "automationRun": "2026-12-26-14",
+  "author": "TrolinkTek Editorial Team",
+  "metaTitle": "AI Box App Installation: Minimum vs Target SDK | TrolinkTek",
+  "excerpt": "Diagnose CarPlay AI Box app installation errors by separating minimum SDK, target SDK and platform policy. Includes an evidence handoff worksheet for buyers.",
+  "image": "/assets/blog/carplay-ai-box-app-installation-minimum-target-sdk.png",
+  "imageAlt": "Unbranded rounded silver AI Box beside two empty metal component trays, a plain dark sample block and a disconnected USB cable on a navy workbench",
+  "contentPath": "/content/blog-articles/carplay-ai-box-app-installation-minimum-target-sdk.md",
+  "readTime": "11 min read",
+  "primaryKeyword": "CarPlay AI Box app installation minimum vs target SDK",
+  "secondaryKeywords": [
+    "AI Box app not installed",
+    "Android minimum SDK requirement",
+    "target SDK installation policy",
+    "AI Box API level",
+    "application installation evidence"
+  ],
+  "funnel": "MOFU",
+  "targetBuyer": "Importer support engineers and private-label product managers qualifying customer-supplied Android applications for CarPlay AI Boxes",
+  "intro": "Identify the rejected package-and-platform condition before replacing hardware or promising an application workflow.",
+  "relatedLinks": [
+    [
+      "32-Bit vs 64-Bit App Compatibility",
+      "https://trolink-tek.com/blog/carplay-ai-box-32-bit-vs-64-bit-app-compatibility/"
+    ],
+    [
+      "App Update Conflict Diagnosis",
+      "https://trolink-tek.com/blog/carplay-ai-box-app-update-signature-conflicts/"
+    ]
+  ],
+  "cta": {
+    "eyebrow": "Define the application evidence",
+    "title": "Separate installation acceptance from the customer task",
+    "body": "Share the authorized app package identity, available SDK declarations, proposed AI Box and required task. Request a test matrix with named evidence and owners for installation and functional acceptance.",
+    "label": "Request a Test Matrix",
+    "href": "https://trolink-tek.com/#quote"
+  },
+  "publishAt": "2026-12-26T14:15:15+08:00",
+  "updatedAt": "2026-12-26T14:15:15+08:00",
+  "faq": [
+    [
+      "Are minimum SDK and target SDK the same requirement?",
+      "No. Keep the app's platform prerequisite separate from its target declaration and the policies relevant to that declaration. Request both fields for the exact artifact being evaluated."
+    ],
+    [
+      "Does a high target SDK prove the box needs an equally high API level?",
+      "No. Do not use the target field as a substitute for the minimum requirement. Review the complete package and platform evidence before deciding that the operating system is too old."
+    ],
+    [
+      "Why might an old app fail on a newer AI Box?",
+      "Identify the actual error and installation history. Relevant platform policies or another installation condition may explain the result; the fact that an older sample retained the app does not establish equivalent new-installation support."
+    ],
+    [
+      "Should support change package metadata to make the app install?",
+      "Use an app-owner-supported release and supplier-supported configuration. Changing a declaration does not demonstrate that the application's behavior or required services have become compatible."
+    ],
+    [
+      "What should buyers send for an installation review?",
+      "Send the package identifier and version, authorized source, available SDK metadata, sample and firmware identity, operation attempted, original error and required customer task. Include prior installation and firmware history, while excluding unnecessary personal information."
+    ]
+  ]
+},
+{
   "slug": "wireless-android-auto-phone-compatibility-wired-support",
   "title": "Wireless Android Auto Phone Compatibility: Is Wired Support Enough?",
   "category": "Compatibility",
