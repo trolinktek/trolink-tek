@@ -1,5 +1,72 @@
 export const blogPosts=[
 {
+  "slug": "automotive-electronics-distributor-lost-sales-analysis",
+  "title": "Distributor Lost-Sales Analysis: Separate Stockouts from Product Gaps",
+  "category": "Market strategy",
+  "categoryLabel": "Market strategy",
+  "date": "December 26, 2026",
+  "automationRun": "2026-12-26-19",
+  "author": "TrolinkTek Editorial Team",
+  "metaTitle": "Distributor Lost-Sales Analysis: Stockouts vs Gaps | TrolinkTek",
+  "excerpt": "Separate stockout losses, unsupported requirements and unknown outcomes before changing automotive electronics inventory. Includes a lost-opportunity evidence worksheet.",
+  "image": "/assets/blog/automotive-electronics-distributor-lost-sales-analysis.png",
+  "imageAlt": "Inactive unbranded portable automotive screen beside an empty navy showroom shelf bay and a closed accessory carton",
+  "contentPath": "/content/blog-articles/automotive-electronics-distributor-lost-sales-analysis.md",
+  "readTime": "11 min read",
+  "primaryKeyword": "automotive electronics distributor lost sales analysis",
+  "secondaryKeywords": [
+    "distributor stockout losses",
+    "product gap evidence",
+    "closed lost reason",
+    "lost opportunity worksheet",
+    "qualified unmet demand"
+  ],
+  "funnel": "BOFU",
+  "targetBuyer": "Importer category managers, distributor purchasing leads and procurement committees deciding whether lost opportunities justify replenishment or a product evaluation",
+  "intro": "Connect each lost opportunity to a supported next decision before adding inventory or changing the product offer.",
+  "relatedLinks": [
+    [
+      "Distributor Sell-Through Reporting",
+      "https://trolink-tek.com/blog/automotive-electronics-distributor-sell-through-reporting/"
+    ],
+    [
+      "Sales Forecast Planning",
+      "https://trolink-tek.com/blog/wireless-carplay-adapter-sales-forecast-planning/"
+    ]
+  ],
+  "cta": {
+    "eyebrow": "Scope the missing customer job",
+    "title": "Turn product-gap evidence into a focused sourcing discussion",
+    "body": "Share the required customer task, intended installation, proposed kit and unresolved acceptance question. Discuss an OEM/ODM project with a bounded evaluation and named decision owners.",
+    "label": "Discuss an OEM/ODM Project",
+    "href": "https://trolink-tek.com/#quote"
+  },
+  "publishAt": "2026-12-26T19:05:35+08:00",
+  "updatedAt": "2026-12-26T19:05:35+08:00",
+  "faq": [
+    [
+      "Is every unanswered quote a lost sale?",
+      "No. Apply a defined closure policy, preserve whether the outcome is lost or unknown, and avoid assuming that a competitor won. A quotation alone does not establish qualified demand."
+    ],
+    [
+      "Does an empty shelf prove a stockout caused the loss?",
+      "No. Confirm that the exact supported kit was required within an acceptable delivery window and that availability affected the customer's decision. A similar device or incomplete kit is a different configuration."
+    ],
+    [
+      "Can lost-sales quantities be added directly to a purchase order?",
+      "No. Remove duplicate project requests, distinguish speculative scope from qualified demand and review whether the obstacle would be solved by stock. Purchasing still requires a separate forecast and approval decision."
+    ],
+    [
+      "How should a distributor record more than one reason?",
+      "Preserve contributing factors and select a primary reason only when the evidence supports it. Count each opportunity once in an outcome report and label any analysis that counts multiple factors."
+    ],
+    [
+      "What should buyers send when requesting an alternative product?",
+      "Send the required customer task, intended host or installation, proposed kit, timing boundary and unresolved acceptance question. Remove unnecessary personal information and ask for a scoped shortlist rather than an unsupported compatibility promise."
+    ]
+  ]
+},
+{
   "slug": "carplay-ai-box-app-installation-minimum-target-sdk",
   "title": "CarPlay AI Box App Installation Errors: Minimum vs Target SDK",
   "category": "Technical insight",
