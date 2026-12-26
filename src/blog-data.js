@@ -1,5 +1,72 @@
 export const blogPosts=[
 {
+  "slug": "wireless-android-auto-phone-compatibility-wired-support",
+  "title": "Wireless Android Auto Phone Compatibility: Is Wired Support Enough?",
+  "category": "Compatibility",
+  "categoryLabel": "Compatibility",
+  "date": "December 26, 2026",
+  "automationRun": "2026-12-26-09",
+  "author": "TrolinkTek Editorial Team",
+  "metaTitle": "Wireless Android Auto Phone Compatibility | TrolinkTek",
+  "excerpt": "Does wired Android Auto prove wireless compatibility? Qualify the phone variant, 5 GHz Wi-Fi, receiver mode and buyer task before approving a wireless offer.",
+  "image": "/assets/blog/wireless-android-auto-phone-compatibility-wired-support.png",
+  "imageAlt": "Inactive unbranded smartphone in a black cradle in front of a rugged portable display, with a disconnected USB cable between them in a navy showroom",
+  "contentPath": "/content/blog-articles/wireless-android-auto-phone-compatibility-wired-support.md",
+  "readTime": "11 min read",
+  "primaryKeyword": "wireless Android Auto phone compatibility",
+  "secondaryKeywords": [
+    "wired versus wireless Android Auto",
+    "Android Auto 5 GHz phone requirements",
+    "Android handset variant qualification",
+    "wireless projection receiver mode",
+    "phone compatibility scope sheet"
+  ],
+  "funnel": "TOFU/MOFU",
+  "targetBuyer": "Automotive accessory importers, portable-screen retail product managers and installer networks qualifying Android handsets for a wireless offer",
+  "intro": "A working USB session is a baseline. Qualify the exact handset and receiving mode before promising wireless Android Auto.",
+  "relatedLinks": [
+    [
+      "Android Phones and CarPlay Adapters",
+      "https://trolink-tek.com/blog/can-android-phones-use-wireless-carplay-adapter/"
+    ],
+    [
+      "Portable Screen Audio Routing",
+      "https://trolink-tek.com/blog/portable-carplay-screen-audio-routing-guide/"
+    ]
+  ],
+  "cta": {
+    "eyebrow": "Define the supported phone scope",
+    "title": "Qualify the handset and receiver before choosing a wireless package",
+    "body": "Share the handset model codes, software, intended market and proposed receiving product. Request a compatibility review that separates platform prerequisites from the wireless task you need to support.",
+    "label": "Request a Compatibility Review",
+    "href": "https://trolink-tek.com/#quote"
+  },
+  "publishAt": "2026-12-26T09:03:34+08:00",
+  "updatedAt": "2026-12-26T09:03:34+08:00",
+  "faq": [
+    [
+      "Does wired Android Auto prove wireless phone compatibility?",
+      "No. It establishes the recorded USB path. Wireless eligibility and operation must be checked with the proposed handset, receiving device and mode."
+    ],
+    [
+      "Is a 5G phone automatically suitable for wireless Android Auto?",
+      "No. A cellular generation label does not establish 5 GHz Wi-Fi support or acceptance of the proposed projection combination. Obtain the handset variant's documentation and evaluate the intended receiver."
+    ],
+    [
+      "Does Bluetooth pairing mean Android Auto is working?",
+      "No. Pairing is an intermediate observation. Confirm that projection appears and that the agreed navigation, calling or media task works on the identified combination."
+    ],
+    [
+      "Can an AI Box Android version qualify my customer's phone?",
+      "No. The box and handset are different devices. Identify which device runs each software version and which receiver path the customer will actually use."
+    ],
+    [
+      "What should an importer send for a compatibility review?",
+      "Send the handset model code, sales region, phone software, proposed receiver and firmware, intended market, current connection result and required user task. Include unresolved prerequisites and the evidence already available."
+    ]
+  ]
+},
+{
   "slug": "carplay-display-refresh-rate-vs-frame-rate",
   "title": "CarPlay Display Refresh Rate vs Frame Rate: Read the Full Video Path",
   "category": "Technical insight",
