@@ -1,5 +1,72 @@
 export const blogPosts=[
 {
+  "slug": "portable-carplay-screen-lease-return-redeployment",
+  "title": "Portable CarPlay Screens at Lease Return: Remove, Retain or Redeploy?",
+  "category": "Vehicle applications",
+  "categoryLabel": "Vehicle applications",
+  "date": "December 27, 2026",
+  "automationRun": "2026-12-27-09",
+  "author": "TrolinkTek Editorial Team",
+  "metaTitle": "Portable CarPlay Screens at Lease Return | TrolinkTek",
+  "excerpt": "Plan portable CarPlay screen removal, retention and redeployment at lease return. Keep vehicle condition, recovered-kit assessment and receiving-car acceptance separate.",
+  "image": "/assets/blog/portable-carplay-screen-lease-return-redeployment.png",
+  "imageAlt": "Inactive portable automotive display and disconnected cable in an open padded case beside a parked company car in a navy vehicle handover bay",
+  "contentPath": "/content/blog-articles/portable-carplay-screen-lease-return-redeployment.md",
+  "readTime": "11 min read",
+  "primaryKeyword": "portable CarPlay screen lease return",
+  "secondaryKeywords": [
+    "fleet screen redeployment",
+    "leased company car accessory removal",
+    "recovered display kit assessment",
+    "vehicle return handover",
+    "portable screen asset disposition"
+  ],
+  "funnel": "TOFU/MOFU",
+  "targetBuyer": "Corporate fleet asset managers, leasing-channel accessory distributors and installation partners recovering portable displays from departing company cars",
+  "intro": "Close the departing vehicle record and release the recovered display kit through separate, linked acceptance decisions.",
+  "relatedLinks": [
+    [
+      "Rental and Shared Fleet Deployment",
+      "https://trolink-tek.com/blog/portable-carplay-screen-rental-fleet-deployment/"
+    ],
+    [
+      "Removable vs Fixed Screen Mounts",
+      "https://trolink-tek.com/blog/portable-carplay-screen-removable-vs-fixed-mount/"
+    ]
+  ],
+  "cta": {
+    "eyebrow": "Plan the receiving installation",
+    "title": "Match recovered equipment to the next vehicle group",
+    "body": "Share the receiving vehicles, intended phone tasks, recovered screen and kit identities, return constraints and unresolved condition issues. Request a product shortlist with a clear installation scope.",
+    "label": "Request a Product Shortlist",
+    "href": "https://trolink-tek.com/#quote"
+  },
+  "publishAt": "2026-12-27T09:08:42+08:00",
+  "updatedAt": "2026-12-27T09:08:42+08:00",
+  "faq": [
+    [
+      "Can we leave a portable CarPlay screen in a leased car at return?",
+      "Only proceed after the relevant vehicle and accessory owners agree the disposition. Reconcile the return instructions, ownership and included parts rather than assuming attachment means acceptance."
+    ],
+    [
+      "Does a removable screen guarantee a damage-free return?",
+      "No. The display may detach while a base, cable or surface mark remains. Inspect the actual installation after removal and follow the vehicle owner's return process."
+    ],
+    [
+      "Can the recovered mount and adhesive be reused?",
+      "Confirm the exact parts and supplier instructions. Removed adhesive or a damaged attachment should not be assumed reusable, and a similar-looking replacement does not establish compatibility."
+    ],
+    [
+      "Is clearing the screen's phone list enough for handover?",
+      "Review the accessory, original vehicle system and phone as separate records. Follow their supported procedures and verify the intended result; one cleared pairing list does not demonstrate that every relevant device is ready."
+    ],
+    [
+      "What should a fleet send for a product shortlist?",
+      "Provide the departing and receiving vehicle groups, intended phone tasks, recovered screen and kit identities, ownership and return constraints, and unresolved condition or support issues. Request a shortlist for the receiving installation rather than a universal reuse promise."
+    ]
+  ]
+},
+{
   "slug": "automotive-electronics-distributor-lost-sales-analysis",
   "title": "Distributor Lost-Sales Analysis: Separate Stockouts from Product Gaps",
   "category": "Market strategy",
