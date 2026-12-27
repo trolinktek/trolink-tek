@@ -1,5 +1,72 @@
 export const blogPosts=[
 {
+  "slug": "supplier-quality-ppm-vs-return-rate",
+  "title": "Supplier Quality PPM vs Return Rate: Compare the Right Cohorts",
+  "category": "Quality control",
+  "categoryLabel": "Quality control",
+  "date": "December 27, 2026",
+  "automationRun": "2026-12-27-19",
+  "author": "TrolinkTek Editorial Team",
+  "metaTitle": "Supplier Quality PPM vs Return Rate | TrolinkTek",
+  "excerpt": "Compare supplier quality PPM and return rates using aligned cohorts, inspection coverage and follow-up time. Build an evidence sheet before the next order.",
+  "image": "/assets/blog/supplier-quality-ppm-vs-return-rate.png",
+  "imageAlt": "Unbranded silver automotive AI Box on a navy receiving counter separated by a clear divider from two plain shipping cartons",
+  "contentPath": "/content/blog-articles/supplier-quality-ppm-vs-return-rate.md",
+  "readTime": "11 min read",
+  "primaryKeyword": "supplier quality PPM vs return rate",
+  "secondaryKeywords": [
+    "automotive electronics supplier quality metrics",
+    "nonconforming units per million",
+    "shipment cohort return rate",
+    "supplier quality reporting denominator",
+    "repeat order quality evidence"
+  ],
+  "funnel": "BOFU",
+  "targetBuyer": "Importer procurement committees and supplier-quality leads deciding repeat-order conditions for automotive electronics programs",
+  "intro": "Align counting units, cohorts and observation time before using quality metrics to renew or expand supplier orders.",
+  "relatedLinks": [
+    [
+      "Acceptance Sampling vs Full Inspection",
+      "https://trolink-tek.com/blog/acceptance-sampling-vs-100-percent-inspection-electronics/"
+    ],
+    [
+      "Supplier Quality-System Evidence Review",
+      "https://trolink-tek.com/blog/automotive-electronics-supplier-quality-system-evidence-review/"
+    ]
+  ],
+  "cta": {
+    "eyebrow": "Review the reporting system",
+    "title": "Connect supplier metrics with traceable project evidence",
+    "body": "Share the product scope, sales channel, metric definitions and unresolved records. Review the quality-system evidence available for your program before setting repeat-order conditions.",
+    "label": "Request a Factory Profile",
+    "href": "https://trolink-tek.com/#quote"
+  },
+  "publishAt": "2026-12-27T19:10:29+08:00",
+  "updatedAt": "2026-12-27T19:10:29+08:00",
+  "faq": [
+    [
+      "Is supplier PPM the same as return rate?",
+      "No. PPM is a scaling convention whose counting basis must be defined. A return rate follows returned units from a stated cohort and observation period. The two measures can describe different product populations and detection boundaries."
+    ],
+    [
+      "Does zero incoming PPM prove there will be no returns?",
+      "No. It means no qualifying nonconforming units were recorded within the stated assessment scope. It does not establish zero underlying risk, complete detection or future field performance."
+    ],
+    [
+      "Can one product count as several defective units?",
+      "Not in a unique-unit nonconforming measure. Several defects on one device still contribute one affected unit. A separate defect-event metric may count multiple observations if it states that rule."
+    ],
+    [
+      "Should unresolved returns be removed from the scorecard?",
+      "Keep them visible in the all-return view and identify their investigation status. Do not treat them as confirmed supplier defects or erase them from operational reporting merely because attribution is incomplete."
+    ],
+    [
+      "What should procurement request before a repeat order?",
+      "Request raw counts, cohort identifiers, coverage, acceptance criteria, follow-up age, reporting cutoff, case-status reconciliation and the agreed decision owner. Ask for traceable source examples and a dated plan for unresolved evidence."
+    ]
+  ]
+},
+{
   "slug": "quad-core-vs-octa-core-carplay-ai-box",
   "title": "Quad-Core vs Octa-Core CarPlay AI Boxes: Compare the Workload, Not the Label",
   "category": "Product comparison",
