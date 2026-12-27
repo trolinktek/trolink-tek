@@ -1,5 +1,72 @@
 export const blogPosts=[
 {
+  "slug": "quad-core-vs-octa-core-carplay-ai-box",
+  "title": "Quad-Core vs Octa-Core CarPlay AI Boxes: Compare the Workload, Not the Label",
+  "category": "Product comparison",
+  "categoryLabel": "Product comparison",
+  "date": "December 27, 2026",
+  "automationRun": "2026-12-27-14",
+  "author": "TrolinkTek Editorial Team",
+  "metaTitle": "Quad-Core vs Octa-Core CarPlay AI Boxes | TrolinkTek",
+  "excerpt": "Compare quad-core and octa-core CarPlay AI Boxes by processor identity, real tasks and sustained sessions. Use a two-candidate worksheet to qualify your product tiers.",
+  "image": "/assets/blog/quad-core-vs-octa-core-carplay-ai-box.png",
+  "imageAlt": "Two unbranded rounded silver automotive AI Boxes on separate navy plinths with an inactive vehicle display blurred in the background",
+  "contentPath": "/content/blog-articles/quad-core-vs-octa-core-carplay-ai-box.md",
+  "readTime": "11 min read",
+  "primaryKeyword": "quad-core vs octa-core CarPlay AI Box",
+  "secondaryKeywords": [
+    "AI Box CPU core count",
+    "CarPlay AI Box processor comparison",
+    "AI Box workload performance",
+    "AI Box product tiers",
+    "two-candidate evaluation worksheet"
+  ],
+  "funnel": "MOFU",
+  "targetBuyer": "Importer technical product managers and private-label purchasing teams comparing AI Box processor configurations for supported product tiers",
+  "intro": "Approve the complete AI Box against customer tasks before assigning a commercial tier from CPU core count.",
+  "relatedLinks": [
+    [
+      "AI Box RAM and Storage Verification",
+      "https://trolink-tek.com/blog/carplay-ai-box-ram-storage-specification-guide/"
+    ],
+    [
+      "AI Box Thermal Throttling Diagnosis",
+      "https://trolink-tek.com/blog/carplay-ai-box-thermal-throttling-diagnosis/"
+    ]
+  ],
+  "cta": {
+    "eyebrow": "Compare the configurations",
+    "title": "Build a product tier around useful outcomes",
+    "body": "Share the intended app set, vehicle hosts, task sequence and exact candidate configurations. Request a comparison that records both the observed benefit and the limits of the evidence.",
+    "label": "Request a Test Matrix",
+    "href": "https://trolink-tek.com/#quote"
+  },
+  "publishAt": "2026-12-27T14:09:27+08:00",
+  "updatedAt": "2026-12-27T14:09:27+08:00",
+  "faq": [
+    [
+      "Is an octa-core CarPlay AI Box always faster than a quad-core model?",
+      "No. Core count is one specification. Compare the exact processor designs and complete delivered products using the same required task, starting state and conditions before approving a performance claim."
+    ],
+    [
+      "Does eight cores mean twice the performance of four?",
+      "No. A task may contain sequential work or wait for storage, network, display or host activity. Additional cores can help useful concurrent work, but the count does not establish a fixed speed multiplier."
+    ],
+    [
+      "Should buyers ignore CPU benchmark scores?",
+      "No. Use a documented score as evidence for its defined measurement, then evaluate the customer workflow separately. Do not translate a benchmark difference directly into a universal responsiveness or compatibility promise."
+    ],
+    [
+      "Can two boxes with different RAM prove a processor advantage?",
+      "They can support a comparison of the complete products as supplied. They do not isolate the processor's contribution; that narrower claim needs an engineering comparison that addresses the other differences."
+    ],
+    [
+      "What should an importer request before choosing a CPU tier?",
+      "Request the exact quoted SoC and core configuration, hardware and firmware identity, other configuration differences, representative samples and an agreed task-based comparison. Keep unsupported claims on hold until the evidence is resolved."
+    ]
+  ]
+},
+{
   "slug": "portable-carplay-screen-lease-return-redeployment",
   "title": "Portable CarPlay Screens at Lease Return: Remove, Retain or Redeploy?",
   "category": "Vehicle applications",
