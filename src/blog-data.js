@@ -1,5 +1,72 @@
 export const blogPosts=[
 {
+  "slug": "portable-carplay-screen-phone-charging",
+  "title": "Can a Portable CarPlay Screen Charge Your Phone? A Buyer's Guide",
+  "category": "Buyer guide",
+  "categoryLabel": "Buyer guide",
+  "date": "December 28, 2026",
+  "automationRun": "2026-12-28-09",
+  "author": "TrolinkTek Editorial Team",
+  "metaTitle": "Can a Portable CarPlay Screen Charge Your Phone? | TrolinkTek",
+  "excerpt": "Confirm whether a portable CarPlay screen or its vehicle adapter can charge the phone. Define the charging source, included accessories and usable journey outcome.",
+  "image": "/assets/blog/portable-carplay-screen-phone-charging.png",
+  "imageAlt": "Inactive portable automotive screen above a parked car console, with a separate phone connected to a charging lead below",
+  "contentPath": "/content/blog-articles/portable-carplay-screen-phone-charging.md",
+  "readTime": "10 min read",
+  "primaryKeyword": "can a portable CarPlay screen charge your phone",
+  "secondaryKeywords": [
+    "portable CarPlay screen phone charging",
+    "screen USB power input vs output",
+    "wireless CarPlay phone charging",
+    "vehicle adapter simultaneous outputs",
+    "phone charging bundle worksheet"
+  ],
+  "funnel": "TOFU/MOFU",
+  "targetBuyer": "Automotive accessory importers and installer-network product managers defining a portable-screen bundle with an explicit phone-charging arrangement",
+  "intro": "Identify the source that powers the phone, its included accessories and the charging outcome required during projection.",
+  "relatedLinks": [
+    [
+      "Wired vs Wireless Portable Screens",
+      "https://trolink-tek.com/blog/wired-vs-wireless-portable-carplay-screen/"
+    ],
+    [
+      "Screen Power-Installation Guide",
+      "https://trolink-tek.com/blog/smart-car-screen-power-installation-compatibility/"
+    ]
+  ],
+  "cta": {
+    "eyebrow": "Define the complete screen bundle",
+    "title": "Shortlist a screen with a clear phone-charging plan",
+    "body": "Share the intended phones, journey workload, battery outcome, vehicle supply and included-accessory requirements. Request a product shortlist with an identified charging source and documented simultaneous operation.",
+    "label": "Request a Product Shortlist",
+    "href": "https://trolink-tek.com/#quote"
+  },
+  "publishAt": "2026-12-28T09:01:36+08:00",
+  "updatedAt": "2026-12-28T09:01:36+08:00",
+  "faq": [
+    [
+      "Does wireless CarPlay charge the phone wirelessly?",
+      "No. Wireless CarPlay describes the projection connection. Wireless phone charging requires a separately supported charging system and compatible phone arrangement."
+    ],
+    [
+      "Can the screen's USB-C power input charge my phone?",
+      "Do not assume it. A power input receives power for the screen. Request an explicitly supported charging output or a separate approved charging accessory before including phone charging in the offer."
+    ],
+    [
+      "Does a charging icon prove the battery will increase during navigation?",
+      "No. Record the intended workload, starting battery state, charging settings and observed change over an agreed period. The icon alone does not establish the net charging outcome or a charging-speed specification."
+    ],
+    [
+      "Can we charge the phone separately while using wireless projection?",
+      "Evaluate that arrangement with the exact phone, screen and approved charger. Demonstrate connection, charging-lead changes and the intended projection mode while parked, then document any required steps or exclusions."
+    ],
+    [
+      "What should an importer send with a product-shortlist request?",
+      "Send the target phone group, intended journey workload, desired battery outcome, vehicle supply arrangement and expected included accessories. Ask the supplier to identify the charging source and document simultaneous display and phone operation."
+    ]
+  ]
+},
+{
   "slug": "supplier-quality-ppm-vs-return-rate",
   "title": "Supplier Quality PPM vs Return Rate: Compare the Right Cohorts",
   "category": "Quality control",
