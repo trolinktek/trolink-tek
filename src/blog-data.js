@@ -1,5 +1,76 @@
 export const blogPosts=[
 {
+  "slug": "motorcycle-carplay-ghost-touch-false-input-delayed-response",
+  "title": "Motorcycle CarPlay Ghost Touch: False Input or Delayed Response?",
+  "category": "Technical insight",
+  "categoryLabel": "Technical insight",
+  "date": "December 28, 2026",
+  "automationRun": "2026-12-28-14",
+  "author": "TrolinkTek Editorial Team",
+  "metaTitle": "Motorcycle CarPlay Ghost Touch Diagnosis | TrolinkTek",
+  "excerpt": "Diagnose motorcycle CarPlay ghost touch by separating false input, delayed taps and accessory commands. Preserve a continuous event record before panel replacement.",
+  "image": "/assets/blog/motorcycle-carplay-ghost-touch-false-input-delayed-response.png",
+  "imageAlt": "Untouched inactive motorcycle display with sparse surface droplets on its glass, mounted on a stationary bike with riding gloves on the distant saddle",
+  "contentPath": "/content/blog-articles/motorcycle-carplay-ghost-touch-false-input-delayed-response.md",
+  "readTime": "11 min read",
+  "primaryKeyword": "motorcycle CarPlay ghost touch",
+  "secondaryKeywords": [
+    "motorcycle display unintended touch",
+    "false input vs delayed response",
+    "touchscreen no-contact action",
+    "handlebar controller command isolation",
+    "touch event support record"
+  ],
+  "funnel": "MOFU",
+  "targetBuyer": "Motorcycle electronics importer after-sales engineers and installer support teams investigating unintended display actions",
+  "intro": "Separate unexplained no-contact actions from delayed earlier commands and repeatable coordinate errors before deciding a service response.",
+  "relatedLinks": [
+    [
+      "Touch Offset and Display Mapping",
+      "https://trolink-tek.com/blog/portable-carplay-screen-touch-offset-mapping/"
+    ],
+    [
+      "Motorcycle Weather-Resistance Evidence",
+      "https://trolink-tek.com/blog/motorcycle-carplay-display-weather-resistance-evidence/"
+    ],
+    [
+      "Touchscreen vs Handlebar Controller",
+      "https://trolink-tek.com/blog/motorcycle-carplay-touchscreen-vs-handlebar-controller/"
+    ]
+  ],
+  "cta": {
+    "eyebrow": "Resolve the input evidence gap",
+    "title": "Define a test matrix for the complete motorcycle display kit",
+    "body": "Share the display identity, software, approved gloves, fitted command accessories and original event recording. Request a test matrix that separates intended task completion from unintended actions.",
+    "label": "Request a Test Matrix",
+    "href": "https://trolink-tek.com/#quote"
+  },
+  "publishAt": "2026-12-28T14:11:05+08:00",
+  "updatedAt": "2026-12-28T14:11:05+08:00",
+  "faq": [
+    [
+      "Does a changing menu with nobody touching the screen prove ghost touch?",
+      "No. Preserve the preceding inputs and other control routes. Automatic application behavior, accessory commands or delayed earlier actions can produce a visible change without a new screen contact."
+    ],
+    [
+      "Is recalibration the first fix for unintended taps?",
+      "No. First distinguish false input from delayed response and repeatable position error. Use calibration only when the supplier documents it for the exact assembly and symptom."
+    ],
+    [
+      "Does water on the glass prove that the enclosure has leaked?",
+      "No. Surface moisture and internal ingress are separate observations. Follow the product's service instructions and request evidence appropriate to each question without improvising an exposure test."
+    ],
+    [
+      "Should support increase glove sensitivity to solve missed touches?",
+      "Use only a documented setting for the offered product and obtain supplier guidance. Any approved change should be evaluated for intended task completion and unintended actions across the agreed operating conditions."
+    ],
+    [
+      "What should an importer send with a test-matrix request?",
+      "Send the exact configuration, fitted command accessories, original continuous recording, intended task and observed sequence. Identify which observations were witnessed, which were reported and what remains unresolved."
+    ]
+  ]
+},
+{
   "slug": "portable-carplay-screen-phone-charging",
   "title": "Can a Portable CarPlay Screen Charge Your Phone? A Buyer's Guide",
   "category": "Buyer guide",
