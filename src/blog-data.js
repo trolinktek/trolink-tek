@@ -4,7 +4,7 @@ export const blogPosts=[
   "title": "Motorcycle CarPlay Ghost Touch: False Input or Delayed Response?",
   "category": "Technical insight",
   "categoryLabel": "Technical insight",
-  "date": "December 28, 2026",
+  "date": "December 30, 2026",
   "automationRun": "2026-12-28-14",
   "author": "TrolinkTek Editorial Team",
   "metaTitle": "Motorcycle CarPlay Ghost Touch Diagnosis | TrolinkTek",
@@ -45,8 +45,8 @@ export const blogPosts=[
     "label": "Request a Test Matrix",
     "href": "https://trolink-tek.com/#quote"
   },
-  "publishAt": "2026-12-28T14:11:05+08:00",
-  "updatedAt": "2026-12-28T14:11:05+08:00",
+  "publishAt": "2026-12-30T14:48:31+08:00",
+  "updatedAt": "2026-12-30T14:48:31+08:00",
   "faq": [
     [
       "Does a changing menu with nobody touching the screen prove ghost touch?",
@@ -68,7 +68,8 @@ export const blogPosts=[
       "What should an importer send with a test-matrix request?",
       "Send the exact configuration, fitted command accessories, original continuous recording, intended task and observed sequence. Identify which observations were witnessed, which were reported and what remains unresolved."
     ]
-  ]
+  ],
+  "backfillFor": "2026-12-28-14"
 },
 {
   "slug": "portable-carplay-screen-phone-charging",

@@ -1,5 +1,6 @@
 ---
 automation_run: "2026-12-28-14"
+backfill_for: "2026-12-28-14"
 title: "Motorcycle CarPlay Ghost Touch: False Input or Delayed Response?"
 meta_title: "Motorcycle CarPlay Ghost Touch Diagnosis | TrolinkTek"
 meta_description: "Diagnose motorcycle CarPlay ghost touch by separating false input, delayed taps and accessory commands. Preserve a continuous event record before panel replacement."
@@ -7,8 +8,8 @@ canonical: "https://trolink-tek.com/blog/motorcycle-carplay-ghost-touch-false-in
 slug: "motorcycle-carplay-ghost-touch-false-input-delayed-response"
 category: "Technical insight"
 author: "TrolinkTek Editorial Team"
-published: "2026-12-28T14:11:05+08:00"
-updated: "2026-12-28T14:11:05+08:00"
+published: "2026-12-30T14:48:31+08:00"
+updated: "2026-12-30T14:48:31+08:00"
 primary_keyword: "motorcycle CarPlay ghost touch"
 secondary_keywords: ["motorcycle display unintended touch","false input vs delayed response","touchscreen no-contact action","handlebar controller command isolation","touch event support record"]
 funnel: "MOFU"
